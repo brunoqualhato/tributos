@@ -1,10 +1,10 @@
 ---
-titulo: "Nota Técnica NF-e/NFC-e nº 2026.005, versão 1.00, de 30 de outubro de 2026 (Simples Nacional na Reforma Tributária do Consumo)"
+titulo: "Nota Técnica NF-e/NFC-e nº 2026.005, versão 1.01, de 2 de dezembro de 2026 (Simples Nacional na Reforma Tributária do Consumo)"
 esfera: "Federal"
 orgao: "Secretaria Especial da Receita Federal do Brasil / ENCAT - CONFAZ"
 tipo: "Nota Técnica"
 numero: "2026.005"
-data: "2026-10-30"
+data: "2026-12-02"
 ano: "2026"
 tema_tributario: "Reforma Tributária e Transição"
 tributos_afetados: ["IBS", "CBS", "Simples Nacional"]
@@ -12,13 +12,13 @@ situacao: "Em vigor"
 revogada: false
 fonte: "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY="
 ementa: "Atualizações para o Simples Nacional na NF-e e na NFC-e: informações de IBS e CBS dos optantes e regras de validação correspondentes."
-data_consulta: "2026-11-27"
-versao_texto: "Versão 1.00 (PDF oficial, 30/10/2026)"
+data_consulta: "2026-12-10"
+versao_texto: "Versão 1.01 (PDF oficial, 02/12/2026)"
 ---
 
-# Nota Técnica NF-e/NFC-e nº 2026.005, versão 1.00, de 30 de outubro de 2026 (Simples Nacional na Reforma Tributária do Consumo)
+# Nota Técnica NF-e/NFC-e nº 2026.005, versão 1.01, de 2 de dezembro de 2026 (Simples Nacional na Reforma Tributária do Consumo)
 
-> **Nota editorial.** Texto extraído da camada de texto do PDF oficial da Nota Técnica 2026.005, versão 1.00, divulgado no Portal Nacional da NF-e (12 páginas), consultado em 27/11/2026. A data do documento (30/10/2026) é a de publicação da versão, lida na lista de Notas Técnicas do portal. Versão aprovada ou ratificada pelo Ato Técnico Conjunto Sufis/CGIBS nº 10/2026 (`reguladores/rfb/outros-atos/2026/ato-154369-10-2026.md`). Foram removidos a capa, o sumário, os cabeçalhos e rodapés repetidos e a numeração de página. Os 5 títulos de primeiro nível do sumário viraram seções e o texto de cada uma, com os quadros e os leiautes, ficou em bloco de texto que mantém as colunas do PDF. O texto que antecede esses títulos e não consta do sumário ficou em seção própria (Controle de Versões). Figuras e imagens do PDF não foram convertidas. Em caso de dúvida, prevalece o PDF. O portal só entrega o PDF com cookie de sessão; o link da fonte é a página de lista de Notas Técnicas, onde a versão consta como "Publicada em 30/10/2026".
+> **Nota editorial.** Texto extraído da camada de texto do PDF oficial da Nota Técnica 2026.005, versão 1.01, divulgado no Portal Nacional da NF-e (12 páginas), consultado em 10/12/2026. A data do documento (02/12/2026) é a de publicação da versão, lida na lista de Notas Técnicas do portal. Versão aprovada ou ratificada pelo Ato Técnico Conjunto Sufis/CGIBS nº 13/2026 (`reguladores/rfb/outros-atos/2026/ato-154819-13-2026.md`). Foram removidos a capa, o sumário, os cabeçalhos e rodapés repetidos e a numeração de página. Os 5 títulos de primeiro nível do sumário viraram seções e o texto de cada uma, com os quadros e os leiautes, ficou em bloco de texto que mantém as colunas do PDF. O texto que antecede esses títulos e não consta do sumário ficou em seção própria (Controle de Versões). Figuras e imagens do PDF não foram convertidas. Em caso de dúvida, prevalece o PDF. O portal só entrega o PDF com cookie de sessão; o link da fonte é a página de lista de Notas Técnicas, onde a versão consta como "Publicada em 02/12/2026".
 
 ## Controle de Versões
 
@@ -27,6 +27,8 @@ versao_texto: "Versão 1.00 (PDF oficial, 30/10/2026)"
 
  1.00         10/2026                 Criação de campos relacionados a tributação do Simples Nacional
 
+ 1.01         11/2026                 Alteração da data de implantação em Produção
+
 Histórico de Alterações / Cronograma
 
 Versão                             Histórico de atualizações                              Implantação       Implantação
@@ -34,6 +36,8 @@ Versão                             Histórico de atualizações                
  1.00     Criação de campos relacionados a tributação do Simples Nacional                 Até 26/10/2026     16/11/2026
  1.00     Criação do Evento Tributação do Simples Nacional                               Implementação     Implementação
                                                                                               Futura           Futura
+ 1.01     Alteração da data de implantação em Produção dos campos relacionados a                 -           14/12/2026
+          tributação do Simples Nacional
 ```
 
 ## 1. Introdução

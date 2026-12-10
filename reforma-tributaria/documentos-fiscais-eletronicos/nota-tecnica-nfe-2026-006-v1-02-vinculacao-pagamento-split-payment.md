@@ -1,10 +1,10 @@
 ---
-titulo: "Nota Técnica NF-e/NFC-e nº 2026.006, versão 1.01, de 30 de outubro de 2026 (Vinculação com a Transação de Pagamento do DF-e, Split Payment)"
+titulo: "Nota Técnica NF-e/NFC-e nº 2026.006, versão 1.02, de 2 de dezembro de 2026 (Vinculação com a Transação de Pagamento do DF-e, Split Payment)"
 esfera: "Federal"
 orgao: "Secretaria Especial da Receita Federal do Brasil / ENCAT - CONFAZ"
 tipo: "Nota Técnica"
 numero: "2026.006"
-data: "2026-10-30"
+data: "2026-12-02"
 ano: "2026"
 tema_tributario: "Reforma Tributária e Transição"
 tributos_afetados: ["IBS", "CBS", "Split Payment"]
@@ -12,13 +12,13 @@ situacao: "Em vigor"
 revogada: false
 fonte: "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY="
 ementa: "Divulga a especificação técnica para a vinculação entre a NF-e ou a NFC-e e a transação financeira sujeita ao split payment, com o grupo de informações da vinculação e o evento de vinculação da transação de pagamento."
-data_consulta: "2026-11-27"
-versao_texto: "Versão 1.01 (PDF oficial, 30/10/2026)"
+data_consulta: "2026-12-10"
+versao_texto: "Versão 1.02 (PDF oficial, 02/12/2026)"
 ---
 
-# Nota Técnica NF-e/NFC-e nº 2026.006, versão 1.01, de 30 de outubro de 2026 (Vinculação com a Transação de Pagamento do DF-e, Split Payment)
+# Nota Técnica NF-e/NFC-e nº 2026.006, versão 1.02, de 2 de dezembro de 2026 (Vinculação com a Transação de Pagamento do DF-e, Split Payment)
 
-> **Nota editorial.** Texto extraído da camada de texto do PDF oficial da Nota Técnica 2026.006, versão 1.01, divulgado no Portal Nacional da NF-e (10 páginas), consultado em 27/11/2026. A data do documento (30/10/2026) é a de publicação da versão, lida na lista de Notas Técnicas do portal. Versão aprovada ou ratificada pelo Ato Técnico Conjunto Sufis/CGIBS nº 10/2026 (`reguladores/rfb/outros-atos/2026/ato-154369-10-2026.md`). Foram removidos a capa, o sumário, os cabeçalhos e rodapés repetidos e a numeração de página. Os 6 títulos de primeiro nível do sumário viraram seções e o texto de cada uma, com os quadros e os leiautes, ficou em bloco de texto que mantém as colunas do PDF. Figuras e imagens do PDF não foram convertidas. Em caso de dúvida, prevalece o PDF. O portal só entrega o PDF com cookie de sessão; o link da fonte é a página de lista de Notas Técnicas, onde a versão consta como "Publicada em 30/10/2026". Os campos têm caráter preparatório: o split payment está previsto para 2027 e não há exigência de preenchimento em produção em 2026 (item 'Histórico de Alterações / Cronograma' do PDF). Complementa a NT 2025.002 (`reforma-tributaria/documentos-fiscais-eletronicos/nota-tecnica-nfe-2025-002-v1-53-leiaute-ibs-cbs-is.md`).
+> **Nota editorial.** Texto extraído da camada de texto do PDF oficial da Nota Técnica 2026.006, versão 1.02, divulgado no Portal Nacional da NF-e (10 páginas), consultado em 10/12/2026. A data do documento (02/12/2026) é a de publicação da versão, lida na lista de Notas Técnicas do portal. Versão aprovada ou ratificada pelo Ato Técnico Conjunto Sufis/CGIBS nº 13/2026 (`reguladores/rfb/outros-atos/2026/ato-154819-13-2026.md`). Foram removidos a capa, o sumário, os cabeçalhos e rodapés repetidos e a numeração de página. Os 6 títulos de primeiro nível do sumário viraram seções e o texto de cada uma, com os quadros e os leiautes, ficou em bloco de texto que mantém as colunas do PDF. Figuras e imagens do PDF não foram convertidas. Em caso de dúvida, prevalece o PDF. O portal só entrega o PDF com cookie de sessão; o link da fonte é a página de lista de Notas Técnicas, onde a versão consta como "Publicada em 02/12/2026". Os campos têm caráter preparatório: o split payment está previsto para 2027 e não há exigência de preenchimento em produção em 2026 (item 'Histórico de Alterações / Cronograma' do PDF). Complementa a NT 2025.002 (`reforma-tributaria/documentos-fiscais-eletronicos/nota-tecnica-nfe-2025-002-v1-60-leiaute-ibs-cbs-is.md`).
 
 ## Histórico de Alterações / Cronograma
 
@@ -32,6 +32,7 @@ versao_texto: "Versão 1.01 (PDF oficial, 30/10/2026)"
              Criação do Evento de Informações da Vinculação da Transação de
                  Pagamento do DF-e (110300).
      1.01    Alteração das datas de implantação em Homologação e Produção     Até 26/10/2026   16/11/2026
+     1.02    Alteração da data de implantação em Produção                            -         14/12/2026
 
 A implantação do split payment está prevista para ocorrer a partir de 2027. Dessa forma, os
 campos mencionados nesta Nota Técnica têm caráter preparatório e visam permitir que os

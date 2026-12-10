@@ -204,8 +204,8 @@ PLANO = [
     # PILAR 9: REFORMA TRIBUTÁRIA E TRANSIÇÃO
     # =========================================================================
     ItemPlano("9. Reforma Tributária", "Marco Constitucional e Leis Complementares",
-              "Emenda Constitucional nº 132/2023, LC 214/2025, LC 227/2026, PLP 68, PLP 108, Split Payment, NT NFS-e Nacional, publicações institucionais, Regulamentos da CBS (Decreto 12.955/2026) e do IBS (Res. CGIBS 6/2026) com suas alterações e Resoluções de governança do CGIBS (Regimento Procedimental, financiamento 2027 e tipologia dos atos) e Notas Técnicas de NF-e, CT-e e NFS-e com IBS/CBS (2026), Decreto 13.133/2026 (alíquotas da CBS sobre combustíveis), MP 1.399/2026 (Imposto Seletivo 2027) e Resoluções CGIBS 16 e 17/2026 (competências) e a segunda rodada de alterações dos regulamentos (Decreto 13.194/2026 e Resolução CGIBS 23/2026)",
-              "reforma-tributaria", 39, 5, "Congresso Nacional / LexML / CGIBS"),
+              "Emenda Constitucional nº 132/2023, LC 214/2025, LC 227/2026, PLP 68, PLP 108, Split Payment, NT NFS-e Nacional, publicações institucionais, Regulamentos da CBS (Decreto 12.955/2026) e do IBS (Res. CGIBS 6/2026) com suas alterações e Resoluções de governança do CGIBS (Regimento Procedimental, financiamento 2027 e tipologia dos atos) e Notas Técnicas de NF-e, CT-e e NFS-e com IBS/CBS (2026), Decreto 13.133/2026 (alíquotas da CBS sobre combustíveis), MP 1.399/2026 (Imposto Seletivo 2027) e Resoluções CGIBS 16 e 17/2026 (competências) e a segunda rodada de alterações dos regulamentos (Decreto 13.194/2026 e Resolução CGIBS 23/2026) e as versões de dezembro de 2026 das Notas Técnicas de NF-e, CT-e e NFS-e (NT NF-e 2026.011 incluída)",
+              "reforma-tributaria", 40, 5, "Congresso Nacional / LexML / CGIBS"),
 
     # =========================================================================
     # PILAR 10: NORMAS CONTÁBEIS (CPC E CFC) E ATOS REGULATÓRIOS DA RFB

@@ -1,10 +1,10 @@
 ---
-titulo: "Nota Técnica CT-e nº 2026.005, versão 1.00, de 30 de outubro de 2026 (Simples Nacional na Reforma Tributária do Consumo)"
+titulo: "Nota Técnica CT-e nº 2026.005, versão 1.01, de 3 de dezembro de 2026 (Simples Nacional na Reforma Tributária do Consumo)"
 esfera: "Federal"
 orgao: "Secretaria Especial da Receita Federal do Brasil / ENCAT - CONFAZ"
 tipo: "Nota Técnica"
 numero: "2026.005"
-data: "2026-10-30"
+data: "2026-12-03"
 ano: "2026"
 tema_tributario: "Reforma Tributária e Transição"
 tributos_afetados: ["IBS", "CBS", "Simples Nacional"]
@@ -12,50 +12,57 @@ situacao: "Em vigor"
 revogada: false
 fonte: "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=Y0nErnoZpsg="
 ementa: "Atualizações para o Simples Nacional no CT-e: tipo de regime de apuração do IBS e da CBS, grupos de valores dos optantes, regras de validação e eventos de tributação do Simples Nacional."
-data_consulta: "2026-11-27"
-versao_texto: "Versão 1.00 (PDF oficial, 30/10/2026)"
+data_consulta: "2026-12-10"
+versao_texto: "Versão 1.01 (PDF oficial, 03/12/2026)"
 ---
 
-# Nota Técnica CT-e nº 2026.005, versão 1.00, de 30 de outubro de 2026 (Simples Nacional na Reforma Tributária do Consumo)
+# Nota Técnica CT-e nº 2026.005, versão 1.01, de 3 de dezembro de 2026 (Simples Nacional na Reforma Tributária do Consumo)
 
-> **Nota editorial.** Texto extraído da camada de texto do PDF oficial da Nota Técnica 2026.005, versão 1.00, divulgado no Portal Nacional do CT-e (12 páginas), consultado em 27/11/2026. A data do documento (30/10/2026) é a de publicação da versão, lida na lista de Notas Técnicas do portal. Versão aprovada ou ratificada pelo Ato Técnico Conjunto Sufis/CGIBS nº 10/2026 (`reguladores/rfb/outros-atos/2026/ato-154369-10-2026.md`). Foram removidos a capa, o sumário, os cabeçalhos e rodapés repetidos e a numeração de página. Os 11 títulos de primeiro nível do sumário viraram seções e o texto de cada uma, com os quadros e os leiautes, ficou em bloco de texto que mantém as colunas do PDF. Figuras e imagens do PDF não foram convertidas. Em caso de dúvida, prevalece o PDF. O portal só entrega o PDF com cookie de sessão; o link da fonte é a página de lista de Notas Técnicas, onde a versão consta como "Publicada em 30/10/2026". Na lista do portal existe uma NT 2026.005 v1.00 com o mesmo título para o BP-e; este documento é a do CT-e.
+> **Nota editorial.** Texto extraído da camada de texto do PDF oficial da Nota Técnica 2026.005, versão 1.01, divulgado no Portal Nacional do CT-e (12 páginas), consultado em 10/12/2026. A data do documento (03/12/2026) é a de publicação da versão, lida na lista de Notas Técnicas do portal. Versão aprovada ou ratificada pelo Ato Técnico Conjunto Sufis/CGIBS nº 13/2026 (`reguladores/rfb/outros-atos/2026/ato-154819-13-2026.md`). Foram removidos a capa, o sumário, os cabeçalhos e rodapés repetidos e a numeração de página. Os 11 títulos de primeiro nível do sumário viraram seções e o texto de cada uma, com os quadros e os leiautes, ficou em bloco de texto que mantém as colunas do PDF. O texto que antecede esses títulos e não consta do sumário ficou em seção própria (NT 2026.005 v1.01; NT 2026.005 v1.01). Figuras e imagens do PDF não foram convertidas. Em caso de dúvida, prevalece o PDF. O portal só entrega o PDF com cookie de sessão; o link da fonte é a página de lista de Notas Técnicas, onde a versão consta como "Publicada em 03/12/2026". Na lista do portal existe uma NT 2026.005 com o mesmo título para o BP-e; este documento é a do CT-e.
+
+## NT 2026.005 v1.01
+
+## NT 2026.005 v1.01
 
 ## Histórico de Alterações / Cronograma
 
 ```text
 Versão                                     Histórico de atualizações                   Implantação    Implantação
                                                                                       Homologação      Produção
-   1.00    Criação de campos da tributação de IBS e da CBS no Simples Nacional          26/10/2026     16/11/2026
+   1.00    Criação de campos da tributação de IBS e da CBS no Simples Nacional
 
-   1.00    Aplicação da Regras de Validação desta NT                                   16/11/2026      14/12/2026
+   1.00    Aplicação da Regras de Validação desta NT
 
    1.00                                                                              Implementação   Implementação
            Evento de Tributação do SN
                                                                                          Futura          Futura
+   1.01    Ajusta datas de produção da criação dos campos e Regras de validação        Implantada      14/12/2026
 ```
 
 ## 1 Introdução
 
 ```text
-Esta Nota Técnica tem por objetivo disciplinar as adequações adicionais nos leiautes do CTe, necessárias à
-implementação das disposições decorrentes da Reforma Tributária do Consumo, regulamentada pela Lei Complementar
-nº 214/2025, aplicáveis às operações realizadas por contribuintes optantes pelo Simples Nacional.
+ Esta Nota Técnica tem por objetivo disciplinar as adequações adicionais nos leiautes do CTe, necessárias à
+ implementação das disposições decorrentes da Reforma Tributária do Consumo, regulamentada pela Lei Complementar
+ nº 214/2025, aplicáveis às operações realizadas por contribuintes optantes pelo Simples Nacional.
 
-As alterações apresentadas visam viabilizar a apuração assistida do Simples Nacional, por meio da captura estruturada,
-em nível de item do documento fiscal eletrônico, das informações indispensáveis ao cálculo da Receita Bruta do Simples
-Nacional (RBSN) e da receita bruta acumulada nos doze meses antecedentes ao mês anterior ao do período de apuração
-(RBT12), bem como ao cálculo do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS)
-no âmbito desse regime.
+ As alterações apresentadas visam viabilizar a apuração assistida do Simples Nacional, por meio da captura estruturada,
+ em nível de item do documento fiscal eletrônico, das informações indispensáveis ao cálculo da Receita Bruta do Simples
+ Nacional (RBSN) e da receita bruta acumulada nos doze meses antecedentes ao mês anterior ao do período de apuração
+ (RBT12), bem como ao cálculo do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS)
+ no âmbito desse regime.
 
-Para atender a esse objetivo, esta Nota Técnica estabelece a inclusão de novos campos e regras de validação destinados
-a identificar:
-       • a situação cadastral e o enquadramento do contribuinte no âmbito do Simples Nacional;
-       • a adequada classificação tributária das operações para fins de incidência do IBS e da CBS;
-       • informações do IBS e da CBS para tributação pelo Simples Nacional.
+ Para atender a esse objetivo, esta Nota Técnica estabelece a inclusão de novos campos e regras de validação destinados
+ a identificar:
+        • a situação cadastral e o enquadramento do contribuinte no âmbito do Simples Nacional;
+        • a adequada classificação tributária das operações para fins de incidência do IBS e da CBS;
+        • informações do IBS e da CBS para tributação pelo Simples Nacional.
 
-Adicionalmente, esta Nota Técnica cria o evento fiscal específico denominado “Evento de Tributação do Simples
-Nacional” (tpEvent = 412140). Este evento será gerado automaticamente pela Administração Tributária, com a finalidade
-de apoiar ações de conformidade das informações fiscais.
+ Adicionalmente, esta Nota Técnica cria o evento fiscal específico denominado “Evento de Tributação do Simples
+ Nacional” (tpEvent = 412140). Este evento será gerado automaticamente pela Administração Tributária, com a finalidade
+ de apoiar ações de conformidade das informações fiscais.
+
+NT 2026.005 v1.01
 ```
 
 ## 2 Orientações Gerais
@@ -235,7 +242,7 @@ e da CBS
      4 (Normal Pendente com Regime Regular):                                             no regime regular
      – O grupo gTribSN NÃO DEVE ser informado.
 
-05   VÁLIDA PARA 2026:                                        Obrig.   316     Rej.      Rejeição: Alíquota da CBS inválida
+05   VÁLIDA PARA 2026:                                        Obrig.   326     Rej.      Rejeição: Alíquota da CBS inválida
      Se informado grupo CBS (gCBS), a alíquota de CBS
      deverá ser de 0,90 % para documento com data de
      emissão no ano de 2026. (Art. 346 da LC 214/25)
@@ -309,7 +316,7 @@ e da CBS
      quando a alíquota de 2027 estiver publicada, ela
      também será aceita para testes ainda em 2026
 
-06   VÁLIDA A PARTIR de 2027:                                            Obrig.   316    Rej.   Rejeição: Alíquota da CBS inválida
+06   VÁLIDA A PARTIR de 2027:                                            Obrig.   326    Rej.   Rejeição: Alíquota da CBS inválida
      A alíquota da CBS (tag: pCBS) deve ser igual a
      alíquota vigente para o período conforme legislação.
      Exceção: Se o cClassTrib possuir indicador de

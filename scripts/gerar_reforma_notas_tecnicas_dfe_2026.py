@@ -1,10 +1,10 @@
 """Lote: Notas Técnicas dos documentos fiscais eletrônicos (NF-e, CT-e e NFS-e) com IBS/CBS, 2026.
 Especialistas: tributos_reforma_transicao (IBS, CBS e Imposto Seletivo) e documentos fiscais eletrônicos (leiautes).
 Documentos:
-- Grupo A (obrigatório): NT NF-e 2025.002 v1.53, 2026.006 v1.01 e 2026.010 v1.00; NT CT-e 2026.004 v1.01;
-  NT NFS-e 009 v1.01 e 010 v1.00;
+- Grupo A (obrigatório): NT NF-e 2025.002 v1.60, 2026.006 v1.02, 2026.010 v1.10 e 2026.011 v1.00; NT CT-e 2026.004 v1.02;
+  NT NFS-e 009 v1.02 e 010 v1.00 (versões aprovadas pelos Atos Técnicos Conjuntos 13 e 14/2026);
 - Grupo B (tentativa; entra só se o PDF baixar, o texto tiver 5.000 caracteres ou mais e trouxer o número e a versão):
-  NT NF-e 2026.005, 2026.007 e 2026.008; NT CT-e 2025.001 e 2026.005; NT NFS-e 008.
+  NT NF-e 2026.005 v1.01, 2026.007 e 2026.008 v1.02; NT CT-e 2025.001 e 2026.005 v1.01; NT NFS-e 008.
 Os PDFs das Notas Técnicas de NF-e e de CT-e só são entregues com cookie de sessão do portal: `baixar_pdf_sessao`
 abre a página de lista e, na mesma sessão, baixa o PDF. Os PDFs de NFS-e vêm do gov.br/nfse, sem cookie.
 Cada PDF é convertido por `converter_nt` (`pdftotext -layout`, sem capa, sumário, cabeçalhos e rodapés repetidos),
@@ -42,6 +42,8 @@ ATC_1 = ("Ato Técnico Conjunto RFB/CGIBS nº 1/2026", ATC + "ato-152654-1-2026.
 ATC_7 = ("Ato Técnico Conjunto Sufis/CGIBS nº 7/2026", ATC + "ato-153887-7-2026.md")
 ATC_8 = ("Ato Técnico Conjunto Sufis/CGIBS nº 8/2026", ATC + "ato-153886-8-2026.md")
 ATC_10 = ("Ato Técnico Conjunto Sufis/CGIBS nº 10/2026", ATC + "ato-154369-10-2026.md")
+ATC_13 = ("Ato Técnico Conjunto Sufis/CGIBS nº 13/2026", ATC + "ato-154819-13-2026.md")
+ATC_14 = ("Ato Técnico Conjunto Sufis/CGIBS nº 14/2026", ATC + "ato-154934-14-2026.md")
 NT_2024_002 = "reforma-tributaria/split-payment/nota-tecnica-nfe-2024-002-ibs-cbs-is.md"
 NT_NFSE_2025 = "reforma-tributaria/cbs-receita-federal/nota-tecnica-nfse-nacional-ibs-cbs.md"
 PASTA = "reforma-tributaria/documentos-fiscais-eletronicos/"
@@ -75,60 +77,68 @@ class NT(NamedTuple):
 
 
 NTS = [
-    NT("A", "nt-nfe-2025-002-v1-53.pdf", "nota-tecnica-nfe-2025-002-v1-53-leiaute-ibs-cbs-is.md",
-       "Nota Técnica NF-e/NFC-e nº 2025.002-RTC, versão 1.53 (Reforma Tributária do Consumo: leiaute de IBS, CBS e IS)",
-       "Nota Técnica", "2025.002", "1.53", "2026-10-30", "portal", ORGAO_DFE, ["IBS", "CBS", "Imposto Seletivo"],
+    NT("A", "nt-nfe-2025-002-v1-60.pdf", "nota-tecnica-nfe-2025-002-v1-60-leiaute-ibs-cbs-is.md",
+       "Nota Técnica NF-e/NFC-e nº 2025.002-RTC, versão 1.60 (Reforma Tributária do Consumo: leiaute de IBS, CBS e IS)",
+       "Nota Técnica", "2025.002", "1.60", "2026-12-04", "portal", ORGAO_DFE, ["IBS", "CBS", "Imposto Seletivo"],
        "Nota técnica de adequação dos leiautes da NF-e (modelo 55) e da NFC-e (modelo 65) para inclusão dos campos e das "
        "regras de validação referentes à Reforma Tributária do Consumo - RTC (IBS, CBS e Imposto Seletivo).",
-       LISTA_NFE, LISTA_NFE, NFE_ARQUIVO + "BMcHSMEoepU=", None, "Portal Nacional da NF-e", ATC_10, "Nota Técnica",
-       [f"Sucede a versão 1.52, aprovada pelo {ATC_8[0]} (`{ATC_8[1]}`). A seção 1 do PDF informa que esta NT substitui, no "
+       LISTA_NFE, LISTA_NFE, NFE_ARQUIVO + "t+PfSKHC1jQ=", None, "Portal Nacional da NF-e", ATC_14, "Nota Técnica",
+       [f"Sucede a versão 1.53, aprovada pelo {ATC_10[0]} (`{ATC_10[1]}`). O portal já lista a versão 1.61, publicada em "
+        "09/12/2026, que nenhum Ato Técnico Conjunto do acervo aprova; o acervo mantém a versão 1.60. A seção 1 do PDF informa que esta NT substitui, no "
         f"âmbito da NF-e e da NFC-e, a NT 2024.002 v1.10 (`{NT_2024_002}`). No PDF, os Anexos I e II só trazem a "
         "indicação \"Tabela a ser publicada\" e os Anexos III e IV remetem à tabela publicada na aba \"Documentos\", opção "
         "\"Diversos\", do Portal Nacional da NF-e; as tabelas não constam do texto."]),
-    NT("A", "nt-nfe-2026-006-v1-01.pdf", "nota-tecnica-nfe-2026-006-v1-01-vinculacao-pagamento-split-payment.md",
-       "Nota Técnica NF-e/NFC-e nº 2026.006, versão 1.01 (Vinculação com a Transação de Pagamento do DF-e, Split Payment)",
-       "Nota Técnica", "2026.006", "1.01", "2026-10-30", "portal", ORGAO_DFE, ["IBS", "CBS", "Split Payment"],
+    NT("A", "nt-nfe-2026-006-v1-02.pdf", "nota-tecnica-nfe-2026-006-v1-02-vinculacao-pagamento-split-payment.md",
+       "Nota Técnica NF-e/NFC-e nº 2026.006, versão 1.02 (Vinculação com a Transação de Pagamento do DF-e, Split Payment)",
+       "Nota Técnica", "2026.006", "1.02", "2026-12-02", "portal", ORGAO_DFE, ["IBS", "CBS", "Split Payment"],
        "Divulga a especificação técnica para a vinculação entre a NF-e ou a NFC-e e a transação financeira sujeita ao split "
        "payment, com o grupo de informações da vinculação e o evento de vinculação da transação de pagamento.",
-       LISTA_NFE, LISTA_NFE, NFE_ARQUIVO + "7xf05PpO4Z0=", None, "Portal Nacional da NF-e", ATC_10, "Nota Técnica",
+       LISTA_NFE, LISTA_NFE, NFE_ARQUIVO + "G/xTZsy3NEA=", None, "Portal Nacional da NF-e", ATC_13, "Nota Técnica",
        [f"Os campos têm caráter preparatório: o split payment está previsto para 2027 e não há exigência de preenchimento "
         f"em produção em 2026 (item 'Histórico de Alterações / Cronograma' do PDF). Complementa a NT 2025.002 "
-        f"(`{PASTA}nota-tecnica-nfe-2025-002-v1-53-leiaute-ibs-cbs-is.md`)."]),
-    NT("A", "nt-nfe-2026-010-v1-00.pdf", "nota-tecnica-nfe-2026-010-v1-00-danfe-reforma-tributaria.md",
-       "Nota Técnica NF-e/NFC-e nº 2026.010, versão 1.00 (DANFE para a Reforma Tributária do Consumo)",
-       "Nota Técnica", "2026.010", "1.00", "2026-10-01", "portal", ORGAO_DFE, ["IBS", "CBS", "Imposto Seletivo"],
+        f"(`{PASTA}nota-tecnica-nfe-2025-002-v1-60-leiaute-ibs-cbs-is.md`)."]),
+    NT("A", "nt-nfe-2026-010-v1-10.pdf", "nota-tecnica-nfe-2026-010-v1-10-danfe-reforma-tributaria.md",
+       "Nota Técnica NF-e/NFC-e nº 2026.010, versão 1.10 (DANFE para a Reforma Tributária do Consumo)",
+       "Nota Técnica", "2026.010", "1.10", "2026-12-07", "portal", ORGAO_DFE, ["IBS", "CBS", "Imposto Seletivo"],
        "Divulga o modelo do DANFE (Documento Auxiliar da NF-e) para a Reforma Tributária do Consumo, com as alterações do "
        "leiaute para a apresentação de IBS, CBS e Imposto Seletivo.",
-       LISTA_NFE, LISTA_NFE, NFE_ARQUIVO + "ugn4MYF5PLg=", None, "Portal Nacional da NF-e", ATC_8, "Nota Técnica",
-       [f"Complementa a NT 2025.002 (`{PASTA}nota-tecnica-nfe-2025-002-v1-53-leiaute-ibs-cbs-is.md`). "
+       LISTA_NFE, LISTA_NFE, NFE_ARQUIVO + "bKlqICSxX2g=", None, "Portal Nacional da NF-e", ATC_14, "Nota Técnica",
+       [f"Complementa a NT 2025.002 (`{PASTA}nota-tecnica-nfe-2025-002-v1-60-leiaute-ibs-cbs-is.md`). "
         "Os dois arquivos de modelo do DANFE que acompanham a NT (vertical e horizontal) não fazem parte do PDF e não foram "
         "incorporados; as páginas finais do PDF trazem um exemplo de DANFE, preservado em bloco de texto, que perde a "
         "formatação visual."]),
-    NT("A", "nt-cte-2026-004-v1-01.pdf", "nota-tecnica-cte-2026-004-v1-01-reforma-tributaria.md",
-       "Nota Técnica CT-e nº 2026.004, versão 1.01 (CT-e, CT-e OS e GTV-e na Reforma Tributária do Consumo: valor líquido, "
+    NT("A", "nt-nfe-2026-011-v1-00.pdf", "nota-tecnica-nfe-2026-011-v1-00-eventos.md",
+       "Nota Técnica NF-e/NFC-e nº 2026.011, versão 1.00 (Eventos da NF-e e da NFC-e na Reforma Tributária do Consumo)",
+       "Nota Técnica", "2026.011", "1.00", "2026-12-07", "portal", ORGAO_DFE, ["IBS", "CBS"],
+       "Divulga os eventos da NF-e e da NFC-e da Reforma Tributária do Consumo, com o leiaute e as regras de validação.",
+       LISTA_NFE, LISTA_NFE, NFE_ARQUIVO + "lCYgbVn2A/A=", None, "Portal Nacional da NF-e", ATC_14, "Nota Técnica",
+       [f"Complementa a NT 2025.002 (`{PASTA}nota-tecnica-nfe-2025-002-v1-60-leiaute-ibs-cbs-is.md`)."]),
+    NT("A", "nt-cte-2026-004-v1-02.pdf", "nota-tecnica-cte-2026-004-v1-02-reforma-tributaria.md",
+       "Nota Técnica CT-e nº 2026.004, versão 1.02 (CT-e, CT-e OS e GTV-e na Reforma Tributária do Consumo: valor líquido, "
        "multa e juros, formas de emissão e crédito presumido)",
-       "Nota Técnica", "2026.004", "1.01", "2026-10-30", "portal", ORGAO_DFE, ["IBS", "CBS"],
+       "Nota Técnica", "2026.004", "1.02", "2026-12-03", "portal", ORGAO_DFE, ["IBS", "CBS"],
        "Nota técnica de adequação dos leiautes do CT-e, do CT-e OS e da GTV-e à Reforma Tributária do Consumo: valor "
        "líquido da prestação, grupo de multa e juros, formas de emissão, CT-e Simplificado e evento de apropriação do "
        "crédito presumido.",
-       LISTA_CTE, LISTA_CTE, CTE_ARQUIVO + "urai6j7wfLM=", None, "Portal Nacional do CT-e", ATC_10, "Conhecimento de Transporte",
+       LISTA_CTE, LISTA_CTE, CTE_ARQUIVO + "FFpcPHMUmas=", None, "Portal Nacional do CT-e", ATC_13, "Conhecimento de Transporte",
        ["Os atos técnicos conjuntos indicam uma NT 2026.004 também para BP-e, NFCom, NF3e, NFAg e NFGas; elas são "
         "documentos próprios dos respectivos portais e não integram o acervo. A versão 1.00 deste CT-e foi aprovada pelo "
-        f"{ATC_8[0]} (`{ATC_8[1]}`)."]),
-    NT("A", "nt-nfse-009-v1-01.pdf", "nota-tecnica-nfse-009-v1-01-leiaute-reforma-tributaria.md",
-       "Nota Técnica SE/CGNFS-e nº 009, versão 1.01 (Leiaute da NFS-e na Reforma Tributária do Consumo)",
-       "Nota Técnica SE/CGNFS-e", "009", "1.01", "2026-09-11", "capa", ORGAO_NFSE, ["IBS", "CBS", "ISSQN"],
+        f"{ATC_8[0]} (`{ATC_8[1]}`) e a 1.01 pelo {ATC_10[0]} (`{ATC_10[1]}`)."]),
+    NT("A", "nt-nfse-009-v1-02.pdf", "nota-tecnica-nfse-009-v1-02-leiaute-reforma-tributaria.md",
+       "Nota Técnica SE/CGNFS-e nº 009, versão 1.02 (Leiaute da NFS-e na Reforma Tributária do Consumo)",
+       "Nota Técnica SE/CGNFS-e", "009", "1.02", "2026-10-23", "capa", ORGAO_NFSE, ["IBS", "CBS", "ISSQN"],
        "Atualiza o leiaute da Nota Fiscal de Serviço Eletrônica (NFS-e) de padrão nacional para a Reforma Tributária do "
        "Consumo: notas de ajuste de IBS/CBS, grupos do IBS e da CBS, Simples Nacional, bens imóveis, comércio exterior, "
        "eventos e condomínios.",
-       f"{NFSE_RTC}/nota-tecnica-009-se-cgnfs-e-v-1-01.pdf", None, f"{NFSE_RTC}/nota-tecnica-009-se-cgnfs-e-v-1-01.pdf",
-       None, "Portal da NFS-e (gov.br/nfse)", ATC_7, "Comitê Gestor da Nota Fiscal de Serviço Eletrônica",
-       ["Os Anexos VI (Leiautes e Regras de Negócio da NFS-e, versão 1.04) e VII (Tabela de Indicadores da Operação, "
-        "versão 1.02) são planilhas .xlsx publicadas no portal da NFS-e "
+       f"{NFSE_RTC}/nt-009-se-cgnfse-v1-02.pdf", None, f"{NFSE_RTC}/nt-009-se-cgnfse-v1-02.pdf",
+       None, "Portal da NFS-e (gov.br/nfse)", ATC_13, "Comitê Gestor da Nota Fiscal de Serviço Eletrônica",
+       ["Os Anexos VI (Leiautes e Regras de Negócio da NFS-e, versão 1.04.02) e VII (Tabela de Indicadores da Operação, "
+        "versão 1.03.00) são planilhas .xlsx publicadas no portal da NFS-e "
         "(https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica) e foram apenas referenciados, sem conversão. "
         f"Complementa ou ajusta as Notas Técnicas anteriores da NFS-e, entre elas a nota técnica nacional com IBS e CBS "
-        f"(`{NT_NFSE_2025}`). A atualização do portal de "
-        "25/11/2026 ainda não tem nota técnica numerada e não consta deste documento."]),
+        f"(`{NT_NFSE_2025}`). Os releases 1, 2 e 3 da NT 009 entraram em "
+        "produção em 07/12/2026, segundo o Ministério da Fazenda. A versão 1.01 foi aprovada pelo "
+        f"{ATC_7[0]} (`{ATC_7[1]}`)."]),
     NT("A", "nt-nfse-via-010-v1-00.pdf", "nota-tecnica-nfse-via-010-v1-00-leiaute.md",
        "Nota Técnica SE/CGNFS-e nº 010, versão 1.00 (Leiaute da NFS-e Via e evento de Manifestação do Adquirente)",
        "Nota Técnica SE/CGNFS-e", "010", "1.00", "2026-09-11", "capa", ORGAO_NFSE, ["IBS", "CBS"],
@@ -140,18 +150,18 @@ NTS = [
        ["O Manual para Emissão da NFS-e Via (versão 1.02) e o Anexo IV (Leiautes RN ADN, planilha) são publicados à parte "
         "no portal da NFS-e e foram apenas referenciados."]),
     # Grupo B
-    NT("B", "nt-nfe-2026-008-v1-01.pdf", "nota-tecnica-nfe-2026-008-v1-01-valor-liquido-produto.md",
-       "Nota Técnica NF-e/NFC-e nº 2026.008, versão 1.01 (Valor Líquido do Produto)",
-       "Nota Técnica", "2026.008", "1.01", "2026-10-30", "portal", ORGAO_DFE, ["IBS", "CBS"],
+    NT("B", "nt-nfe-2026-008-v1-02.pdf", "nota-tecnica-nfe-2026-008-v1-02-valor-liquido-produto.md",
+       "Nota Técnica NF-e/NFC-e nº 2026.008, versão 1.02 (Valor Líquido do Produto)",
+       "Nota Técnica", "2026.008", "1.02", "2026-12-02", "portal", ORGAO_DFE, ["IBS", "CBS"],
        "Divulga a criação de campos para o valor líquido do produto e para o ICMS previsto no pagamento antecipado na "
        "NF-e e na NFC-e, com as regras de validação correspondentes.",
-       LISTA_NFE, LISTA_NFE, None, r"2026\.008 v1\.01 -", "Portal Nacional da NF-e", ATC_10, "Nota Técnica", []),
-    NT("B", "nt-nfe-2026-005-v1-00.pdf", "nota-tecnica-nfe-2026-005-v1-00-simples-nacional.md",
-       "Nota Técnica NF-e/NFC-e nº 2026.005, versão 1.00 (Simples Nacional na Reforma Tributária do Consumo)",
-       "Nota Técnica", "2026.005", "1.00", "2026-10-30", "portal", ORGAO_DFE, ["IBS", "CBS", "Simples Nacional"],
+       LISTA_NFE, LISTA_NFE, None, r"2026\.008 v1\.02 -", "Portal Nacional da NF-e", ATC_13, "Nota Técnica", []),
+    NT("B", "nt-nfe-2026-005-v1-01.pdf", "nota-tecnica-nfe-2026-005-v1-01-simples-nacional.md",
+       "Nota Técnica NF-e/NFC-e nº 2026.005, versão 1.01 (Simples Nacional na Reforma Tributária do Consumo)",
+       "Nota Técnica", "2026.005", "1.01", "2026-12-02", "portal", ORGAO_DFE, ["IBS", "CBS", "Simples Nacional"],
        "Atualizações para o Simples Nacional na NF-e e na NFC-e: informações de IBS e CBS dos optantes e regras de "
        "validação correspondentes.",
-       LISTA_NFE, LISTA_NFE, NFE_ARQUIVO + "HInG7WD5Sj8=", None, "Portal Nacional da NF-e", ATC_10, "Nota Técnica", []),
+       LISTA_NFE, LISTA_NFE, NFE_ARQUIVO + "zSgnErINMF8=", None, "Portal Nacional da NF-e", ATC_13, "Nota Técnica", []),
     NT("B", "nt-nfe-2026-007-v1-11.pdf", "nota-tecnica-nfe-2026-007-v1-11-contribuinte-exclusivo-ibs-cbs.md",
        "Nota Técnica NF-e/NFC-e nº 2026.007, versão 1.11 (Emissão por Contribuinte Exclusivo do IBS/CBS)",
        "Nota Técnica", "2026.007", "1.11", "2026-10-30", "portal", ORGAO_DFE, ["IBS", "CBS"],
@@ -167,15 +177,15 @@ NTS = [
        LISTA_CTE, LISTA_CTE, None, r"CT-e 2025\.001 v\.1\.14b", "Portal Nacional do CT-e",
        None, "Conhecimento de Transporte",
        ["É a última versão da série 2025.001 do CT-e na lista do portal. Alterações posteriores do leiaute constam da NT "
-        f"2026.004 do CT-e (`{PASTA}nota-tecnica-cte-2026-004-v1-01-reforma-tributaria.md`)."]),
-    NT("B", "nt-cte-2026-005-v1-00.pdf", "nota-tecnica-cte-2026-005-v1-00-simples-nacional.md",
-       "Nota Técnica CT-e nº 2026.005, versão 1.00 (Simples Nacional na Reforma Tributária do Consumo)",
-       "Nota Técnica", "2026.005", "1.00", "2026-10-30", "portal", ORGAO_DFE, ["IBS", "CBS", "Simples Nacional"],
+        f"2026.004 do CT-e (`{PASTA}nota-tecnica-cte-2026-004-v1-02-reforma-tributaria.md`)."]),
+    NT("B", "nt-cte-2026-005-v1-01.pdf", "nota-tecnica-cte-2026-005-v1-01-simples-nacional.md",
+       "Nota Técnica CT-e nº 2026.005, versão 1.01 (Simples Nacional na Reforma Tributária do Consumo)",
+       "Nota Técnica", "2026.005", "1.01", "2026-12-03", "portal", ORGAO_DFE, ["IBS", "CBS", "Simples Nacional"],
        "Atualizações para o Simples Nacional no CT-e: tipo de regime de apuração do IBS e da CBS, grupos de valores dos "
        "optantes, regras de validação e eventos de tributação do Simples Nacional.",
-       LISTA_CTE, LISTA_CTE, CTE_ARQUIVO + "AtaVevRXCIQ=", None, "Portal Nacional do CT-e", ATC_10,
+       LISTA_CTE, LISTA_CTE, CTE_ARQUIVO + "U8zlPsEGk4o=", None, "Portal Nacional do CT-e", ATC_13,
        "Conhecimento de Transporte",
-       ["Na lista do portal existe uma NT 2026.005 v1.00 com o mesmo título para o BP-e; este documento é a do CT-e."]),
+       ["Na lista do portal existe uma NT 2026.005 com o mesmo título para o BP-e; este documento é a do CT-e."]),
     NT("B", "nt-nfse-008-v1-02.pdf", "nota-tecnica-nfse-008-v1-02-danfse.md",
        "Nota Técnica SE/CGNFS-e nº 008, versão 1.02 (Especificações técnicas do DANFSe)",
        "Nota Técnica SE/CGNFS-e", "008", "1.02", "2026-07-14", "capa", ORGAO_NFSE, ["IBS", "CBS", "ISSQN"],
@@ -188,8 +198,8 @@ NTS = [
 
 # Linhas de cabeçalho que não chegam a 60% das páginas de uma NT (o PDF muda o cabeçalho no meio do texto)
 CABECALHOS_EXTRAS = {
-    "nt-nfe-2026-010-v1-00.pdf": {"Projeto", "Nota Fiscal Eletrônica", "NT 2026.010 – DANFE Reforma Tributária"},
-    "nt-cte-2026-005-v1-00.pdf": {"Conhecimento de Transporte Eletrônico – Simples Nacional"},
+    "nt-nfe-2026-010-v1-10.pdf": {"Projeto", "Nota Fiscal Eletrônica", "NT 2026.010 – DANFE Reforma Tributária"},
+    "nt-cte-2026-005-v1-01.pdf": {"Conhecimento de Transporte Eletrônico – Simples Nacional"},
 }
 
 
@@ -347,11 +357,16 @@ def titulos_primeiro_nivel(entradas: list) -> list[str]:
     return titulos
 
 
+# Títulos do sumário que o PDF oficial grafa diferente no corpo (sumário -> título que consta no corpo)
+TITULOS_NO_CORPO = {
+    "11 Evento de Cancelamento do Evento de Apropriação de Crédito Presumido": "11 Evento de Solicitação Estorno do Evento de Apropriação",
+}
 def localizar_titulos(linhas: list[str], titulos: list[str]) -> list[tuple[int, int]]:
-    """(primeira linha, última linha) do título de cada seção no corpo, em ordem; título quebrado ocupa até 3 linhas."""
+    """(primeira linha, última linha) do título de cada seção no corpo, em ordem; título quebrado ocupa até 3 linhas.
+    Para os títulos de `TITULOS_NO_CORPO` (sumário e corpo divergem no PDF), vale o título do corpo."""
     posicoes, i = [], 0
     for titulo in titulos:
-        alvo = _normal(titulo)
+        alvo = _normal(TITULOS_NO_CORPO.get(titulo, titulo))
         achado = None
         for j in range(i, len(linhas)):
             acumulado = ""

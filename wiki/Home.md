@@ -20,8 +20,8 @@ Bem-vindo à Wiki oficial do repositório **Tributos** — a base aberta, hipere
 | **10** | **Precedentes Vinculantes e Processo** | Súmulas Vinculantes STF, Repetitivos STJ, Súmulas CARF e PAT Estadual | [Ver Guia](Pilar-10-Jurisprudencia-Vinculante-e-Processo-Fiscal.md) |
 
 ## ⚙️ Arquitetura, Governança e Automação
-- [Arquitetura dos Agentes, Auditoria e Rotina Periódica Local](Arquitetura-dos-Agentes-e-Automacao.md)
-- [Catálogo Completo das 1.445 Normas Catalogadas (`ACERVO.md`)](../ACERVO.md)
+- [Arquitetura dos Agentes, Auditoria e Automação Local](Arquitetura-dos-Agentes-e-Automacao.md)
+- [Catálogo Completo das 1.446 Normas Catalogadas (`ACERVO.md`)](../ACERVO.md)
 - [Quadro de Metas e Cobertura dos 10 Pilares (`PROGRESSO.md`)](../PROGRESSO.md)
 - [Manual de Governança dos Agentes (`AGENT.md`)](../AGENT.md)
 
