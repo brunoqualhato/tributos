@@ -115,17 +115,6 @@ A operação de coleta, higienização, estruturação e versionamento é dividi
 
 ---
 
-## ⏱️ Rotina Periódica Local (a cada 2 horas)
-O repositório possui uma rotina automatizada agendada internamente no Antigravity (`task-606`, cron `0 */2 * * *` com `isDaemon: true`).
-A cada 2 horas, o script [`scripts/rotina_ciclica_2h.py`](scripts/rotina_ciclica_2h.py) é executado na máquina local:
-1. Avança a paginação nas APIs oficiais da Receita Federal e LexML em todos os pilares;
-2. Higieniza links diretos com `tax_link_auditor`;
-3. Valida a integridade dos schemas e respostas de rede com `tax_auditor --rede`;
-4. Atualiza `ACERVO.md`, `PROGRESSO.md` e `WORKLOG.md`;
-5. Cria branch temática com timestamp e abre Pull Request no GitHub.
-
----
-
 ## 📄 Licença
 Dados públicos e textos de leis são de domínio público, nos termos da Lei nº 9.610/1998 (Lei de Direitos Autorais, art. 8º, IV).
 Os scripts de automação, parsing e ferramentas de auditoria estão sob a licença MIT.
