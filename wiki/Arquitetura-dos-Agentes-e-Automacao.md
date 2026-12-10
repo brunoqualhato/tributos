@@ -4,9 +4,6 @@
 O repositório **Tributos** adota o paradigma de agentes autônomos especializados, operando de forma concorrente sobre a base de conhecimento sob as diretrizes do Antigravity.
 
 ## 2. Mapa dos Agentes do Sistema
-- **Orquestração e Agendamento:**
-  - Daemon Cron de 2h agendado internamente no Antigravity (`task-606`).
-  - Script orquestrador local: `scripts/rotina_ciclica_2h.py`.
 - **Agentes Especialistas de Domínio:**
   - `tributos_dividendos`: IRPJ, Lucro Real, JCP, RIR/2018 integral, Offshores e Subvenções.
   - `tributos_folha`: INSS Patronal, CPRB (Lei 14.973/24), RAT/FAP, Sistema S, DCTFWeb.

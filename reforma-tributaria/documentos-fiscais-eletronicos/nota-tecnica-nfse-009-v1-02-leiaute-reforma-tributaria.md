@@ -1,24 +1,24 @@
 ---
-titulo: "Nota Técnica SE/CGNFS-e nº 009, versão 1.01, de 11 de setembro de 2026 (Leiaute da NFS-e na Reforma Tributária do Consumo)"
+titulo: "Nota Técnica SE/CGNFS-e nº 009, versão 1.02, de 23 de outubro de 2026 (Leiaute da NFS-e na Reforma Tributária do Consumo)"
 esfera: "Federal"
 orgao: "Secretaria-Executiva do Comitê Gestor da Nota Fiscal de Serviço Eletrônica de Padrão Nacional (SE/CGNFS-e)"
 tipo: "Nota Técnica SE/CGNFS-e"
 numero: "009"
-data: "2026-09-11"
+data: "2026-10-23"
 ano: "2026"
 tema_tributario: "Reforma Tributária e Transição"
 tributos_afetados: ["IBS", "CBS", "ISSQN"]
 situacao: "Em vigor"
 revogada: false
-fonte: "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nota-tecnica-009-se-cgnfs-e-v-1-01.pdf"
+fonte: "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-009-se-cgnfse-v1-02.pdf"
 ementa: "Atualiza o leiaute da Nota Fiscal de Serviço Eletrônica (NFS-e) de padrão nacional para a Reforma Tributária do Consumo: notas de ajuste de IBS/CBS, grupos do IBS e da CBS, Simples Nacional, bens imóveis, comércio exterior, eventos e condomínios."
-data_consulta: "2026-11-27"
-versao_texto: "Versão 1.01 (PDF oficial, 11/09/2026)"
+data_consulta: "2026-12-10"
+versao_texto: "Versão 1.02 (PDF oficial, 23/10/2026)"
 ---
 
-# Nota Técnica SE/CGNFS-e nº 009, versão 1.01, de 11 de setembro de 2026 (Leiaute da NFS-e na Reforma Tributária do Consumo)
+# Nota Técnica SE/CGNFS-e nº 009, versão 1.02, de 23 de outubro de 2026 (Leiaute da NFS-e na Reforma Tributária do Consumo)
 
-> **Nota editorial.** Texto extraído da camada de texto do PDF oficial da Nota Técnica 009, versão 1.01, divulgado no Portal da NFS-e (gov.br/nfse) (23 páginas), consultado em 27/11/2026. A data do documento (11/09/2026) é a de publicação da versão, lida na capa do PDF. Versão aprovada ou ratificada pelo Ato Técnico Conjunto Sufis/CGIBS nº 7/2026 (`reguladores/rfb/outros-atos/2026/ato-153887-7-2026.md`). Foram removidos a capa, o sumário, os cabeçalhos e rodapés repetidos e a numeração de página. Os 2 títulos de primeiro nível do sumário viraram seções e o texto de cada uma, com os quadros e os leiautes, ficou em bloco de texto que mantém as colunas do PDF. Figuras e imagens do PDF não foram convertidas. Em caso de dúvida, prevalece o PDF. Os Anexos VI (Leiautes e Regras de Negócio da NFS-e, versão 1.04) e VII (Tabela de Indicadores da Operação, versão 1.02) são planilhas .xlsx publicadas no portal da NFS-e (https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica) e foram apenas referenciados, sem conversão. Complementa ou ajusta as Notas Técnicas anteriores da NFS-e, entre elas a nota técnica nacional com IBS e CBS (`reforma-tributaria/cbs-receita-federal/nota-tecnica-nfse-nacional-ibs-cbs.md`). A atualização do portal de 25/11/2026 ainda não tem nota técnica numerada e não consta deste documento.
+> **Nota editorial.** Texto extraído da camada de texto do PDF oficial da Nota Técnica 009, versão 1.02, divulgado no Portal da NFS-e (gov.br/nfse) (25 páginas), consultado em 10/12/2026. A data do documento (23/10/2026) é a de publicação da versão, lida na capa do PDF. Versão aprovada ou ratificada pelo Ato Técnico Conjunto Sufis/CGIBS nº 13/2026 (`reguladores/rfb/outros-atos/2026/ato-154819-13-2026.md`). Foram removidos a capa, o sumário, os cabeçalhos e rodapés repetidos e a numeração de página. Os 2 títulos de primeiro nível do sumário viraram seções e o texto de cada uma, com os quadros e os leiautes, ficou em bloco de texto que mantém as colunas do PDF. Figuras e imagens do PDF não foram convertidas. Em caso de dúvida, prevalece o PDF. Os Anexos VI (Leiautes e Regras de Negócio da NFS-e, versão 1.04.02) e VII (Tabela de Indicadores da Operação, versão 1.03.00) são planilhas .xlsx publicadas no portal da NFS-e (https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica) e foram apenas referenciados, sem conversão. Complementa ou ajusta as Notas Técnicas anteriores da NFS-e, entre elas a nota técnica nacional com IBS e CBS (`reforma-tributaria/cbs-receita-federal/nota-tecnica-nfse-nacional-ibs-cbs.md`). Os releases 1, 2 e 3 da NT 009 entraram em produção em 07/12/2026, segundo o Ministério da Fazenda. A versão 1.01 foi aprovada pelo Ato Técnico Conjunto Sufis/CGIBS nº 7/2026 (`reguladores/rfb/outros-atos/2026/ato-153887-7-2026.md`).
 
 ## 1. Introdução
 
@@ -29,17 +29,17 @@ Notas Técnicas anteriores.
          Junto a esta nota técnica, serão publicados, na seção de documentação técnica do portal da NFS-e
 (https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica), atualizações dos dois anexos listados
 abaixo:
-        •   AnexoVI-LeiautesRN_RTC_IBSCBS-V1.04.01 – NT009.xlsx
-            Este anexo possui o layout da NFS-e com as atualizações consolidadas para os ajustes do padrão
-            nacional, incluindo os novos grupos referentes ao IBS e à CBS (“Leiaute DPS_NFS-e - RT”) e
-            regras de negócio da NFS-e (esse novo layout, ao entrar em Produção, passará a ser identificado
-            como ANEXO_I-SEFIN_ADN-DPS_NFSe-SNNFSe, com a devida identificação de versão);
-        •   AnexoVII-IndOp_IBSCBS_V1.02.01.xlsx
+        2. AnexoVI-LeiautesRN_RTC_IBSCBS-V1.04.02 – NT009.xlsx
+           Este anexo possui o layout da NFS-e com as atualizações consolidadas para os ajustes do padrão
+           nacional, incluindo os novos grupos referentes ao IBS e à CBS (“Leiaute DPS_NFS-e - RT”) e
+           regras de negócio da NFS-e (esse novo layout, ao entrar em Produção, passará a ser identificado
+           como ANEXO_I-SEFIN_ADN-DPS_NFSe-SNNFSe, com a devida identificação de versão);
+     3. AnexoVII-IndOp_IBSCBS_V1.02.01.xlsx
             Composto por uma tabela com os códigos indicadores da operação que são referenciados no campo
             “cIndOp” da DPS. A tabela foi baseada no art. 11 da Lei Complementar – LC Nº 214, de 16 de
             janeiro de 2025.
         Todas as atualizações dos anexos acima, em relação às suas versões anteriores, listadas nos próximos
-tópicos desta NT, em estão destacadas na cor laranja.
+tópicos desta NT, em estão destacadas na cor azul claro.
         Será publicado no portal da NFS-e o cronograma de implantação das funcionalidades e evoluções
 presentes nesta Nota Técnica.
 ```
@@ -116,7 +116,6 @@ NFSe/infNFSe/DPS/infDPS/           tpNFSeCredito    E    N   0-1      2
                            apenas ajustes por documentos), passaram por uma unificação, sendo agora denominado
                            “vAjusteBC”. A alteração visa maior clareza, economia e concentração de campos com o mesmo
                            teor informacional:
-                      •
 NFSe/infNFSe/DPS/infDPS/v                                                       Grupo de informações relativas aos valores para ajuste dos valores
                                     vAjusteBC       G    -   0-1      -
 alores/                                                                                                   de base de cálculo.
@@ -126,10 +125,10 @@ s/vAjusteBC/                                                                    
 NFSe/infNFSe/DPS/infDPS/valore                                                    Valor monetário padrão para ajuste dos valores de base de cálculo do
                                   vAjusteBCISSQN    E    N   0-1    1-15V2
 s/vAjusteBC/                                                                                                     ISSQN
+NFSe/infNFSe/DPS/infDPS/v                                                         Grupo de informações de documento utilizado para ajuste dos
+                                   documentos       G    -   0-1      -
+alores/vAjusteBC/                                                                        valores de base de cálculo (ISSQN e/ou IBS/CBS).
 
-NFSe/infNFSe/DPS/infDPS/v                                                     Grupo de informações de documento utilizado para ajuste dos
-                                  documentos      G    -    0-1     -
-alores/vAjusteBC/                                                                  valores de base de cálculo (ISSQN e/ou IBS/CBS).
 NFSe/infNFSe/DPS/infDPS/v                                   1-
 alores/vAjusteBC/documento        docAjusteBC               10                Grupo de informações de documento utilizado para ajuste dos
 s                                                 G    -    00      -              valores de base de cálculo (ISSQN e/ou IBS/CBS).
@@ -206,86 +205,85 @@ teBC/docFiscalOutro/                              E    C    1-1   1-255         
 NFSe/infNFSe/DPS/infDPS/v
 alores/vAjusteBC/documento         docOutro
 s/docAjusteBC/                                    CG   CG   1-1     -                 Grupo de informações de documento não fiscal.
+NFSe/infNFSe/DPS/infDPS/valore
+s/vAjusteBC/documentos/docAjus       nDoc
+teBC/docOutro/                                    E    C    1-1   1-255                        Número do documento não fiscal.
 
 NFSe/infNFSe/DPS/infDPS/valore
-s/vAjusteBC/documentos/docAjus      nDoc
-teBC/docOutro/                                 E    C   1-1   1-255                       Número do documento não fiscal.
-NFSe/infNFSe/DPS/infDPS/valore
-s/vAjusteBC/documentos/docAjus      xDoc
-teBC/docOutro/                                 E    C   1-1   1-255                      Descrição do documento não fiscal.
+s/vAjusteBC/documentos/docAjus        xDoc
+teBC/docOutro/                                      E    C   1-1   1-255                      Descrição do documento não fiscal.
 NFSe/infNFSe/DPS/infDPS/v
-alores/vAjusteBC/documento         fornec
-s/docAjusteBC/                                 G    -   0-1     -          Grupo de informações do fornecedor do serviço prestado
+alores/vAjusteBC/documento           fornec
+s/docAjusteBC/                                      G    -   0-1     -          Grupo de informações do fornecedor do serviço prestado
 NFSe/infNFSe/DPS/infDPS/valore
-s/vAjusteBC/documentos/docAjus      CNPJ
-teBC/fornec/                                   CE   C   1-1    14           Número da inscrição federal (CNPJ) do fornecedor de serviço.
+s/vAjusteBC/documentos/docAjus        CNPJ
+teBC/fornec/                                       CE    C   1-1    14           Número da inscrição federal (CNPJ) do fornecedor de serviço.
 NFSe/infNFSe/DPS/infDPS/valore
-s/vAjusteBC/documentos/docAjus      CPF
-teBC/fornec/                                   CE   N   1-1    11            Número da inscrição federal (CPF) do fornecedor do serviço.
+s/vAjusteBC/documentos/docAjus        CPF
+teBC/fornec/                                       CE    N   1-1    11            Número da inscrição federal (CPF) do fornecedor do serviço.
 NFSe/infNFSe/DPS/infDPS/valore
-s/vAjusteBC/documentos/docAjus      NIF                               Este elemento só deverá ser preenchido para fornecedores não residentes
-teBC/fornec/                                   CE   C   1-1    40                                    no Brasil.
-                                                                                        Motivo para não informação do NIF:
+s/vAjusteBC/documentos/docAjus        NIF                                  Este elemento só deverá ser preenchido para fornecedores não residentes
+teBC/fornec/                                       CE    C   1-1    40                                    no Brasil.
+                                                                                             Motivo para não informação do NIF:
 
-NFSe/infNFSe/DPS/infDPS/valore    cNaoNIF                                               0 - Não informado na nota de origem;
-s/vAjusteBC/documentos/docAjus                                                                 1 - Dispensado do NIF;
-teBC/fornec/                                   CE   N   1-1    1                              2 - Não exigência do NIF;
+NFSe/infNFSe/DPS/infDPS/valore      cNaoNIF                                                  0 - Não informado na nota de origem;
+s/vAjusteBC/documentos/docAjus                                                                      1 - Dispensado do NIF;
+teBC/fornec/                                       CE    N   1-1    1                              2 - Não exigência do NIF;
 NFSe/infNFSe/DPS/infDPS/valore
-s/vAjusteBC/documentos/docAjus     xNome
-teBC/fornec/                                   E    C   1-1   150                        Nome / Razão Social do fornecedor.
+s/vAjusteBC/documentos/docAjus       xNome
+teBC/fornec/                                        E    C   1-1   150                        Nome / Razão Social do fornecedor.
 NFSe/infNFSe/DPS/infDPS/valore
-s/vAjusteBC/documentos/docAjus      end
-teBC/fornec/                                   G    -   0-1     -                 Grupo de informações do endereço do fornecedor.
+s/vAjusteBC/documentos/docAjus        end
+teBC/fornec/                                        G    -   0-1     -                 Grupo de informações do endereço do fornecedor.
 NFSe/infNFSe/DPS/infDPS/valore
-s/vAjusteBC/documentos/docAjus     endNac
-teBC/fornec/end/                               CG   -   1-1     -                   Grupo de informações do endereço nacional.
+s/vAjusteBC/documentos/docAjus       endNac
+teBC/fornec/end/                                   CG    -   1-1     -                   Grupo de informações do endereço nacional.
 NFSe/infNFSe/DPS/infDPS/valore
-s/vAjusteBC/documentos/docAjus      cMun                                           Código do município do endereço do fornecedor.
-teBC/fornec/end/endNac/                        E    N   1-1    7                                 (Tabela do IBGE)
+s/vAjusteBC/documentos/docAjus        cMun                                              Código do município do endereço do fornecedor.
+teBC/fornec/end/endNac/                             E    N   1-1    7                                 (Tabela do IBGE)
 NFSe/infNFSe/DPS/infDPS/valore
-s/vAjusteBC/documentos/docAjus      CEP                                       Código numérico do Endereçamento Postal nacional (CEP)
-teBC/fornec/end/endNac/                        E    C   1-1    8                            do endereço do fornecedor.
+s/vAjusteBC/documentos/docAjus        CEP                                          Código numérico do Endereçamento Postal nacional (CEP)
+teBC/fornec/end/endNac/                             E    C   1-1    8                            do endereço do fornecedor.
 NFSe/infNFSe/DPS/infDPS/valore
-s/vAjusteBC/documentos/docAjus     endExt
-teBC/fornec/end/                               CG   -   1-1     -                  Grupo de informações do endereço no exterior.
+s/vAjusteBC/documentos/docAjus       endExt
+teBC/fornec/end/                                   CG    -   1-1     -                  Grupo de informações do endereço no exterior.
 NFSe/infNFSe/DPS/infDPS/valore
-s/vAjusteBC/documentos/docAjus      cPais                                      Código do país do endereço do prestador do fornecedor.
-teBC/fornec/end/endExt/                        E    C   1-1    2                               (Tabela de Países ISO)
+s/vAjusteBC/documentos/docAjus        cPais                                         Código do país do endereço do prestador do fornecedor.
+teBC/fornec/end/endExt/                             E    C   1-1    2                               (Tabela de Países ISO)
 NFSe/infNFSe/DPS/infDPS/valore
-s/vAjusteBC/documentos/docAjus    cEndPost
-teBC/fornec/end/endExt/                        E    C   1-1   1-11     Código alfanumérico do Endereçamento Postal no exterior do fornecedor.
+s/vAjusteBC/documentos/docAjus      cEndPost
+teBC/fornec/end/endExt/                             E    C   1-1   1-11     Código alfanumérico do Endereçamento Postal no exterior do fornecedor.
 NFSe/infNFSe/DPS/infDPS/valore
-s/vAjusteBC/documentos/docAjus    xCidade
-teBC/fornec/end/endExt/                        E    C   1-1   1-60                   Nome da cidade no exterior do fornecedor.
+s/vAjusteBC/documentos/docAjus       xCidade
+teBC/fornec/end/endExt/                             E    C   1-1   1-60                   Nome da cidade no exterior do fornecedor.
 NFSe/infNFSe/DPS/infDPS/valore
-s/vAjusteBC/documentos/docAjus   xEstProvReg
-teBC/fornec/end/endExt/                        E    C   1-1   1-60         Estado, província ou região da cidade no exterior do fornecedor.
+s/vAjusteBC/documentos/docAjus     xEstProvReg
+teBC/fornec/end/endExt/                             E    C   1-1   1-60         Estado, província ou região da cidade no exterior do fornecedor.
 NFSe/infNFSe/DPS/infDPS/valore
-s/vAjusteBC/documentos/docAjus      xLgr
-teBC/fornec/                                   E    C   1-1   1-255            Tipo e nome do logradouro do endereço do fornecedor.
+s/vAjusteBC/documentos/docAjus        xLgr
+teBC/fornec/                                        E    C   1-1   1-255            Tipo e nome do logradouro do endereço do fornecedor.
 NFSe/infNFSe/DPS/infDPS/valore
-s/vAjusteBC/documentos/docAjus       nro
-teBC/fornec/                                   E    C   1-1   1-60               Número no logradouro do endereço do fornecedor.
+s/vAjusteBC/documentos/docAjus         nro
+teBC/fornec/                                        E    C   1-1   1-60               Número no logradouro do endereço do fornecedor.
 NFSe/infNFSe/DPS/infDPS/valore
-s/vAjusteBC/documentos/docAjus      xCpl
-teBC/fornec/                                   E    C   0-1   1-156                   Complemento do endereço do fornecedor.
+s/vAjusteBC/documentos/docAjus        xCpl
+teBC/fornec/                                        E    C   0-1   1-156                   Complemento do endereço do fornecedor.
 NFSe/infNFSe/DPS/infDPS/valore
-s/vAjusteBC/documentos/docAjus     xBairro
-teBC/fornec/                                   E    C   1-1   1-60                       Bairro do endereço do fornecedor.
-                                                                                         Número do telefone do fornecedor.
-NFSe/infNFSe/DPS/infDPS/valore                                                  (Preencher com o Código DDD + número do telefone.
-                                    fone
-s/vAjusteBC/documentos/docAjus                                        Nas operações com exterior é permitido informar o código do país + código
-teBC/fornec/                                   E    N   0-1   6-20                      da localidade + número do telefone)
+s/vAjusteBC/documentos/docAjus       xBairro
+teBC/fornec/                                        E    C   1-1   1-60                       Bairro do endereço do fornecedor.
+                                                                                              Número do telefone do fornecedor.
+NFSe/infNFSe/DPS/infDPS/valore                                                       (Preencher com o Código DDD + número do telefone.
+                                      fone
+s/vAjusteBC/documentos/docAjus                                             Nas operações com exterior é permitido informar o código do país + código
+teBC/fornec/                                        E    N   0-1   6-20                      da localidade + número do telefone)
 NFSe/infNFSe/DPS/infDPS/valore
-s/vAjusteBC/documentos/docAjus      email
-teBC/fornec/                                   E    C   0-1   1-80                              E-mail do fornecedor.
+s/vAjusteBC/documentos/docAjus        email
+teBC/fornec/                                        E    C   0-1   1-80                              E-mail do fornecedor.
 
                       •   Para melhor compreensão acerca do novo grupo, foi criada, no AnexoVI-
                           LeiautesRN_RTC_IBSCBS-V1.04.00 – NT009, a tabela “AJUSTE_BC_REPERCUSSÃO”
-
-                            com os tipos de ajuste e os seus respectivos efeitos nas bases de cálculo do ISSQN, do IBS/CBS e
-                            na Receita Bruta do Simples Nacional;
+                          com os tipos de ajuste e os seus respectivos efeitos nas bases de cálculo do ISSQN, do IBS/CBS e
+                          na Receita Bruta do Simples Nacional;
 
                         •   Os tipos de ajuste a seguir, presentes anteriormente em “vDedRed/documentos/docDedRed/
                             tpDedRed” foram descontinuados na unificação em “vAjusteBC”, pelas seguintes razões:
@@ -501,7 +499,7 @@ NFSe/infNFSe/DPS/infDPS/IBSCB
 S/                                                                                                                            0 - Não
                                                                                                                               1 - Sim
 
-                        2.6 Reestruturação das Informações de Operações com Bens Imóveis
+                     2.6 Reestruturação das Informações de Operações com Bens Imóveis
 
                      As informações relativas a operações envolvendo bens imóveis — exceto obras —, que serão
                      formalizadas por meio de NFS-e, tanto aquelas situadas no campo de incidência do ISSQN quanto as
@@ -569,10 +567,10 @@ NFSe/infNFSe/DPS/infDPS/IBSCB
 S/imovel/gLocacao/
                                                                                  na operação de locação, cessão onerosa ou arrendamento de bens
                                                                                                              imóveis)
-NFSe/infNFSe/DPS/infDPS/I                                                     Grupo de informações relativas às unidades imobiliárias objeto
-                                   gUnidImob        G    -    0-99      -
-BSCBS/imovel/                                                                                         da operação
 
+NFSe/infNFSe/DPS/infDPS/I                                                           Grupo de informações relativas às unidades imobiliárias objeto
+                                      gUnidImob          G    -    0-99      -
+BSCBS/imovel/                                                                                               da operação
                                                                                                            Inscrição imobiliária fiscal
 NFSe/infNFSe/DPS/infDPS/IBSCB
                                      inscImobFisc        E    C    0-1     1-30      (código fornecido pela prefeitura para a identificação da obra ou para
@@ -603,7 +601,7 @@ NFSe/infNFSe/DPS/infDPS/IBSCB
 S/imovel/gUnidImob/end
                                                                                            Grupo de informações relativas a valores de ajuste
 NFSe/infNFSe/DPS/infDPS/I        gAjusteBCLocImovei                                      (dedução/redução) da Base de Cálculo do IBS e da CBS
-                                                         G    -    0-10      -
+                                                         G    -   0-1000     -
 BSCBS/imovel/gUnidImob/                   s                                              referentes às operações de locação, cessão onerosa ou
                                                                                                       arrendamento de bens imóveis
                                                                                       Tipo de parcela não integrante da base de cálculo do IBS e da CBS
@@ -1065,76 +1063,76 @@ NFSe/infNFSe/DPS/infDPS/serv/atvEvento/   cMun     E   N    0-1   7
                       Dessa forma, evidenciou-se a necessidade de criação de grupo específico e exclusivo a ser informado
                       nos documentos fiscais que formalizarão essas operações com o objetivo de permitir a sua
                       discriminação através de tipos de cobranças aplicáveis.
-                                                                                              Grupo de informações relativas às operações de
+                                                                                               Grupo de informações relativas às operações de
 NFSe/infNFSe/DPS/infDPS/IBSCBS/                       condominios      G   -   0-1     -
-                                                                                                                  condomínios.
-                                                                                                           Data de vencimento original
-                                                                                                          Ano, Mês e Dia (AAAA-MM-DD)
+                                                                                                                   condomínios.
+                                                                                                            Data de vencimento original
+                                                                                                           Ano, Mês e Dia (AAAA-MM-DD)
 NFSe/infNFSe/DPS/infDPS/IBSCBS/condominios/             dVencOrig      E   D   1-1     -
-                                                                                               (Informar a data de vencimento original das taxas e
-                                                                                              demais valores condominiais cobrados do condômino)
-                                                                                              Grupo de informações das cobranças das taxas e
+                                                                                                (Informar a data de vencimento original das taxas e
+                                                                                               demais valores condominiais cobrados do condômino)
+                                                                                               Grupo de informações das cobranças das taxas e
                                                                                1-
-NFSe/infNFSe/DPS/infDPS/IBSCBS/condominios/            gCobranca       G   -           -          demais valores condominiais cobrados do
+NFSe/infNFSe/DPS/infDPS/IBSCBS/condominios/            gCobranca       G   -           -           demais valores condominiais cobrados do
                                                                                20
-                                                                                                                   condômino.
-                                                                                                            01 - Condomínio Ordinário
-                                                                                                            02 - Condomínio Privativo
-NFSe/infNFSe/DPS/infDPS/IBSCBS/condominios/gCobran                                                 03 - Fundo De Promoção E Propaganda (FPP)
+                                                                                                                    condômino.
+                                                                                                             01 - Condomínio Ordinário
+                                                                                                             02 - Condomínio Privativo
+NFSe/infNFSe/DPS/infDPS/IBSCBS/condominios/gCobran                                                  03 - Fundo De Promoção E Propaganda (FPP)
                                                         tpCobranca     E   N   1-1     2
-ca/                                                                                                           04 - Impostos e Taxas
-                                                                                                              05 - Fundo de Reserva
-                                                                                                               99 - Outra Cobrança
+ca/                                                                                                            04 - Impostos e Taxas
+                                                                                                               05 - Fundo de Reserva
+                                                                                                                99 - Outra Cobrança
 NFSe/infNFSe/DPS/infDPS/IBSCBS/condominios/gCobran
-                                                       xTpCobranca     E   C   0-1   1-150               Descrição do tipo da cobrança.
+                                                       xTpCobranca     E   C   0-1   1-150                Descrição do tipo da cobrança.
 ca/
 NFSe/infNFSe/DPS/infDPS/IBSCBS/condominios/gCobran
-                                                        vCobranca      E   N   1-1   1-15V2                Valor da cobrança em R$.
+                                                        vCobranca      E   N   1-1   1-15V2                  Valor da cobrança em R$.
 ca/
-NFSe/infNFSe/DPS/infDPS/IBSCBS/condominios/                                    0-             Grupo de informações relativas ao detalhamento
+NFSe/infNFSe/DPS/infDPS/IBSCBS/condominios/                                    0-              Grupo de informações relativas ao detalhamento
                                                       gDetCobranca     G   -           -
-gCobranca/                                                                     20                                das cobranças.
-                                                                                                            001 - Cond. Comum CRD
-                                                                                                             002 - Cond. Comum M2
-                                                                                                            003 - Cond. Comum Fixo
-                                                                                                          004 - Cond. Comum Fração
-                                                                                                        005 - Cond. Comum Percentual
-                                                                                                             006 - Condomínio CMM
-                                                                                                              007 - Energia Elétrica
-                                                                                                                    008 - Água
-                                                                                                              009 - Ar Condicionado
-                                                                                                                  010 - Telefone
-                                                                                                                  011 - Internet
-                                                                                                            012 - Controle de Pragas
-                                                                                                                  013 - Exaustão
-                                                                                                                     014 - Gás
-                                                                                                                    015 - IPTU
-                                                                                                                 016 - Taxa Área
-                                                                                                                017 - Manutenção
-                                                                                                                    018 - Multa
+gCobranca/                                                                     20                                 das cobranças.
+                                                                                                             001 - Cond. Comum CRD
+                                                                                                              002 - Cond. Comum M2
+                                                                                                             003 - Cond. Comum Fixo
+                                                                                                           004 - Cond. Comum Fração
+                                                                                                         005 - Cond. Comum Percentual
+                                                                                                              006 - Condomínio CMM
+                                                                                                               007 - Energia Elétrica
+                                                                                                                     008 - Água
+                                                                                                               009 - Ar Condicionado
+                                                                                                                   010 - Telefone
+                                                                                                                   011 - Internet
+                                                                                                             012 - Controle de Pragas
+                                                                                                                   013 - Exaustão
+                                                                                                                      014 - Gás
+                                                                                                                     015 - IPTU
+                                                                                                                  016 - Taxa Área
+                                                                                                                 017 - Manutenção
+                                                                                                                     018 - Multa
 NFSe/infNFSe/DPS/infDPS/IBSCBS/condominios/gCobran
-                                                      tpDetCobranca    E   N   1-1     3                           019 - Seguro
+                                                      tpDetCobranca    E   N   1-1     3                            019 - Seguro
 ca/gDetCobranca/
-                                                                                                              020 - Taxa Bombeiro
-                                                                                                           021 - Taxa Administração
-                                                                                                                 022 - Taxa Foro
-                                                                                                                  023 - Limpeza
-                                                                                                               024 - Taxa de Lixo
-                                                                                                                  025 - Tapume
-                                                                                                            026 - Instalação Alarme
-                                                                                                                 027 - Segurança
-                                                                                                    028 - Fundo de Promoção e Propaganda
-                                                                                                            029 - Análise de Projeto
-                                                                                                             030 - Fundo de Reserva
-                                                                                                            031 - Laudos e Vistorias
-                                                                                                           032 - Detecção de Fumaça
-                                                                                                           033 - Reanálise de Projeto
-                                                                                                                 034 - Taxa Extra
-                                                                                                                 035 - Área Vaga
-                                                                                                        036 - Condomínio Irrecuperável
-                                                                                                                    999 - Outro
+                                                                                                               020 - Taxa Bombeiro
+                                                                                                            021 - Taxa Administração
+                                                                                                                  022 - Taxa Foro
+                                                                                                                   023 - Limpeza
+                                                                                                                024 - Taxa de Lixo
+                                                                                                                   025 - Tapume
+                                                                                                             026 - Instalação Alarme
+                                                                                                                  027 - Segurança
+                                                                                                     028 - Fundo de Promoção e Propaganda
+                                                                                                             029 - Análise de Projeto
+                                                                                                              030 - Fundo de Reserva
+                                                                                                             031 - Laudos e Vistorias
+                                                                                                            032 - Detecção de Fumaça
+                                                                                                            033 - Reanálise de Projeto
+                                                                                                                  034 - Taxa Extra
+                                                                                                                  035 - Área Vaga
+                                                                                                         036 - Condomínio Irrecuperável
+                                                                                                                     999 - Outro
 NFSe/infNFSe/DPS/infDPS/IBSCBS/condominios/gCobran
-                                                      xTpDetCobranca   E   C   0-1   1-150       Descrição do tipo de detalhamento da cobrança.
+                                                      xTpDetCobranca   E   C   0-1   1-150        Descrição do tipo de detalhamento da cobrança.
 ca/gDetCobranca/
 NFSe/infNFSe/DPS/infDPS/IBSCBS/condominios/gCobran                                              Valor detalhado da cobrança em R$ que irá compor
                                                        vDetCobranca    E   N   1-1   1-15V2
@@ -1148,38 +1146,37 @@ NFSe/infNFSe/DPS/infDPS/IBSCBS/condominios/gDescont                             
                                                         tpDesconto     E   N   1-1     1
 o/                                                                                                           2 - Desconto Condicionado
 NFSe/infNFSe/DPS/infDPS/IBSCBS/condominios/gDescont
-                                                        vDesconto      E   N   1-1   1-15V2                Valor do desconto em R$.
+                                                        vDesconto      E   N   1-1   1-15V2                  Valor do desconto em R$.
 o/
-
 NFSe/infNFSe/DPS/infDPS/IBSCBS/condominios/gDescont
-                                                         xTpDesconto        E    C    1-1      1-150    Descrição do tipo do desconto aplicado pelo Condomínio.
+                                                       xTpDesconto     E   C   1-1   1-150    Descrição do tipo do desconto aplicado pelo Condomínio.
 o/
 
                        Nesse sentido, foram realizadas as seguintes atualizações nas fórmulas dos campos “vServ”,
                        “vDescIncond” e “vDescCond”, bem como nas respectivas regras de negócio:
-                                                                                                                Valor monetário do serviço (R$).
+                                                                                                        Valor monetário do serviço (R$).
 
-                                                                                                 OBS1: Para os códigos de tributação nacional do subitem 99.03
-NFSe/infNFSe/DPS/infDPS/valores/vServPrest/             vServ       E   N       1-1   1-15V2     (locações e equiparados), vServ = pCopropriedade x vTotOper
+                                                                                         OBS1: Para os códigos de tributação nacional do subitem 99.03
+NFSe/infNFSe/DPS/infDPS/valores/vServPrest/           vServ       E   N   1-1   1-15V2   (locações e equiparados), vServ = pCopropriedade x vTotOper
 
-                                                                                                 OBS2: Para os códigos de tributação nacional do subitem
-                                                                                                       99.05 (condomínios), vServ = ∑ vCobranca.
-                                                                                                      Valor monetário do desconto incondicionado (R$).
+                                                                                         OBS2: Para os códigos de tributação nacional do subitem
+                                                                                               99.05 (condomínios), vServ = ∑ vCobranca.
+                                                                                              Valor monetário do desconto incondicionado (R$).
 
-                                                                                                 OBS1: Para os códigos de tributação nacional do subitem 99.03,
-                                                                                                       vDescIncond = pCopropriedade x vDescIncondTot
-NFSe/infNFSe/DPS/infDPS/valores/vDescCondIncond/   vDescIncond      E   N       0-1   1-15V2
-                                                                                                 OBS2: Para os códigos de tributação nacional do subitem
-                                                                                                 99.05 (condomínios), vDescIncond = ∑ vDesconto do tipo
-                                                                                                        (tpDesconto) 1 - Desconto Incondicionado.
-                                                                                                        Valor monetário do desconto condicionado (R$).
+                                                                                         OBS1: Para os códigos de tributação nacional do subitem 99.03,
+                                                                                               vDescIncond = pCopropriedade x vDescIncondTot
+NFSe/infNFSe/DPS/infDPS/valores/vDescCondIncond/   vDescIncond    E   N   0-1   1-15V2
+                                                                                         OBS2: Para os códigos de tributação nacional do subitem
+                                                                                         99.05 (condomínios), vDescIncond = ∑ vDesconto do tipo
+                                                                                                (tpDesconto) 1 - Desconto Incondicionado.
+                                                                                                Valor monetário do desconto condicionado (R$).
 
-                                                                                                 OBS1: Para os códigos de tributação nacional do subitem 99.03,
-                                                                                                        vDescCond = pCopropriedade x vDescCondTot)
-NFSe/infNFSe/DPS/infDPS/valores/vDescCondIncond/      vDescCond     E   N       0-1   1-15V2
-                                                                                                 OBS2: Para os códigos de tributação nacional do subitem
-                                                                                                 99.05 (condomínios), vDescCond = ∑ vDesconto do tipo
-                                                                                                        (tpDesconto) 2 - Desconto Condicionado.
+                                                                                         OBS1: Para os códigos de tributação nacional do subitem 99.03,
+                                                                                                vDescCond = pCopropriedade x vDescCondTot)
+NFSe/infNFSe/DPS/infDPS/valores/vDescCondIncond/   vDescCond      E   N   0-1   1-15V2
+                                                                                         OBS2: Para os códigos de tributação nacional do subitem
+                                                                                         99.05 (condomínios), vDescCond = ∑ vDesconto do tipo
+                                                                                                (tpDesconto) 2 - Desconto Condicionado.
 
                        Por último, foi incluída a regra de negócio que trata da obrigatoriedade da informação do grupo
                        “imovel” quando o serviço informado for relacionado a operações de condomínios.
@@ -1190,17 +1187,17 @@ NFSe/infNFSe/DPS/infDPS/valores/vDescCondIncond/      vDescCond     E   N       
                        Com o objetivo de adequar o layout da NFS-e às diferentes hipóteses de tributação previstas para o
                        IBS e a CBS, os campos ‘CST’ e ‘cClassTrib’ foram reposicionados, passando a localizarem-se
                        previamente ao grupo “gIBSCBS”.
-                                                                                            Grupo de informações relativas aos valores do serviço prestado
-NFSe/infNFSe/DPS/infDPS/IBSCBS/                         valores     G   -       1-1   -
-                                                                                                                    para IBS e CBS
-NFSe/infNFSe/DPS/infDPS/IBSCBS/valores/                   trib      G   -       1-1   -       Grupo de informações relacionados aos tributos IBS e CBS
-                                                                                                               Código de Situação Tributária do
-NFSe/infNFSe/DPS/infDPS/IBSCBS/valores/trib/              CST       E   N       1-1   3
-                                                                                                                     IBS e da CBS
-                                                                                                            Código de Classificação Tributária
-NFSe/infNFSe/DPS/infDPS/IBSCBS/valores/trib/           cClassTrib   E   N       1-1   6
-                                                                                                                    do IBS e da CBS
-NFSe/infNFSe/DPS/infDPS/IBSCBS/valores/trib/           gIBSCBS      G   -       0-1   -           Grupo de informações relacionadas ao IBS e à CBS
+                                                                                    Grupo de informações relativas aos valores do serviço prestado
+NFSe/infNFSe/DPS/infDPS/IBSCBS/                       valores     G   -   1-1   -
+                                                                                                            para IBS e CBS
+NFSe/infNFSe/DPS/infDPS/IBSCBS/valores/                 trib      G   -   1-1   -     Grupo de informações relacionados aos tributos IBS e CBS
+                                                                                                       Código de Situação Tributária do
+NFSe/infNFSe/DPS/infDPS/IBSCBS/valores/trib/            CST       E   N   1-1   3
+                                                                                                             IBS e da CBS
+                                                                                                    Código de Classificação Tributária
+NFSe/infNFSe/DPS/infDPS/IBSCBS/valores/trib/         cClassTrib   E   N   1-1   6
+                                                                                                            do IBS e da CBS
+NFSe/infNFSe/DPS/infDPS/IBSCBS/valores/trib/         gIBSCBS      G   -   0-1   -         Grupo de informações relacionadas ao IBS e à CBS
 
                        Essa alteração decorre da necessidade de permitir a identificação prévia do enquadramento tributário
                        da operação por meio do CST e, consequentemente, possibilitando definir se as informações detalhadas
@@ -1212,9 +1209,9 @@ NFSe/infNFSe/DPS/infDPS/IBSCBS/valores/trib/           gIBSCBS      G   -       
                        A modificação torna especialmente viável o correto tratamento dos casos em que não há exigência de
                        preenchimento das informações de tributação do IBS/CBS, em particular para os seguintes códigos de
                        situação tributária:
+                         •      CST 400 – Isenção;
+                         •      CST 410 – Imunidade e não incidência;
 
-  •     CST 400 – Isenção;
-  •     CST 410 – Imunidade e não incidência;
   •     CST 820 – Tributação em documento específico.
 Em decorrência dessa alteração estrutural, determinados campos e grupos relacionados ao IBS/CBS
 passaram a possuir ocorrência facultativa (OCOR. 0-1), uma vez que suas obrigatoriedades passam a
@@ -1250,18 +1247,128 @@ A Calculadora é o motor de cálculo oficial dos tributos da Reforma Tributária
 Projetada para auxiliar os contribuintes na correta emissão dos documentos fiscais, está disponível em
 duas modalidades: versão online, na Plataforma da Reforma Tributária, e offline, em código aberto,
 para ser embarcado nos ERP’s dos contribuintes via API. Além de calcular os valores de CBS, IBS e
-
 IS, esta ferramenta disponibiliza a memória de cálculo, com a respectiva base legal, e gera os grupos
 XML referentes à operação de consumo. Na NFS-e, no processo de autorização/geração do documento,
-há uma integração online com a calculadora para validação de campos, verificação de regras e retorno
-de valores em conformidade.
-  •   Calculadora Online:
-https://consumo.tributos.gov.br/servico/calcular-tributos-consumo/calculadora/regime-geral
-  •   Calculadora Offline:
-https://consumo.tributos.gov.br/servico/calcular-tributos-consumo/calculadora/calculadora-offline
 
-                          CARLOS EDUARDO BURKLE
-                      Auditor Fiscal de Tributos – Londrina/PR
-Secretário-Executivo da Secretaria-Executiva do Comitê Gestor da Nota Fiscal de Serviço
-                       Eletrônica de Padrão Nacional (SE/CGNFS-e)
+                      há uma integração online com a calculadora para validação de campos, verificação de regras e retorno
+                      de valores em conformidade.
+                          •   Calculadora Online:
+                      https://consumo.tributos.gov.br/servico/calcular-tributos-consumo/calculadora/regime-geral
+                          •   Calculadora Offline:
+                      https://consumo.tributos.gov.br/servico/calcular-tributos-consumo/calculadora/calculadora-offline
+
+                      2.17     Alteração na Formação do Identificador ("id") da NFS-e
+
+                      Foi promovida alteração na formação do identificador ("id" ou chave) da NFS-e, por meio da inclusão,
+                      em sua composição (concatenação), da série da DPS: NFSe/infNFSe/DPS/infDPS/serie.
+                      Em decorrência dessa alteração, o código aleatório gerado automaticamente pelo sistema emissor da
+                      NFS-e, anteriormente composto por 9 (nove) posições numéricas, passa a ser composto por 4 (quatro)
+                      posições, permitida a utilização de caracteres alfanuméricos.
+                      A alteração tem por objetivo reduzir a possibilidade de ocorrência de duplicidades na geração do
+                      identificador da NFS-e, especialmente em cenários em que o contribuinte precisa migrar entre
+                      ambientes de emissão. A título de exemplo, destacam-se situações de desenquadramento do
+                      Microempreendedor Individual (MEI), quando o contribuinte deixa de utilizar o Emissor Nacional e
+                      passa a utilizar o sistema próprio disponibilizado pelo município de sua jurisdição.
+
+                                                                        Informar o identificador precedido do literal ‘ID’.
+
+                                                                    A formação do identificador de 53 posições da NFS-e é:
+
+                                                                                            "NFS" +
+                                                                                         Cód.Mun. (7) +
+                                                                                         Amb.Ger. (1) +
+                                                                                Tipo de Inscrição Federal (1) +
+NFSe/infNFSe/   id   ID   C   1-1   53
+                                                                 Inscrição Federal (14 - CPF completar com 000 à esquerda) +
+                                                                                          nNFSe (13) +
+                                                                                      AnoMes Emis. (4) +
+                                                                                      Série da DPS (5) +
+                                                                                       Cód. Aleat. (4) +
+                                                                                             DV (1)
+
+                                             Código numérico de 9 de 4 posições, aleatório, gerado automaticamente pelo sistema gerador da NFS-e.
+
+                      2.18 Criação do grupo de informações referente a emissões por representação do emitente da
+                      NFS-e
+
+                      Com o objetivo de aprimorar os mecanismos de identificação dos responsáveis pela emissão da Nota
+                      Fiscal de Serviços eletrônica – NFS-e, será incorporado ao layout da NFS-e o novo grupo de
+                      informações "emitRepres", destinado ao registro das informações relacionadas à emissão realizada por
+                      representantes do contribuinte.
+                      A implementação está inserida no contexto da funcionalidade de Procuração/Representação no âmbito
+                      da NFS-e, que permitirá a representantes legais e procuradores devidamente autorizados realizarem a
+                      emissão de NFS-e em nome do contribuinte (emitente), observadas as regras de controle de acesso e
+                      autorização estabelecidas pela pa da NFS-e.
+
+                      A criação do grupo "emitRepres" visa possibilitar a identificação clara e inequívoca do responsável
+                      pela emissão da NFS-e quando a operação for realizada por representação legal/procuração,
+                      fortalecendo os mecanismos de governança e rastreabilidade das informações fiscais.
+                      O referido grupo será gerado pela Sefin Nacional e exclusivamente nas hipóteses de emissão realizadas
+                      por representante legal ou procurador devidamente autorizado, não sendo aplicável às emissões
+                      efetuadas diretamente pelo próprio contribuinte.
+                                                                  Grupo de informações exclusivas referentes a emissões por representação do
+NFSe/infNFSe/                emitRepres   G    -   0-1    -
+                                                                                              emitente da NFS-e
+
+                                                                                          Indicador do tipo de representação
+
+NFSe/infNFSe/emitRepres/      indRepres   E    N   1-1    1                              1 - Emissão por Representante Legal
+                                                                                              2 - Emissão por CNPJ Raiz
+                                                                                              3 - Emissão por Procurador
+NFSe/infNFSe/emitRepres/        CNPJ      CE   C   1-1   14            Número da inscrição federal (CNPJ) do representante do emitente da NFS-e.
+NFSe/infNFSe/emitRepres/        CPF       CE   N   1-1   11            Número da inscrição federal (CPF) do representante do emitente da NFS-e.
+
+                      2.19      Reordenação dos campos "xTpDesconto" e "vDesconto" do grupo “gDesconto”
+
+                      Visando padronizar a ordenação dos campos que compõem o layout da NFS-e, os campos
+                      "xTpDesconto" e "vDesconto", do grupo de informações dos descontos concedidos nas taxas e demais
+                      valores condominiais cobrados do condômino ("gDesconto"), foram reordenados, seguindo a lógica
+                      sequencial dos demais grupos de informações do layout da NFS-e.
+                                                                                                    Grupo de informações dos descontos concedidos
+NFSe/infNFSe/DPS/infDPS/IBSCBS/condominios/              gDesconto     G    -    0-10       -      nas taxas e demais valores condominiais cobrados
+                                                                                                                    do condômino.
+                                                                                                                1 - Desconto Incondicionado
+NFSe/infNFSe/DPS/infDPS/IBSCBS/condominios/gDesconto/    tpDesconto    E    N    1-1        1
+                                                                                                                 2 - Desconto Condicionado
+
+NFSe/infNFSe/DPS/infDPS/IBSCBS/condominios/gDesconto/    xTpDesconto   E    C    1-1     1-150    Descrição do tipo do desconto aplicado pelo Condomínio.
+
+NFSe/infNFSe/DPS/infDPS/IBSCBS/condominios/gDesconto/     vDesconto    E    N    1-1     1-15V2                  Valor do desconto em R$.
+
+                      2.20      Mudanças nas regras do campo Tipo de Operação (“tpOper”)
+
+                      Foi promovido ajuste nas regras de preenchimento do campo Tipo de Operação (“tpOper”) para
+                      adequá-las às hipóteses de tributação em regime de caixa da CBS e do IBS previstas na Lei
+                      Complementar nº 214/2025.
+                      Com a alteração, deixam de ser abrangidas pelo campo as operações de cessão onerosa e arrendamento
+                      de bem imóvel, enquadradas no art. 254, inciso III, da referida norma, uma vez que, quando sujeitas à
+                      incidência do ISSQN, não demandam o tratamento de emissão associado à ocorrência de fatos
+                      geradores em momentos distintos.
+                      Dessa forma, no contexto das operações relacionadas a bens imóveis, o preenchimento do “tpOper”
+                      passa a ser aplicável apenas aos serviços de administração e intermediação de bens imóveis (art. 254,
+                      inciso IV), situações em que o fato gerador do IBS/CBS ocorre em momento diverso do fato gerador
+                      do ISSQN, exigindo tratamento específico para a emissão dos documentos fiscais.
+                      A alteração também reforça a correta aplicação do regime tributário específico para operações
+                      imobiliárias, evitando sua utilização em hipóteses não contempladas pela legislação.
+
+                                                                Tipo de Operação com Entes           Campo deve ser informado para as seguintes
+                                                             Governamentais, ou outros serviços         situações previstas na LC 214/2025:
+                                                                   sobre bens imóveis ou
+                                                              operação/serviço continuado:         Aquisição de serviços pela administração pública
+                                                                                                    direta, por autarquias e por fundações públicas:
+                                                              1 – Fornecimento com pagamento                 Art. 10 §2º (Qualquer serviço);
+                                                                           posterior;              Cessão onerosa de bem imóvel: Art. 254 III
+NFSe/infNFSe/DPS/infDPS/IBSCBS/   tpOper   E   N   0-1   1   2 - Recebimento do pagamento com             (Serviço 25.05 da LC 116/2003);
+                                                                  fornecimento já realizado;        Arrendamento de bem imóvel: Art. 254 III
+                                                             3 – Fornecimento com pagamento já            (Serviço 15.09 da LC 116/2003);
+                                                                           realizado;             Administração de bem imóvel: Art. 254 IV (Serviço
+                                                             4 – Recebimento do pagamento com                    17.12 da LC 116/2003);
+                                                                    fornecimento posterior;       Intermediação de bem imóvel: Art. 254 IV (Serviço
+                                                             5 – Fornecimento e recebimento do                   10.05 da LC 116/2003);
+                                                                  pagamento concomitantes;           Serviço Continuado ("indServCont" = 1).
+
+                                               CARLOS EDUARDO BURKLE
+                                           Auditor Fiscal de Tributos – Londrina/PR
+                     Secretário-Executivo da Secretaria-Executiva do Comitê Gestor da Nota Fiscal de Serviço
+                                            Eletrônica de Padrão Nacional (SE/CGNFS-e)
 ```
