@@ -774,3 +774,15 @@ Candidatos P3 descartados (31):
 - Validação: `scripts/auditar.py` com 1445 aprovados e 0 rejeitados; `scripts/progresso.py` em 1445 / 1445 (100.0%); `scripts/catalogo.py` regenerou o ACERVO.md.
 - Metas em `scripts/plano.py`: Marco Constitucional e Leis Complementares (`reforma-tributaria`) de 37 para 39 e Atos Executivos (`reguladores/rfb/outros-atos`) de 657 para 662.
 - Branch temática: `reforma/atualizacao-dezembro-2026-decreto-13194-res-cgibs-23`, sobre a `main`.
+
+## 10/12/2026 — Reforma tributária: Notas Técnicas de DF-e e NFS-e em novas versões, nota sobre a CBS de 10,5% e limpeza da rotina de 2 horas
+- Varredura: versões aprovadas pelos Atos Técnicos Conjuntos nº 13 e nº 14/2026 comparadas com as do acervo, nas listas dos portais da NF-e e do CT-e e na página RTC do portal da NFS-e.
+- Versões atualizadas (8, com os arquivos antigos removidos, pois o acervo guarda só a versão vigente): NT NF-e 2025.002 v1.53 para v1.60; 2026.005 v1.00 para v1.01; 2026.006 v1.01 para v1.02; 2026.008 v1.01 para v1.02; 2026.010 v1.00 para v1.10; NT CT-e 2026.004 v1.01 para v1.02; 2026.005 v1.00 para v1.01; NT SE/CGNFS-e 009 (NFS-e) v1.01 para v1.02 (23/10/2026; Anexos VI v1.04.02 e VII v1.03.00 só referenciados).
+- Incluída (1): NT NF-e/NFC-e 2026.011 v1.00 (eventos da NF-e e da NFC-e), aprovada pelo Ato Técnico Conjunto nº 14/2026.
+- Particularidades: o portal da NF-e já lista a NT 2025.002 v1.61 (09/12/2026), sem Ato Técnico Conjunto no acervo que a aprove; o acervo mantém a v1.60 e a nota do documento registra a v1.61. A NT CT-e 2026.004 v1.02 traz, no sumário, o título da seção 11 diferente do corpo ("Cancelamento do Evento..." no sumário e "Solicitação Estorno do Evento..." no corpo); o gerador ganhou o mapa `TITULOS_NO_CORPO` para esse caso. As NTs BP-e (2026.004, .005 e .006), citadas nos Atos Técnicos 13 e 14, não integram o acervo.
+- Download: o Python não valida a cadeia de certificados do portal da NF-e; os PDFs foram baixados com `curl` (que valida o certificado normalmente) com cookie de sessão e guardados no cache `_fonte/pdf`, de onde o gerador os lê.
+- Outras atualizações: ficha do TCU (`tcu-calculo-referencia-cbs-2027.md`) com a seção "Atualização (10/12/2026)" sobre a alíquota de 10,5% aprovada pelo Senado; remoção da rotina periódica de 2 horas de `wiki/Arquitetura-dos-Agentes-e-Automacao.md` e `wiki/Home.md` (o README já tinha sido ajustado); wiki do Pilar 8 com as versões novas e a linha da NT 2026.011.
+- Pendência 5 de 27/11/2026 (atualização do portal NFS-e): resolvida. Os releases 1, 2 e 3 da NT 009 entraram em produção em 07/12/2026 (Ministério da Fazenda; a Fenacon cita 08/12) e a v1.02 foi incorporada.
+- Validação: `scripts/auditar.py` com 1446 aprovados e 0 rejeitados; `scripts/progresso.py` em 1446 / 1446 (100.0%).
+- Metas em `scripts/plano.py`: Marco Constitucional e Leis Complementares (`reforma-tributaria`) de 39 para 40.
+- Branch temática: `reforma/atualiza-nts-dfe-nfse-e-docs-dez-2026`, encadeada sobre `reforma/atualizacao-dezembro-2026-decreto-13194-res-cgibs-23` (PR nº 124).
