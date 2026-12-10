@@ -45,7 +45,9 @@ ATOS = [
     (154689, "Ato Conjunto RFB / CGIBS nº 8, de 13 de novembro de 2026", "Ato Conjunto", "8", "2026-11-13",
      RFB_CGIBS, ["IBS", "CBS"], "Em vigor", []),
     (154060, "Portaria MF nº 3.074, de 9 de outubro de 2026", "Portaria", "3074", "2026-10-09",
-     MF, ["CBS"], "Em vigor", []),
+     MF, ["CBS"], "Em vigor (Anexo substituído pela Portaria MF nº 3.543/2026)",
+     ["O Anexo foi substituído pela Portaria MF nº 3.543, de 30 de novembro de 2026 (`ato-154804-3543-2026.md`), com efeitos "
+      "a partir de 1º de março de 2027; o texto abaixo é o compilado do Sijut."]),
     (154673, "Portaria RFB nº 763, de 19 de novembro de 2026", "Portaria", "763", "2026-11-19",
      RFB, ["CBS"], "Em vigor",
      ["Dispõe sobre o Piloto RTC-CBS. A Portaria RFB nº 549/2025, que instituiu o piloto inicial, consta no Sijut como "
