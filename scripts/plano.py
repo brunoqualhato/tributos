@@ -204,8 +204,8 @@ PLANO = [
     # PILAR 9: REFORMA TRIBUTÁRIA E TRANSIÇÃO
     # =========================================================================
     ItemPlano("9. Reforma Tributária", "Marco Constitucional e Leis Complementares",
-              "Emenda Constitucional nº 132/2023, LC 214/2025, LC 227/2026, PLP 68, PLP 108, Split Payment, NT NFS-e Nacional, publicações institucionais, Regulamentos da CBS (Decreto 12.955/2026) e do IBS (Res. CGIBS 6/2026) com suas alterações e Resoluções de governança do CGIBS (Regimento Procedimental, financiamento 2027 e tipologia dos atos) e Notas Técnicas de NF-e, CT-e e NFS-e com IBS/CBS (2026), Decreto 13.133/2026 (alíquotas da CBS sobre combustíveis), MP 1.399/2026 (Imposto Seletivo 2027) e Resoluções CGIBS 16 e 17/2026 (competências)",
-              "reforma-tributaria", 37, 5, "Congresso Nacional / LexML / CGIBS"),
+              "Emenda Constitucional nº 132/2023, LC 214/2025, LC 227/2026, PLP 68, PLP 108, Split Payment, NT NFS-e Nacional, publicações institucionais, Regulamentos da CBS (Decreto 12.955/2026) e do IBS (Res. CGIBS 6/2026) com suas alterações e Resoluções de governança do CGIBS (Regimento Procedimental, financiamento 2027 e tipologia dos atos) e Notas Técnicas de NF-e, CT-e e NFS-e com IBS/CBS (2026), Decreto 13.133/2026 (alíquotas da CBS sobre combustíveis), MP 1.399/2026 (Imposto Seletivo 2027) e Resoluções CGIBS 16 e 17/2026 (competências) e a segunda rodada de alterações dos regulamentos (Decreto 13.194/2026 e Resolução CGIBS 23/2026)",
+              "reforma-tributaria", 39, 5, "Congresso Nacional / LexML / CGIBS"),
 
     # =========================================================================
     # PILAR 10: NORMAS CONTÁBEIS (CPC E CFC) E ATOS REGULATÓRIOS DA RFB
@@ -226,8 +226,8 @@ PLANO = [
               "Instruções Normativas vigentes estruturantes da Receita Federal (exceto financeiro), incluindo as INs RFB 2.297/2025, 2.332 e 2.341/2026 sobre benefícios fiscais e as INs RFB 2.272, 2.288, 2.290, 2.314, 2.325 e 2.346 sobre processo fiscal, restituição, beneficiários finais e autorregularização e as INs RFB 2.281, 2.296, 2.315 e 2.343 (IN 1.700/2017) e 2.259, 2.319, 2.329, 2.342 e 2.351 (GloBE) sobre IRPJ e CSLL e as INs RFB 2.253, 2.257, 2.265 e 2.301/2025 e 2.331/2026 sobre IRPF, retenções na fonte e Rearp e as INs RFB 2.289/2025 e 2.321/2026 (IN 2.110/2022) sobre tributação previdenciária e a IN RFB 2.324/2026 sobre suspensão do IPI e a IN RFB 2.278/2025 sobre a e-Financeira de instituições de pagamento",
               "reguladores/rfb/instrucoes-normativas-gerais", 130, 2, "normas.receita.fazenda.gov.br"),
     ItemPlano("10. Contabilidade e Precedentes", "Atos Executivos e Soluções de Consulta",
-              "Soluções de Consulta COSIT/DISIT, Portarias, Atos Declaratórios, Atos Técnicos Conjuntos RFB/CGIBS e atos do Simples Nacional e MEI (Resoluções CGSN 182, 183, 191, 195 e 198 e Portaria Conjunta RFB/PGFN 740/2026) e da regulamentação e do acompanhamento da LC 224/2025 (Portaria MF 1.766, Nota Cosit 207 e Portaria RFB 745/2026) e do processo fiscal e da consensualidade (ADI RFB 2/2026, Portaria RFB 715/2026 e Portaria MF 1.785/2026) e de IRPJ e CSLL (ADI RFB 1, 3 e 5/2026)",
-              "reguladores/rfb/outros-atos", 657, 2, "normas.receita.fazenda.gov.br"),
+              "Soluções de Consulta COSIT/DISIT, Portarias, Atos Declaratórios, Atos Técnicos Conjuntos RFB/CGIBS e atos do Simples Nacional e MEI (Resoluções CGSN 182, 183, 191, 195 e 198 e Portaria Conjunta RFB/PGFN 740/2026) e da regulamentação e do acompanhamento da LC 224/2025 (Portaria MF 1.766, Nota Cosit 207 e Portaria RFB 745/2026) e do processo fiscal e da consensualidade (ADI RFB 2/2026, Portaria RFB 715/2026 e Portaria MF 1.785/2026) e de IRPJ e CSLL (ADI RFB 1, 3 e 5/2026) e da reforma tributária do consumo em dezembro de 2026 (Atos Conjuntos RFB/CGIBS 9 e 10, Atos Técnicos Conjuntos 13 e 14 e Portaria MF 3.543/2026)",
+              "reguladores/rfb/outros-atos", 662, 2, "normas.receita.fazenda.gov.br"),
 ]
 
 def resolver_arquivos(caminho_relativo: str) -> set[Path]:
