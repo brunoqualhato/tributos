@@ -20,11 +20,11 @@ natureza_conteudo: "Síntese editorial; não é transcrição integral"
 
 ## Síntese editorial
 
-A página da Receita apresenta o cronograma associado ao Ato Conjunto RFB/CGIBS nº 4, de 30 de julho de 2026. Publicação de leiaute e início da obrigatoriedade são marcos distintos.
+A página da Receita apresenta o cronograma associado ao Ato Conjunto RFB/CGIBS nº 4, de 30 de julho de 2026, alterado pelo Ato Conjunto nº 7/2026; a linha da DeRE reflete essa alteração, que a página consultada em 05/11/2026 ainda não trazia. Publicação de leiaute e início da obrigatoriedade são marcos distintos.
 
 | Marco | Exemplos de operações ou documentos abrangidos |
 | --- | --- |
-| 15/11/2026 | DeRE, segunda fase: eventos periódicos mensais. |
+| 15/12/2026 | DeRE, segunda fase: eventos periódicos mensais (data original de 15/11/2026, alterada pelo Ato Conjunto RFB/CGIBS nº 7/2026). |
 | 01/12/2026 | Documentos para imóveis, água e saneamento, gás, locações e outras operações específicas. |
 | 01/01/2027 | Documentos de contribuintes do Simples Nacional, Duimp e terceira fase da DeRE. |
 

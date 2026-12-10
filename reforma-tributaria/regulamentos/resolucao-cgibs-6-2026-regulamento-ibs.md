@@ -8,17 +8,17 @@ data: "2026-04-30"
 ano: "2026"
 tema_tributario: "Reforma Tributária e Transição"
 tributos_afetados: ["IBS", "CBS", "Split Payment"]
-situacao: "Em vigor (art. 617 alterado pela Resolução CGIBS nº 13/2026)"
+situacao: "Em vigor (alterada pelas Resoluções CGIBS nº 13/2026 e nº 23/2026)"
 revogada: false
 fonte: "https://www.cgibs.gov.br/upload/arquivos/202604/30084927-res-cgibs-n-6-30-abr-2026-regulamenta-o-ibs.pdf"
 ementa: "Regulamenta o Imposto sobre Bens e Serviços (IBS) e dá outras providências."
-data_consulta: "2026-11-27"
+data_consulta: "2026-12-10"
 versao_texto: "Original (portal do CGIBS, 30/04/2026)"
 ---
 
 # Resolução CGIBS nº 6, de 30 de abril de 2026 (Regulamento do Imposto sobre Bens e Serviços - IBS)
 
-> **Nota editorial.** Texto extraído da camada de texto do PDF oficial divulgado no portal do CGIBS em 30/04/2026 (252 páginas), consultado em 27/11/2026. Foram removidos o sumário e a numeração de página; a sequência dos 617 artigos foi conferida. Sinais gráficos como travessões podem diferir do original; em caso de dúvida, prevalece o PDF. O art. 617 foi alterado pela Resolução CGIBS nº 13, de 22 de julho de 2026 (`resolucao-cgibs-13-2026-altera-regulamento-ibs.md`). Os Anexos I a V são tabelas e foram preservados em blocos de texto que mantêm as colunas do PDF.
+> **Nota editorial.** Texto extraído da camada de texto do PDF oficial divulgado no portal do CGIBS em 30/04/2026 (252 páginas), consultado em 10/12/2026. Foram removidos o sumário e a numeração de página; a sequência dos 617 artigos foi conferida. Sinais gráficos como travessões podem diferir do original; em caso de dúvida, prevalece o PDF. O art. 617 foi alterado pela Resolução CGIBS nº 13, de 22 de julho de 2026 (`resolucao-cgibs-13-2026-altera-regulamento-ibs.md`), e outros dispositivos pela Resolução CGIBS nº 23, de 2 de dezembro de 2026 (`resolucao-cgibs-23-2026-altera-regulamento-ibs.md`); o texto abaixo é o original. Os Anexos I a V são tabelas e foram preservados em blocos de texto que mantêm as colunas do PDF.
 
 RESOLUÇÃO CGIBS Nº 6, DE 30 DE ABRIL DE 2026
 Regulamenta o Imposto sobre Bens e Serviços (IBS) e dá outras providências.

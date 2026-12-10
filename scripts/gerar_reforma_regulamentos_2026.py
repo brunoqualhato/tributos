@@ -33,14 +33,15 @@ def decreto_12955() -> str:
         "esfera": "Federal", "orgao": "Presidência da República", "tipo": "Decreto", "numero": "12955",
         "data": "2026-04-29", "ano": "2026", "tema_tributario": "Reforma Tributária e Transição",
         "tributos_afetados": ["CBS", "IBS", "PIS/Pasep", "Cofins"],
-        "situacao": "Em vigor (alterado pelo Decreto nº 13.075/2026)", "revogada": False,
+        "situacao": "Em vigor (alterado pelos Decretos nº 13.075/2026 e nº 13.194/2026)", "revogada": False,
         "fonte": co.url_normas_leg(urn),
         "ementa": "Regulamenta a Contribuição Social sobre Bens e Serviços - CBS e dá outras providências.",
     }
     notas = [
         "Texto original publicado no Diário Oficial da União de 30/04/2026, obtido em normas.leg.br em "
         f"{co.DATA_CONSULTA_BR}. Os arts. 105, 115 e 619 foram alterados pelo Decreto nº 13.075, de 21 de julho de 2026, "
-        "incorporado ao acervo em documento próprio (`decreto-13075-2026-altera-regulamento-cbs.md`).",
+        "incorporado ao acervo em documento próprio (`decreto-13075-2026-altera-regulamento-cbs.md`). O Decreto nº 13.194, de "
+        "2 de dezembro de 2026 (`decreto-13194-2026-altera-regulamento-cbs.md`), fez nova rodada de alterações; o texto abaixo é o original.",
         "Os anexos do próprio Decreto (por exemplo, o Anexo I de taxas de depreciação e as tabelas do Anexo IV, citados "
         "nos arts. 47 e seguintes) não constam do texto estruturado disponibilizado em normas.leg.br e não foram "
         "incorporados. Para esses anexos, consultar a publicação no DOU. Os anexos do Regulamento do IBS constam do "
@@ -85,7 +86,7 @@ def resolucao_cgibs_6() -> str:
         "esfera": "Federal", "orgao": ORGAO_CGIBS, "tipo": "Resolução", "numero": "6",
         "data": "2026-04-30", "ano": "2026", "tema_tributario": "Reforma Tributária e Transição",
         "tributos_afetados": ["IBS", "CBS", "Split Payment"],
-        "situacao": "Em vigor (art. 617 alterado pela Resolução CGIBS nº 13/2026)", "revogada": False,
+        "situacao": "Em vigor (alterada pelas Resoluções CGIBS nº 13/2026 e nº 23/2026)", "revogada": False,
         "fonte": PDF_RES6,
         "ementa": "Regulamenta o Imposto sobre Bens e Serviços (IBS) e dá outras providências.",
     }
@@ -95,7 +96,8 @@ def resolucao_cgibs_6() -> str:
         "sequência dos 617 artigos foi conferida. Sinais gráficos como travessões podem diferir do original; "
         "em caso de dúvida, prevalece o PDF.",
         "O art. 617 foi alterado pela Resolução CGIBS nº 13, de 22 de julho de 2026 "
-        "(`resolucao-cgibs-13-2026-altera-regulamento-ibs.md`). Os Anexos I a V são tabelas e foram preservados em blocos "
+        "(`resolucao-cgibs-13-2026-altera-regulamento-ibs.md`), e outros dispositivos pela Resolução CGIBS nº 23, de 2 de dezembro de 2026 "
+        "(`resolucao-cgibs-23-2026-altera-regulamento-ibs.md`); o texto abaixo é o original. Os Anexos I a V são tabelas e foram preservados em blocos "
         "de texto que mantêm as colunas do PDF.",
     ]
     extras = {"data_consulta": co.DATA_CONSULTA, "versao_texto": "Original (portal do CGIBS, 30/04/2026)"}

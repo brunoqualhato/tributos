@@ -8,17 +8,17 @@ data: "2026-04-29"
 ano: "2026"
 tema_tributario: "Reforma Tributária e Transição"
 tributos_afetados: ["CBS", "IBS", "PIS/Pasep", "Cofins"]
-situacao: "Em vigor (alterado pelo Decreto nº 13.075/2026)"
+situacao: "Em vigor (alterado pelos Decretos nº 13.075/2026 e nº 13.194/2026)"
 revogada: false
 fonte: "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2026-04-29;12955"
 ementa: "Regulamenta a Contribuição Social sobre Bens e Serviços - CBS e dá outras providências."
-data_consulta: "2026-11-27"
+data_consulta: "2026-12-10"
 versao_texto: "Original (DOU de 30/04/2026)"
 ---
 
 # Decreto nº 12.955, de 29 de abril de 2026 (Regulamento da Contribuição sobre Bens e Serviços - CBS)
 
-> **Nota editorial.** Texto original publicado no Diário Oficial da União de 30/04/2026, obtido em normas.leg.br em 27/11/2026. Os arts. 105, 115 e 619 foram alterados pelo Decreto nº 13.075, de 21 de julho de 2026, incorporado ao acervo em documento próprio (`decreto-13075-2026-altera-regulamento-cbs.md`). Os anexos do próprio Decreto (por exemplo, o Anexo I de taxas de depreciação e as tabelas do Anexo IV, citados nos arts. 47 e seguintes) não constam do texto estruturado disponibilizado em normas.leg.br e não foram incorporados. Para esses anexos, consultar a publicação no DOU. Os anexos do Regulamento do IBS constam do documento da Resolução CGIBS nº 6/2026.
+> **Nota editorial.** Texto original publicado no Diário Oficial da União de 30/04/2026, obtido em normas.leg.br em 10/12/2026. Os arts. 105, 115 e 619 foram alterados pelo Decreto nº 13.075, de 21 de julho de 2026, incorporado ao acervo em documento próprio (`decreto-13075-2026-altera-regulamento-cbs.md`). O Decreto nº 13.194, de 2 de dezembro de 2026 (`decreto-13194-2026-altera-regulamento-cbs.md`), fez nova rodada de alterações; o texto abaixo é o original. Os anexos do próprio Decreto (por exemplo, o Anexo I de taxas de depreciação e as tabelas do Anexo IV, citados nos arts. 47 e seguintes) não constam do texto estruturado disponibilizado em normas.leg.br e não foram incorporados. Para esses anexos, consultar a publicação no DOU. Os anexos do Regulamento do IBS constam do documento da Resolução CGIBS nº 6/2026.
 
 DECRETO Nº 12.955, DE 29 DE ABRIL DE 2026
 

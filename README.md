@@ -1,8 +1,8 @@
 # ⚖️ Legislação Tributária e Normas Contábeis Brasileiras em Markdown
 
 [![Auditoria de Rede](https://img.shields.io/badge/Auditoria%20de%20Integridade-100%25%20Aprovada-brightgreen.svg)](#auditoria-e-integridade)
-[![Normas Catalogadas](https://img.shields.io/badge/Normas%20Catalogadas-1.438-blue.svg)](ACERVO.md)
-[![Cobertura do Plano](https://img.shields.io/badge/Cobertura%20do%20Plano-100%25%20(1.438%2F1.438)-brightgreen.svg)](PROGRESSO.md)
+[![Normas Catalogadas](https://img.shields.io/badge/Normas%20Catalogadas-1.445-blue.svg)](ACERVO.md)
+[![Cobertura do Plano](https://img.shields.io/badge/Cobertura%20do%20Plano-100%25%20(1.445%2F1.445)-brightgreen.svg)](PROGRESSO.md)
 [![Wiki Oficial](https://img.shields.io/badge/Documentação-Wiki%20dos%20Pilares-orange.svg)](wiki/Home.md)
 [![Licença](https://img.shields.io/badge/Licença-Dados%20Abertos%20Oficiais-lightgrey.svg)](#licença)
 
@@ -31,7 +31,7 @@ A base de conhecimento está organizada rigorosamente em torno dos 10 pilares es
 
 ## 📑 Governança e Catálogo Geral
 
-* 📖 **[ACERVO.md](ACERVO.md):** Catálogo geral detalhado de todos os **1.438 documentos catalogados e auditados**, agrupados por tema com metadados e links oficiais diretos.
+* 📖 **[ACERVO.md](ACERVO.md):** Catálogo geral detalhado de todos os **1.445 documentos catalogados e auditados**, agrupados por tema com metadados e links oficiais diretos.
 * 🤖 **[AGENT.md](AGENT.md):** Diretrizes mestras para agentes autônomos, taxonomia, padrões de CommonMark e protocolo de Pull Requests.
 * 📊 **[PROGRESSO.md](PROGRESSO.md):** Quadro comparativo item a item das metas definidas em `scripts/plano.py` (**100,0% de cobertura nos 10 pilares**).
 * 📝 **[WORKLOG.md](WORKLOG.md):** Registro cronológico auditável de coletas, saneamentos de links e execuções de auditoria.
@@ -44,7 +44,7 @@ A base de conhecimento está organizada rigorosamente em torno dos 10 pilares es
 ```
 tributos/
 ├── Home.md                          # 🧭 Dashboard central e MOCs de navegação
-├── ACERVO.md                        # 📖 Catálogo geral dos 1.438 documentos
+├── ACERVO.md                        # 📖 Catálogo geral dos 1.445 documentos
 ├── PROGRESSO.md                     # 📊 Relatório de metas e cobertura do plano
 ├── AGENT.md                         # 🤖 Protocolo e governança de agentes
 ├── WORKLOG.md                       # 📝 Histórico cronológico auditável
@@ -112,17 +112,6 @@ A operação de coleta, higienização, estruturação e versionamento é dividi
 | **`tax_link_auditor`** | Auditoria | Saneamento e validação de URLs oficiais de visualização direta. |
 | **`tax_auditor`** | Auditoria | Validação cruzada de conformidade de schema e teste ativo de rede (`--rede`). |
 | **`tax_git_workflow`** | Versionamento | Commits atômicos, gerenciamento de branches e abertura de PRs via GitHub CLI. |
-
----
-
-## ⏱️ Rotina Periódica Local (a cada 2 horas)
-O repositório possui uma rotina automatizada agendada internamente no Antigravity (`task-606`, cron `0 */2 * * *` com `isDaemon: true`).
-A cada 2 horas, o script [`scripts/rotina_ciclica_2h.py`](scripts/rotina_ciclica_2h.py) é executado na máquina local:
-1. Avança a paginação nas APIs oficiais da Receita Federal e LexML em todos os pilares;
-2. Higieniza links diretos com `tax_link_auditor`;
-3. Valida a integridade dos schemas e respostas de rede com `tax_auditor --rede`;
-4. Atualiza `ACERVO.md`, `PROGRESSO.md` e `WORKLOG.md`;
-5. Cria branch temática com timestamp e abre Pull Request no GitHub.
 
 ---
 
