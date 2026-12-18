@@ -29,12 +29,10 @@ O percentual divulgado não equivale automaticamente à alíquota aplicável a c
 - [Lei Complementar nº 214/2025](../../lei-complementar-214-2025.md): marco da CBS.
 - [Cronograma fiscal](rfb-cronograma-documentos-fiscais.md): obrigações durante a transição.
 
-## Atualização (10/12/2026)
-O plenário do Senado aprovou em 09/12/2026 o projeto de resolução que fixa a alíquota de referência da CBS de 2027 em 10,5%, abaixo dos 11,3% calculados pelo TCU. O relator, senador Eduardo Braga, adotou hiato de conformidade de 12,5% (o TCU usou 15,9%) e ano-base 2024 para a receita estimada contrafactual, e o parecer estabelece alíquota média efetiva de 7,1% na cesta básica padrão. Em 10/12/2026 a lista oficial de Resoluções do Senado ainda terminava na nº 50, sem ato sobre a CBS: o valor de 11,3% desta ficha não é o que vigorará, e a resolução ainda não foi promulgada. Fonte: [Prensa Mercosur](https://prensamercosur.org/2026/12/10/brasil-senado-fixa-em-105-a-aliquota-de-referencia-da-cbs-para-2027-e-muda-calculo-do-hiato-de-conformidade/).
+## Atualização (18/12/2026)
+O Senado aprovou em 09/12/2026 o Projeto de Resolução nº 76/2026, promulgado como Resolução do Senado Federal nº 61, de 10 de dezembro de 2026 (publicada no DOU de 11/12/2026): a alíquota de referência da CBS de 2027 é de **10,5%**, abaixo dos 11,3% calculados pelo TCU, e o redutor das compras públicas é de **39,7%**, abaixo dos 44,2% do cálculo do TCU. O valor de 11,3% desta ficha, portanto, não é o que vigora. O texto da norma está em [resolucao-senado-61-2026-aliquota-referencia-cbs-2027.md](../../resolucao-senado-61-2026-aliquota-referencia-cbs-2027.md). No parecer do relator, senador Eduardo Braga, o hiato de conformidade foi de 12,5% (o TCU usou 15,9%) e o ano-base da receita estimada contrafactual passou a ser só 2024 (fonte: [Prensa Mercosur](https://prensamercosur.org/2026/12/10/brasil-senado-fixa-em-105-a-aliquota-de-referencia-da-cbs-para-2027-e-muda-calculo-do-hiato-de-conformidade/)).
 ## Acompanhamento
-
-Localizar a resolução do Senado que fixar a alíquota e incorporar seu texto oficial em ficha normativa própria.
-
+Sem pendência: a resolução do Senado foi localizada e incorporada em ficha normativa própria.
 ## Fonte
 
 [Publicação oficial](https://portal.tcu.gov.br/imprensa/noticias/tcu-calcula-aliquota-de-referencia-de-113-para-novo-tributo-sobre-consumo). Consultada em 05/11/2026.
