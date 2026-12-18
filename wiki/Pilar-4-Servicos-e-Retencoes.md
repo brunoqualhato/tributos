@@ -36,6 +36,8 @@ Quando uma pessoa jurídica contrata serviços profissionais ou de cessão de m�
 
 - **IN RFB nº 2.257/2025:** [altera a IN RFB nº 1.234/2012](../reguladores/rfb/instrucoes-normativas/2025/ato-143374-2257-2025.md) para dispor sobre a retenção do imposto de renda no aluguel de imóvel de propriedade de Fundo de Investimento Imobiliário.
 - **IN RFB nº 2.331/2026:** [dispõe sobre a retenção de IRRF](../reguladores/rfb/instrucoes-normativas/2026/ato-152155-2331-2026.md) à alíquota de 1,5% sobre comissões, corretagens e demais remunerações pagas por pessoas jurídicas a plataformas digitais, com opção anual pela antecipação do recolhimento pela própria plataforma.
+- **IN RFB nº 2.356/2026:** [dispõe sobre a retenção na fonte do IRRF e da CSLL](../reguladores/rfb/instrucoes-normativas/2026/ato-155214-2356-2026.md) nos pagamentos pela prestação de serviços e pelo fornecimento de bens e serviços nas hipóteses que menciona.
+- **CIDE-Digital:** a [Lei nº 15.588/2026](../federal/leis-ordinarias/lei-15588-2026-cide-digital.md) institui a contribuição devida por agentes econômicos de grande porte da economia digital (exploração da atenção digital, intermediação digital e exploração econômica de dados).
 
 ## 5. Transição do ISS para o Novo Sistema (IBS e CBS)
 Com a [Emenda Constitucional nº 132/2023](../reforma-tributaria/emenda-constitucional-132-2023.md) e a [Lei Complementar nº 214/2025](../reforma-tributaria/lei-complementar-214-2025.md):

@@ -17,6 +17,8 @@ Este pilar compila o regime constitucional e legal de tributação incidente sob
 O [Decreto-Lei nº 57/1966](../federal/decretos-leis/decreto-lei-57-1966.md) foi recepcionado com força de Lei Complementar pelo STJ (Recurso Repetitivo Tema 174):
 - Mesmo que o imóvel esteja localizado na zona urbana do Município, se for comprovadamente utilizado em exploração extrativa, vegetal, agrícola, pecuária ou agroindustrial, **não incide IPTU, mas sim ITR**.
 
+- **ITR e calamidade pública:** a [Lei nº 15.574/2026](../federal/leis-ordinarias/itr/lei-15574-2026-itr-area-utilizada-calamidade.md) altera a Lei nº 9.393/1996 para considerar efetivamente utilizada a área de imóvel rural em área de calamidade pública com frustração de safras ou destruição de pastagens.
+
 ## 4. Precedentes Vinculantes do STF sobre Patrimônio
 - **Imunidade de ITBI na Integralização de Capital ([Tema 796 do STF](../jurisprudencia/precedentes-vinculantes/stf/tema-796-imunidade-itbi-integralizacao-capital-social.md)):** A imunidade em relação ao ITBI não alcança o valor dos bens que exceder o limite do capital social a ser integralizado (reserva de capital).
 - **Competência do IPVA e Domicílio Fiscal ([Tema 708 do STF](../jurisprudencia/precedentes-vinculantes/stf/tema-708-ipva-estado-domicilio-efetivo.md)):** A cobrança do IPVA compete ao Estado em que o veículo deve ser licenciado, segundo o domicílio efetivo ou a sede do proprietário, sendo inconstitucional a exigência concomitante por outro Estado.

@@ -41,7 +41,7 @@ PLANO = [
               "federal/leis-complementares/simples", 4, 1, "normas.leg.br"),
     ItemPlano("1. Legislação Estruturante & Códigos", "Leis Complementares Gerais",
               "Sigilo Bancário (LC 105), Prescrição (LC 118), MEI (LC 128), Convalidação (LC 160), Protesto (LC 208), Código de Defesa do Contribuinte (LC 225/2026) e Solução de Controvérsias no CTN (LC 236/2026) e PIS/Pasep e Cofins na indústria química e petroquímica (LC 228/2026) e Emenda Constitucional 137/2025 (imunidade de IPVA)",
-              "federal/leis-complementares-gerais", 9, 1, "normas.leg.br"),
+              "federal/leis-complementares-gerais", 10, 1, "normas.leg.br"),
     ItemPlano("1. Legislação Estruturante & Códigos", "Benefícios e Incentivos Fiscais",
               "Redução linear de benefícios tributários da União (LC 224/2025 e Decreto 12.808/2025) e regras de exceção de 2026 (LC 229, LC 235, LC 237 e LC 239) Redata (Lei 15.504/2026) e incentivos fiscais ao esporte (LC 222/2025)",
               "federal/beneficios-tributarios", 8, 1, "normas.leg.br"),
@@ -119,7 +119,7 @@ PLANO = [
               "federal/leis-ordinarias/pis-cofins-monofasico", 5, 1, "normas.leg.br"),
     ItemPlano("4. Produtos & Mercadorias", "Leis Federais Estruturantes",
               "PIS/COFINS Geral (Leis 10.637, 10.833, 9.718), Preços de Transferência (14.596), Transação (13.988) e créditos de PIS/Pasep e Cofins (Lei 15.394/2026)",
-              "federal/leis-ordinarias-estruturantes", 15, 1, "normas.leg.br"),
+              "federal/leis-ordinarias-estruturantes", 16, 1, "normas.leg.br"),
     ItemPlano("4. Produtos & Mercadorias", "Comércio Exterior e Aduana",
               "Regulamento Aduaneiro consolidado (Decreto 6.759/2009), Imposto de Importação e remessas postais internacionais (Lei 15.502/2026)",
               "federal/regulamentos/aduana", 4, 1, "normas.leg.br"),
@@ -157,7 +157,7 @@ PLANO = [
               "federal/resolucoes-senado/itcmd", 2, 1, "normas.leg.br"),
     ItemPlano("6. Patrimônio & Herança", "ITR Federal",
               "Lei do ITR (Lei 9.393/1996) e Regulamento do ITR (Decreto 4.382/2002)",
-              "federal/regulamentos/itr", 3, 1, "normas.leg.br"),
+              "federal/regulamentos/itr", 4, 1, "normas.leg.br"),
     ItemPlano("6. Patrimônio & Herança", "ITCMD Estadual",
               "Leis Estaduais do ITCMD das 27 Unidades Federativas (Todas as 27 UFs)",
               "estaduais/*/leis/itcmd", 27, 3, "Assembleias Legislativas"),
@@ -176,7 +176,7 @@ PLANO = [
     # =========================================================================
     ItemPlano("7. Combustíveis e Energia", "CIDE e Lei do Petróleo",
               "CIDE-Combustíveis (Lei 10.336/01, Dec. 5.060/04), Petróleo (Lei 9.478/97), Combustíveis do Futuro (Lei 14.993/24) e Mercado de Carbono SBCE (Lei 15.042/24) e as reduções de PIS/Cofins e Cide sobre gasolina e etanol hidratado (Decretos 13.116, 13.134 e 13.159/2026)",
-              "federal/leis-ordinarias/combustiveis", 12, 1, "normas.leg.br"),
+              "federal/leis-ordinarias/combustiveis", 13, 1, "normas.leg.br"),
     ItemPlano("7. Combustíveis e Energia", "ICMS Monofásico ad rem",
               "Regime Monofásico Uniforme Nacional de Combustíveis (LC 192/2022)",
               "federal/leis-complementares/combustiveis", 2, 1, "normas.leg.br"),
@@ -204,8 +204,8 @@ PLANO = [
     # PILAR 9: REFORMA TRIBUTÁRIA E TRANSIÇÃO
     # =========================================================================
     ItemPlano("9. Reforma Tributária", "Marco Constitucional e Leis Complementares",
-              "Emenda Constitucional nº 132/2023, LC 214/2025, LC 227/2026, PLP 68, PLP 108, Split Payment, NT NFS-e Nacional, publicações institucionais, Regulamentos da CBS (Decreto 12.955/2026) e do IBS (Res. CGIBS 6/2026) com suas alterações e Resoluções de governança do CGIBS (Regimento Procedimental, financiamento 2027 e tipologia dos atos) e Notas Técnicas de NF-e, CT-e e NFS-e com IBS/CBS (2026), Decreto 13.133/2026 (alíquotas da CBS sobre combustíveis), MP 1.399/2026 (Imposto Seletivo 2027) e Resoluções CGIBS 16 e 17/2026 (competências) e a segunda rodada de alterações dos regulamentos (Decreto 13.194/2026 e Resolução CGIBS 23/2026) e as versões de dezembro de 2026 das Notas Técnicas de NF-e, CT-e e NFS-e (NT NF-e 2026.011 incluída)",
-              "reforma-tributaria", 40, 5, "Congresso Nacional / LexML / CGIBS"),
+              "Emenda Constitucional nº 132/2023, LC 214/2025, LC 227/2026, PLP 68, PLP 108, Split Payment, NT NFS-e Nacional, publicações institucionais, Regulamentos da CBS (Decreto 12.955/2026) e do IBS (Res. CGIBS 6/2026) com suas alterações e Resoluções de governança do CGIBS (Regimento Procedimental, financiamento 2027 e tipologia dos atos) e Notas Técnicas de NF-e, CT-e e NFS-e com IBS/CBS (2026), Decreto 13.133/2026 (alíquotas da CBS sobre combustíveis), MP 1.399/2026 (Imposto Seletivo 2027) e Resoluções CGIBS 16 e 17/2026 (competências) e a segunda rodada de alterações dos regulamentos (Decreto 13.194/2026 e Resolução CGIBS 23/2026) e as versões de dezembro de 2026 das Notas Técnicas de NF-e, CT-e e NFS-e (NT NF-e 2026.011 incluída) e a Resolução do Senado 61/2026 (alíquota de referência da CBS em 2027)",
+              "reforma-tributaria", 41, 5, "Congresso Nacional / LexML / CGIBS"),
 
     # =========================================================================
     # PILAR 10: NORMAS CONTÁBEIS (CPC E CFC) E ATOS REGULATÓRIOS DA RFB
@@ -224,10 +224,10 @@ PLANO = [
               "reguladores/carf/sumulas", 11, 2, "carf.fazenda.gov.br"),
     ItemPlano("10. Contabilidade e Precedentes", "Instruções Normativas da RFB (Gerais)",
               "Instruções Normativas vigentes estruturantes da Receita Federal (exceto financeiro), incluindo as INs RFB 2.297/2025, 2.332 e 2.341/2026 sobre benefícios fiscais e as INs RFB 2.272, 2.288, 2.290, 2.314, 2.325 e 2.346 sobre processo fiscal, restituição, beneficiários finais e autorregularização e as INs RFB 2.281, 2.296, 2.315 e 2.343 (IN 1.700/2017) e 2.259, 2.319, 2.329, 2.342 e 2.351 (GloBE) sobre IRPJ e CSLL e as INs RFB 2.253, 2.257, 2.265 e 2.301/2025 e 2.331/2026 sobre IRPF, retenções na fonte e Rearp e as INs RFB 2.289/2025 e 2.321/2026 (IN 2.110/2022) sobre tributação previdenciária e a IN RFB 2.324/2026 sobre suspensão do IPI e a IN RFB 2.278/2025 sobre a e-Financeira de instituições de pagamento",
-              "reguladores/rfb/instrucoes-normativas-gerais", 130, 2, "normas.receita.fazenda.gov.br"),
+              "reguladores/rfb/instrucoes-normativas-gerais", 132, 2, "normas.receita.fazenda.gov.br"),
     ItemPlano("10. Contabilidade e Precedentes", "Atos Executivos e Soluções de Consulta",
-              "Soluções de Consulta COSIT/DISIT, Portarias, Atos Declaratórios, Atos Técnicos Conjuntos RFB/CGIBS e atos do Simples Nacional e MEI (Resoluções CGSN 182, 183, 191, 195 e 198 e Portaria Conjunta RFB/PGFN 740/2026) e da regulamentação e do acompanhamento da LC 224/2025 (Portaria MF 1.766, Nota Cosit 207 e Portaria RFB 745/2026) e do processo fiscal e da consensualidade (ADI RFB 2/2026, Portaria RFB 715/2026 e Portaria MF 1.785/2026) e de IRPJ e CSLL (ADI RFB 1, 3 e 5/2026) e da reforma tributária do consumo em dezembro de 2026 (Atos Conjuntos RFB/CGIBS 9 e 10, Atos Técnicos Conjuntos 13 e 14 e Portaria MF 3.543/2026)",
-              "reguladores/rfb/outros-atos", 662, 2, "normas.receita.fazenda.gov.br"),
+              "Soluções de Consulta COSIT/DISIT, Portarias, Atos Declaratórios, Atos Técnicos Conjuntos RFB/CGIBS e atos do Simples Nacional e MEI (Resoluções CGSN 182, 183, 191, 195 e 198 e Portaria Conjunta RFB/PGFN 740/2026) e da regulamentação e do acompanhamento da LC 224/2025 (Portaria MF 1.766, Nota Cosit 207 e Portaria RFB 745/2026) e do processo fiscal e da consensualidade (ADI RFB 2/2026, Portaria RFB 715/2026 e Portaria MF 1.785/2026) e de IRPJ e CSLL (ADI RFB 1, 3 e 5/2026) e da reforma tributária do consumo em dezembro de 2026 (Atos Conjuntos RFB/CGIBS 9 e 10, Atos Técnicos Conjuntos 13 e 14 e Portaria MF 3.543/2026) e de 04 a 17/12/2026 (Atos Conjuntos RFB/CGIBS 11 a 18, Atos Técnicos Conjuntos 15 e 16, Portarias Conjuntas MF/CGIBS 16 e 17, ADI RFB 10 e Parecer Cosit 23)",
+              "reguladores/rfb/outros-atos", 676, 2, "normas.receita.fazenda.gov.br"),
 ]
 
 def resolver_arquivos(caminho_relativo: str) -> set[Path]:
