@@ -1,136 +1,60 @@
 {
   "resumo": {
-    "total_documentos": 1317,
-    "taxa_conformidade_schema": "98.94%",
-    "documentos_com_inconformidades": 14,
+    "total_documentos": 1479,
+    "taxa_conformidade_schema": "100.00%",
+    "documentos_com_inconformidades": 0,
     "distribuicao_linhas": {
-      "<50": 52,
-      "50-100": 772,
-      ">1000": 168,
-      "301-1000": 149,
-      "101-300": 176
+      "50-100": 823,
+      ">1000": 188,
+      "301-1000": 181,
+      "101-300": 210,
+      "<50": 77
     },
     "distribuicao_esferas": {
       "Federal / Profissional": 103,
-      "Estadual": 194,
+      "Estadual": 189,
       "Estadual / CONFAZ": 56,
       "Estadual / Interestadual": 4,
       "Distrital": 6,
-      "Federal": 904,
+      "Federal": 1085,
       "Municipal": 36
     },
     "distribuicao_temas": {
       "Contabilidade": 77,
-      "Tributário e Contábil Geral": 36,
-      "Dividendos e Renda do Capital": 291,
-      "Produtos e Mercadorias": 236,
-      "Serviços e Retenções": 59,
-      "Folha de Pagamento e Encargos": 417,
-      "Patrimônio, Herança e Veículos": 65,
-      "Processo Tributário e Fiscal": 6,
+      "Tributário e Contábil Geral": 37,
+      "Dividendos e Renda do Capital": 309,
+      "Produtos e Mercadorias": 240,
+      "Serviços e Retenções": 62,
+      "Folha de Pagamento e Encargos": 422,
+      "Patrimônio, Herança e Veículos": 67,
+      "Processo Tributário e Fiscal": 26,
       "Processo e Procedimento Fiscal": 2,
       "Processo Administrativo Tributário": 5,
       "Benefícios Fiscais e Fundos Estaduais": 1,
       "Benefícios Fiscais e Regimes Especiais": 1,
       "Contencioso e Processo Fiscal": 14,
-      "Combustíveis e Energia": 16,
+      "Combustíveis e Energia": 21,
       "Patrimônio, Veículos": 3,
       "Patrimônio, Herança e Doação": 3,
       "Processo Administrativo Fiscal": 1,
-      "Benefícios e Incentivos Fiscais": 2,
+      "Benefícios e Incentivos Fiscais": 23,
       "Agronegócio e Fundos": 7,
       "Fundos Estaduais e Equilíbrio Fiscal": 5,
       "Fundos Agropecuários e Infraestrutura": 2,
       "Incentivos Fiscais e Desenvolvimento": 1,
-      "Processo Administrativo Tributário e Contencioso": 3,
+      "Processo Administrativo Tributário e Contencioso": 2,
       "Fundos de Desenvolvimento e Extra-Orçamentários": 3,
+      "Reforma Tributária e Transição": 108,
       "Folha e Previdência": 3,
-      "Tributação Financeira e IOF": 12,
+      "Tributação Financeira e IOF": 14,
       "Financeiro e Capitais": 1,
       "Serviços e ISS": 15,
-      "Reforma Tributária e Transição": 12,
       "Contabilidade e Precedentes": 4
     },
-    "documentos_aprovados": 1303
+    "documentos_aprovados": 1479
   },
-  "schema_inconformidades": {
-    "frontmatter_invalido": [
-      {
-        "arquivo": "Home.md",
-        "erro": "Frontmatter ausente (arquivo não inicia com ---)"
-      },
-      {
-        "arquivo": "obsidian/MOC-01-Legislacao-Estruturante.md",
-        "erro": "Frontmatter ausente (arquivo não inicia com ---)"
-      },
-      {
-        "arquivo": "obsidian/MOC-02-Dividendos-IRPJ-CSLL.md",
-        "erro": "Frontmatter ausente (arquivo não inicia com ---)"
-      },
-      {
-        "arquivo": "obsidian/MOC-03-Folha-Previdencia.md",
-        "erro": "Frontmatter ausente (arquivo não inicia com ---)"
-      },
-      {
-        "arquivo": "obsidian/MOC-04-ICMS-27-UFs-Produtos.md",
-        "erro": "Frontmatter ausente (arquivo não inicia com ---)"
-      },
-      {
-        "arquivo": "obsidian/MOC-05-ISSQN-26-Capitais-Servicos.md",
-        "erro": "Frontmatter ausente (arquivo não inicia com ---)"
-      },
-      {
-        "arquivo": "obsidian/MOC-06-Patrimonio-ITCMD-IPVA-ITR.md",
-        "erro": "Frontmatter ausente (arquivo não inicia com ---)"
-      },
-      {
-        "arquivo": "obsidian/MOC-07-Combustiveis-Energia.md",
-        "erro": "Frontmatter ausente (arquivo não inicia com ---)"
-      },
-      {
-        "arquivo": "obsidian/MOC-08-Financeiro-IOF.md",
-        "erro": "Frontmatter ausente (arquivo não inicia com ---)"
-      },
-      {
-        "arquivo": "obsidian/MOC-09-Reforma-Tributaria-Dual.md",
-        "erro": "Frontmatter ausente (arquivo não inicia com ---)"
-      },
-      {
-        "arquivo": "obsidian/MOC-10-Contabilidade-Precedentes-CARF.md",
-        "erro": "Frontmatter ausente (arquivo não inicia com ---)"
-      },
-      {
-        "arquivo": "obsidian/MOC-Fundos-Agropecuarios-Art-136-ADCT.md",
-        "erro": "Frontmatter ausente (arquivo não inicia com ---)"
-      },
-      {
-        "arquivo": "obsidian/MOC-Matriz-Interestadual-27-UFs.md",
-        "erro": "Frontmatter ausente (arquivo não inicia com ---)"
-      },
-      {
-        "arquivo": "obsidian/MOC-Processo-Administrativo-Tributario-PAT.md",
-        "erro": "Frontmatter ausente (arquivo não inicia com ---)"
-      }
-    ]
-  },
-  "fontes_inconformidades": {
-    "fonte_vazia": [
-      "Home.md",
-      "obsidian/MOC-01-Legislacao-Estruturante.md",
-      "obsidian/MOC-02-Dividendos-IRPJ-CSLL.md",
-      "obsidian/MOC-03-Folha-Previdencia.md",
-      "obsidian/MOC-04-ICMS-27-UFs-Produtos.md",
-      "obsidian/MOC-05-ISSQN-26-Capitais-Servicos.md",
-      "obsidian/MOC-06-Patrimonio-ITCMD-IPVA-ITR.md",
-      "obsidian/MOC-07-Combustiveis-Energia.md",
-      "obsidian/MOC-08-Financeiro-IOF.md",
-      "obsidian/MOC-09-Reforma-Tributaria-Dual.md",
-      "obsidian/MOC-10-Contabilidade-Precedentes-CARF.md",
-      "obsidian/MOC-Fundos-Agropecuarios-Art-136-ADCT.md",
-      "obsidian/MOC-Matriz-Interestadual-27-UFs.md",
-      "obsidian/MOC-Processo-Administrativo-Tributario-PAT.md"
-    ]
-  },
+  "schema_inconformidades": {},
+  "fontes_inconformidades": {},
   "profundidade_textual": {
     "vazios_sem_corpo": [],
     "micro_resumos_criticos": [
@@ -173,6 +97,94 @@
         "linhas": 49,
         "caracteres": 2585,
         "motivo": "Norma federal/geral de grande porte representada apenas por resumo conciso (< 50 linhas)"
+      },
+      {
+        "arquivo": "federal/beneficios-tributarios/lei-complementar-229-2026-beneficios-tributarios-2026.md",
+        "titulo": "Lei Complementar nº 229, de 30 de março de 2026 (Benefícios Tributários e Despesas Obrigatórias em 2026)",
+        "tipo": "Lei Complementar",
+        "linhas": 45,
+        "caracteres": 3424,
+        "motivo": "Norma federal/geral de grande porte representada apenas por resumo conciso (< 50 linhas)"
+      },
+      {
+        "arquivo": "federal/beneficios-tributarios/lei-complementar-237-2026-altera-lc-229.md",
+        "titulo": "Lei Complementar nº 237, de 15 de setembro de 2026 (Altera a LC 229/2026: Datacenter, Resseguradoras e Programas Federais)",
+        "tipo": "Lei Complementar",
+        "linhas": 47,
+        "caracteres": 4753,
+        "motivo": "Norma federal/geral de grande porte representada apenas por resumo conciso (< 50 linhas)"
+      },
+      {
+        "arquivo": "federal/leis-complementares/iss/lei-complementar-218-2025-iss-guincho-obra.md",
+        "titulo": "Lei Complementar nº 218, de 24 de setembro de 2025 (Altera a LC 116/2003: ISS de guincho e içamento, local da obra)",
+        "tipo": "Lei Complementar",
+        "linhas": 47,
+        "caracteres": 2509,
+        "motivo": "Norma federal/geral de grande porte representada apenas por resumo conciso (< 50 linhas)"
+      },
+      {
+        "arquivo": "federal/leis-ordinarias/itr/lei-15574-2026-itr-area-utilizada-calamidade.md",
+        "titulo": "Lei nº 15.574, de 7 de dezembro de 2026 (ITR: área utilizada em calamidade pública)",
+        "tipo": "Lei",
+        "linhas": 49,
+        "caracteres": 2601,
+        "motivo": "Norma federal/geral de grande porte representada apenas por resumo conciso (< 50 linhas)"
+      },
+      {
+        "arquivo": "federal/regulamentos/ripi/decreto-12665-2025-altera-tipi.md",
+        "titulo": "Decreto nº 12.665, de 10 de outubro de 2025 (Altera a TIPI)",
+        "tipo": "Decreto",
+        "linhas": 39,
+        "caracteres": 2097,
+        "motivo": "Norma federal/geral de grande porte representada apenas por resumo conciso (< 50 linhas)"
+      },
+      {
+        "arquivo": "reforma-tributaria/cgibs/resolucao-cgibs-16-2026-competencia-presidente-obrigatoriedade-dfe.md",
+        "titulo": "Resolução CGIBS nº 16, de 29 de julho de 2026 (Competência do Presidente do Conselho Superior para o ato conjunto de obrigatoriedade dos DF-e)",
+        "tipo": "Resolução",
+        "linhas": 35,
+        "caracteres": 3807,
+        "motivo": "Norma federal/geral de grande porte representada apenas por resumo conciso (< 50 linhas)"
+      },
+      {
+        "arquivo": "reforma-tributaria/cgibs/resolucao-cgibs-5-2026-altera-regimento-interno.md",
+        "titulo": "Resolução CGIBS nº 5, de 30 de abril de 2026 (Altera o Regimento Interno Procedimental)",
+        "tipo": "Resolução",
+        "linhas": 47,
+        "caracteres": 4346,
+        "motivo": "Norma federal/geral de grande porte representada apenas por resumo conciso (< 50 linhas)"
+      },
+      {
+        "arquivo": "reforma-tributaria/regulamentos/resolucao-cgibs-13-2026-altera-regulamento-ibs.md",
+        "titulo": "Resolução CGIBS nº 13, de 22 de julho de 2026 (Altera o Regulamento do IBS)",
+        "tipo": "Resolução",
+        "linhas": 33,
+        "caracteres": 2658,
+        "motivo": "Norma federal/geral de grande porte representada apenas por resumo conciso (< 50 linhas)"
+      },
+      {
+        "arquivo": "reforma-tributaria/resolucao-senado-61-2026-aliquota-referencia-cbs-2027.md",
+        "titulo": "Resolução do Senado Federal nº 61, de 10 de dezembro de 2026 (Alíquota de referência da CBS e redutor das compras públicas em 2027)",
+        "tipo": "Resolução",
+        "linhas": 31,
+        "caracteres": 2795,
+        "motivo": "Norma federal/geral de grande porte representada apenas por resumo conciso (< 50 linhas)"
+      },
+      {
+        "arquivo": "reguladores/rfb/outros-atos/2025/ato-146769-182-2025.md",
+        "titulo": "Resolução CGSN nº 182, de 26 de setembro de 2025",
+        "tipo": "Resolução",
+        "linhas": 38,
+        "caracteres": 1975,
+        "motivo": "Norma federal/geral de grande porte representada apenas por resumo conciso (< 50 linhas)"
+      },
+      {
+        "arquivo": "reguladores/rfb/outros-atos/2026/ato-154194-195-2026.md",
+        "titulo": "Resolução CGSN nº 195, de 21 de outubro de 2026",
+        "tipo": "Resolução",
+        "linhas": 41,
+        "caracteres": 2923,
+        "motivo": "Norma federal/geral de grande porte representada apenas por resumo conciso (< 50 linhas)"
       }
     ],
     "stubs_sinteticos_estaduais": [],
@@ -181,95 +193,53 @@
   "duplicidade_e_fragmentacao": {
     "normas_fatiadas": {
       "PLP_68_2024": {
-        "descricao": "PLP 68/2024 fragmentado artificialmente em 5 arquivos no acervo",
+        "descricao": "Arquivos do PLP 68/2024 presentes no acervo",
         "arquivos": [
-          "reforma-tributaria/plp-68-2024.md",
-          "reforma-tributaria/split-payment/split-payment-modelo-operacional.md"
+          "reforma-tributaria/plp-68-2024.md"
         ]
       }
     },
-    "duplicidades_exatas": {
-      "Lei Complementar Estadual nº 55, de 09 de julho de 1997 (ICMS-AC)": [
-        "estaduais/ac/leis/icms/lei-complementar-396-2022.md",
-        "estaduais/ac/leis/icms/lei-complementar-55-1997.md"
-      ],
-      "Lei Complementar Estadual nº 269, de 8 de dezembro de 2022 (Alíquota Modal 21% e FDI - Piauí)": [
-        "estaduais/pi/leis/icms/lei-7907-2022-aliquota-modal.md",
-        "estaduais/pi/leis/icms/lei-complementar-269-2022-aliquota-modal.md"
-      ],
-      "Lei Estadual nº 6.949, de 11 de janeiro de 2017 (Processo Administrativo Tributário - PAT/PI)": [
-        "estaduais/pi/leis/pat/lei-5025-1998.md",
-        "estaduais/pi/leis/pat/lei-6949-2017.md"
-      ],
-      "Lei Estadual nº 9.176, de 31 de março de 2023 (Alíquota Modal do ICMS de 19% - Sergipe)": [
-        "estaduais/se/leis/icms/lei-9151-2022-aliquota-modal.md",
-        "estaduais/se/leis/icms/lei-9176-2023-aliquota-modal.md"
-      ]
-    },
+    "duplicidades_exatas": {},
     "duplicidades_normativas": {
-      "Lei Complementar 55/1997": [
-        "estaduais/ac/leis/icms/lei-complementar-396-2022.md",
-        "estaduais/ac/leis/icms/lei-complementar-55-1997.md"
-      ],
-      "Lei Complementar 114/2002": [
-        "estaduais/ac/leis/ipva/lei-114-2002.md",
-        "federal/leis-complementares/kandir/lei-complementar-114-2002.md"
-      ],
-      "Lei Complementar 19/1997": [
+      "estaduais/am | Lei Complementar 19/1997": [
         "estaduais/am/leis/icms/lei-19-1997.md",
         "estaduais/am/leis/ipva/lei-19-1997.md",
         "estaduais/am/leis/itcmd/lei-19-1997.md"
       ],
-      "Lei Ordinária Estadual 400/1997": [
+      "estaduais/ap | Lei Ordinária Estadual 400/1997": [
         "estaduais/ap/leis/icms/lei-400-1997.md",
         "estaduais/ap/leis/ipva/lei-400-1997.md",
         "estaduais/ap/leis/itcmd/lei-400-1997.md",
         "estaduais/ap/leis/pat/lei-1411-2009-pat-ap.md"
       ],
-      "Lei Estadual 18305/2023": [
-        "estaduais/ce/leis/icms/lei-18305-2023-aliquota-modal.md",
-        "estaduais/pe/leis/icms/lei-18305-2023-aliquota-modal.md"
-      ],
-      "Lei Estadual 11651/1991": [
+      "estaduais/go | Lei Estadual 11651/1991": [
         "estaduais/go/leis/icms/lei-11651-1991.md",
         "estaduais/go/leis/ipva/lei-11651-1991.md",
         "estaduais/go/leis/itcmd/lei-11651-1991.md"
       ],
-      "Lei Estadual 7799/2002": [
+      "estaduais/ma | Lei Estadual 7799/2002": [
         "estaduais/ma/leis/icms/lei-7799-2002.md",
         "estaduais/ma/leis/ipva/lei-7799-2002.md",
         "estaduais/ma/leis/itcmd/lei-7799-2002.md"
       ],
-      "Decreto Estadual 48589/2023": [
-        "estaduais/mg/ricms/decreto-48589-2023-tts-corredor-importacao-ecommerce-mg.md",
-        "estaduais/mg/ricms/decreto-48589-2023.md"
-      ],
-      "Lei Complementar 269/2022": [
-        "estaduais/pi/leis/icms/lei-7907-2022-aliquota-modal.md",
-        "estaduais/pi/leis/icms/lei-complementar-269-2022-aliquota-modal.md"
-      ],
-      "Lei Ordinária 6949/2017": [
-        "estaduais/pi/leis/pat/lei-5025-1998.md",
-        "estaduais/pi/leis/pat/lei-6949-2017.md"
-      ],
-      "Lei Ordinária 18573/2015": [
+      "estaduais/pr | Lei Ordinária 18573/2015": [
         "estaduais/pr/leis/fundos/lei-18573-2015-fecop.md",
         "estaduais/pr/leis/itcmd/lei-18573-2015.md"
       ],
-      "Lei Ordinária Estadual 59/1993": [
+      "estaduais/rr | Lei Ordinária Estadual 59/1993": [
         "estaduais/rr/leis/icms/lei-59-1993.md",
         "estaduais/rr/leis/ipva/lei-59-1993.md",
         "estaduais/rr/leis/itcmd/lei-59-1993.md"
       ],
-      "Lei Ordinária 9176/2023": [
-        "estaduais/se/leis/icms/lei-9151-2022-aliquota-modal.md",
-        "estaduais/se/leis/icms/lei-9176-2023-aliquota-modal.md"
-      ],
-      "Medida Provisória 2158-35/2001": [
+      "federal | Medida Provisória 2158-35/2001": [
         "federal/leis-ordinarias/offshores/mp-2158-35-2001-tributacao-universal.md",
         "federal/leis-ordinarias/pis-cofins/mp-2158-35-2001-art-13-pis-folha-salarios.md"
       ],
-      "Notícia institucional Sem número/2026": [
+      "federal | Nota Técnica 2026.005/2026": [
+        "reforma-tributaria/documentos-fiscais-eletronicos/nota-tecnica-cte-2026-005-v1-02-simples-nacional.md",
+        "reforma-tributaria/documentos-fiscais-eletronicos/nota-tecnica-nfe-2026-005-v1-01-simples-nacional.md"
+      ],
+      "federal | Notícia institucional Sem número/2026": [
         "reforma-tributaria/publicacoes/2026/ana-adequacao-tarifas-saneamento-cbs.md",
         "reforma-tributaria/publicacoes/2026/tcu-calculo-referencia-cbs-2027.md"
       ]
@@ -281,66 +251,16 @@
     "inconsistencias_flag_revogada": []
   },
   "qualidade_corpo": {
-    "html_residual": [
-      {
-        "arquivo": "obsidian/MOC-Processo-Administrativo-Tributario-PAT.md",
-        "contagem": 8,
-        "tags": [
-          "<br>"
-        ]
-      }
-    ],
+    "html_residual": [],
     "mojibake_e_caracteres_corrompidos": [],
     "html_entities_residuais": [],
     "marcadores_raspagem_lexml": [],
     "scraping_boilerplate": [],
-    "tabelas_quebradas": [
-      {
-        "arquivo": "obsidian/MOC-01-Legislacao-Estruturante.md",
-        "motivo": "Linhas com pipes sem linha delimitadora de cabeçalho"
-      },
-      {
-        "arquivo": "obsidian/MOC-02-Dividendos-IRPJ-CSLL.md",
-        "motivo": "Linhas com pipes sem linha delimitadora de cabeçalho"
-      },
-      {
-        "arquivo": "obsidian/MOC-03-Folha-Previdencia.md",
-        "motivo": "Linhas com pipes sem linha delimitadora de cabeçalho"
-      },
-      {
-        "arquivo": "obsidian/MOC-06-Patrimonio-ITCMD-IPVA-ITR.md",
-        "motivo": "Linhas com pipes sem linha delimitadora de cabeçalho"
-      },
-      {
-        "arquivo": "obsidian/MOC-07-Combustiveis-Energia.md",
-        "motivo": "Linhas com pipes sem linha delimitadora de cabeçalho"
-      },
-      {
-        "arquivo": "obsidian/MOC-08-Financeiro-IOF.md",
-        "motivo": "Linhas com pipes sem linha delimitadora de cabeçalho"
-      },
-      {
-        "arquivo": "obsidian/MOC-10-Contabilidade-Precedentes-CARF.md",
-        "motivo": "Linhas com pipes sem linha delimitadora de cabeçalho"
-      }
-    ],
+    "tabelas_quebradas": [],
     "ausencia_titulo_h1": [],
     "inconsistencias_nomenclatura_arquivo": []
   },
   "detalhes_por_arquivo": {
-    "Home.md": {
-      "linhas": 41,
-      "caracteres": 3821,
-      "tipo": "",
-      "titulo": "",
-      "situacao": "",
-      "erros": [
-        "Frontmatter ausente (arquivo não inicia com ---)",
-        "Campo 'fonte' vazio ou nulo"
-      ],
-      "avisos": [],
-      "conforme": false
-    },
     "contabil/cfc/ctg-07-evidenciacao-relatorios.md": {
       "linhas": 87,
       "caracteres": 10088,
@@ -1373,7 +1293,7 @@
     },
     "estaduais/ac/leis/icms/lei-4076-2022-aliquota-modal.md": {
       "linhas": 253,
-      "caracteres": 7543,
+      "caracteres": 7534,
       "tipo": "Lei Complementar",
       "titulo": "Lei Complementar nº 422, de 26 de dezembro de 2022 (Alíquota Modal de 19% ICMS-AC)",
       "situacao": "Em vigor",
@@ -1381,19 +1301,9 @@
       "avisos": [],
       "conforme": true
     },
-    "estaduais/ac/leis/icms/lei-complementar-396-2022.md": {
-      "linhas": 2350,
-      "caracteres": 288830,
-      "tipo": "Lei Complementar",
-      "titulo": "Lei Complementar Estadual nº 55, de 09 de julho de 1997 (ICMS-AC)",
-      "situacao": "Em vigor; consolidação oficial atualizada",
-      "erros": [],
-      "avisos": [],
-      "conforme": true
-    },
     "estaduais/ac/leis/icms/lei-complementar-55-1997.md": {
       "linhas": 2350,
-      "caracteres": 288837,
+      "caracteres": 288807,
       "tipo": "Lei Complementar",
       "titulo": "Lei Complementar Estadual nº 55, de 09 de julho de 1997 (ICMS-AC)",
       "situacao": "Em vigor; consolidação oficial atualizada",
@@ -1403,7 +1313,7 @@
     },
     "estaduais/ac/leis/ipva/lei-114-2002.md": {
       "linhas": 579,
-      "caracteres": 53929,
+      "caracteres": 53907,
       "tipo": "Lei Complementar",
       "titulo": "Lei Complementar Estadual nº 114, de 30 de dezembro de 2002 (IPVA-AC)",
       "situacao": "Em vigor; consolidação oficial atualizada",
@@ -1413,7 +1323,7 @@
     },
     "estaduais/ac/leis/itcmd/lei-112-2002.md": {
       "linhas": 475,
-      "caracteres": 32512,
+      "caracteres": 32450,
       "tipo": "Lei Complementar",
       "titulo": "Lei Complementar Estadual nº 112, de 30 de dezembro de 2002 (ITCMD-AC)",
       "situacao": "Em vigor; consolidação oficial atualizada",
@@ -1423,7 +1333,7 @@
     },
     "estaduais/ac/leis/pat/lei-3616-2020-pat-ac.md": {
       "linhas": 323,
-      "caracteres": 16513,
+      "caracteres": 16473,
       "tipo": "Lei Estadual",
       "titulo": "Lei Estadual nº 3.616, de 16 de março de 2020 (PAT / Processo Tributário AC)",
       "situacao": "Em vigor; consolidação oficial atualizada",
@@ -1433,7 +1343,7 @@
     },
     "estaduais/ac/ricms/decreto-008-1998.md": {
       "linhas": 18006,
-      "caracteres": 2031678,
+      "caracteres": 2031518,
       "tipo": "Decreto Estadual",
       "titulo": "Decreto nº 008, de 26 de janeiro de 1998 (RICMS-AC)",
       "situacao": "Em vigor; consolidação oficial atualizada",
@@ -1453,7 +1363,7 @@
     },
     "estaduais/al/leis/icms/lei-8779-2022-aliquota-modal.md": {
       "linhas": 68,
-      "caracteres": 3313,
+      "caracteres": 3314,
       "tipo": "Lei Ordinária",
       "titulo": "Lei Estadual nº 8.779, de 20 de dezembro de 2022 (Alíquota Modal do ICMS de Alagoas)",
       "situacao": "Em vigor",
@@ -1505,7 +1415,7 @@
     },
     "estaduais/am/leis/icms/lei-19-1997.md": {
       "linhas": 6456,
-      "caracteres": 434572,
+      "caracteres": 431359,
       "tipo": "Lei Complementar",
       "titulo": "Lei Complementar Estadual nº 19/1997 — Código Tributário do Estado do Amazonas (ICMS)",
       "situacao": "Em vigor; redações históricas preservadas",
@@ -1515,7 +1425,7 @@
     },
     "estaduais/am/leis/icms/lei-6107-2022-aliquota-modal.md": {
       "linhas": 700,
-      "caracteres": 33821,
+      "caracteres": 33521,
       "tipo": "Lei Estadual",
       "titulo": "Lei Estadual nº 6.107, de 23 de dezembro de 2022 (FPS / Alíquotas AM)",
       "situacao": "Em vigor",
@@ -1525,7 +1435,7 @@
     },
     "estaduais/am/leis/icms/lei-complementar-242-2022.md": {
       "linhas": 702,
-      "caracteres": 40368,
+      "caracteres": 40058,
       "tipo": "Lei Complementar",
       "titulo": "Lei Complementar nº 242, de 29 de dezembro de 2022 (ICMS-AM)",
       "situacao": "Em vigor",
@@ -1535,7 +1445,7 @@
     },
     "estaduais/am/leis/ipva/lei-19-1997.md": {
       "linhas": 850,
-      "caracteres": 48943,
+      "caracteres": 48531,
       "tipo": "Lei Complementar",
       "titulo": "Lei Complementar Estadual nº 19/1997 — recorte do IPVA do Amazonas",
       "situacao": "Em vigor; redações históricas preservadas",
@@ -1545,7 +1455,7 @@
     },
     "estaduais/am/leis/itcmd/lei-19-1997.md": {
       "linhas": 1136,
-      "caracteres": 64051,
+      "caracteres": 63496,
       "tipo": "Lei Complementar",
       "titulo": "Lei Complementar Estadual nº 19/1997 — recorte do ITCMD do Amazonas",
       "situacao": "Em vigor; redações históricas preservadas",
@@ -1555,7 +1465,7 @@
     },
     "estaduais/am/leis/pat/decreto-4564-1979-rpaf-am.md": {
       "linhas": 5936,
-      "caracteres": 360162,
+      "caracteres": 357241,
       "tipo": "Decreto Estadual",
       "titulo": "Decreto nº 4.564, de 14 de março de 1979 (RPAF - Processo Tributário Administrativo AM)",
       "situacao": "Em vigor; consolidação oficial atualizada",
@@ -1575,7 +1485,7 @@
     },
     "estaduais/am/ricms/decreto-20686-1999.md": {
       "linhas": 35002,
-      "caracteres": 2482233,
+      "caracteres": 2464969,
       "tipo": "Decreto Estadual",
       "titulo": "Decreto nº 20.686, de 28 de dezembro de 1999 (RICMS/AM)",
       "situacao": "Em vigor; consolidação oficial atualizada",
@@ -1585,7 +1495,7 @@
     },
     "estaduais/am/ricms/lei-2826-2003-incentivos-zfm-pim-am.md": {
       "linhas": 9602,
-      "caracteres": 577928,
+      "caracteres": 573188,
       "tipo": "Lei Estadual",
       "titulo": "Lei Estadual nº 2.826, de 29 de setembro de 2003 (Incentivos Fiscais ZFM/PIM - Amazonas)",
       "situacao": "Em vigor; consolidação oficial atualizada",
@@ -1604,8 +1514,8 @@
       "conforme": true
     },
     "estaduais/ap/leis/icms/lei-400-1997.md": {
-      "linhas": 4974,
-      "caracteres": 399009,
+      "linhas": 4973,
+      "caracteres": 399008,
       "tipo": "Lei Ordinária Estadual",
       "titulo": "Lei Ordinária Estadual nº 400, de 22 de dezembro de 1997 — Código Tributário do Estado do Amapá",
       "situacao": "Em vigor",
@@ -1825,7 +1735,7 @@
     },
     "estaduais/confaz/ajustes-sinief/2005/ajuste-sinief-07-2005.md": {
       "linhas": 1612,
-      "caracteres": 112966,
+      "caracteres": 112964,
       "tipo": "Ajuste SINIEF",
       "titulo": "Ajuste SINIEF nº 7, de 30 de setembro de 2005",
       "situacao": "Em vigor",
@@ -1835,7 +1745,7 @@
     },
     "estaduais/confaz/ajustes-sinief/2007/ajuste-sinief-09-2007.md": {
       "linhas": 2300,
-      "caracteres": 148130,
+      "caracteres": 148129,
       "tipo": "Ajuste SINIEF",
       "titulo": "Ajuste SINIEF nº 09, de 25 de outubro de 2007 (Conhecimento de Transporte Eletrônico - CT-e e DACTE)",
       "situacao": "Em vigor",
@@ -1845,7 +1755,7 @@
     },
     "estaduais/confaz/ajustes-sinief/2009/ajuste-sinief-02-2009.md": {
       "linhas": 599,
-      "caracteres": 42616,
+      "caracteres": 42615,
       "tipo": "Ajuste SINIEF",
       "titulo": "Ajuste SINIEF nº 02, de 3 de abril de 2009 (Escrituração Fiscal Digital - EFD SPED Fiscal)",
       "situacao": "Em vigor",
@@ -1885,7 +1795,7 @@
     },
     "estaduais/confaz/ajustes-sinief/2019/ajuste-sinief-01-2019.md": {
       "linhas": 469,
-      "caracteres": 34150,
+      "caracteres": 34149,
       "tipo": "Ajuste SINIEF",
       "titulo": "Ajuste SINIEF nº 01, de 5 de abril de 2019 (Guia Nacional de Recolhimento - GNRE On-Line)",
       "situacao": "Em vigor",
@@ -2015,7 +1925,7 @@
     },
     "estaduais/confaz/convenios-icms/2013/convenio-icms-38-2013.md": {
       "linhas": 198,
-      "caracteres": 15226,
+      "caracteres": 15222,
       "tipo": "Convênio ICMS",
       "titulo": "Convênio ICMS nº 38, de 22 de maio de 2013",
       "situacao": "Em vigor",
@@ -2045,7 +1955,7 @@
     },
     "estaduais/confaz/convenios-icms/2017/convenio-icms-190-2017.md": {
       "linhas": 683,
-      "caracteres": 55391,
+      "caracteres": 55390,
       "tipo": "Convênio ICMS",
       "titulo": "Convênio ICMS nº 190, de 15 de dezembro de 2017 (Incentivos Fiscais e Guerra Fiscal)",
       "situacao": "Em vigor",
@@ -2115,7 +2025,7 @@
     },
     "estaduais/confaz/convenios-icms/2022/convenio-icms-199-2022.md": {
       "linhas": 1101,
-      "caracteres": 92281,
+      "caracteres": 92279,
       "tipo": "Convênio ICMS",
       "titulo": "Convênio ICMS nº 199, de 22 de dezembro de 2022 (ICMS Monofásico - Diesel, Biodiesel e GLP)",
       "situacao": "Em vigor",
@@ -2475,7 +2385,7 @@
     },
     "estaduais/es/leis/icms/lei-12020-2023-aliquota-modal.md": {
       "linhas": 54,
-      "caracteres": 1641,
+      "caracteres": 1637,
       "tipo": "Lei Ordinária",
       "titulo": "Lei nº 12.020, de 22 de dezembro de 2023",
       "situacao": "Em vigor",
@@ -2485,7 +2395,7 @@
     },
     "estaduais/es/leis/icms/lei-7000-2001.md": {
       "linhas": 13786,
-      "caracteres": 579050,
+      "caracteres": 579000,
       "tipo": "Lei Ordinária",
       "titulo": "Lei nº 7.000, de 27 de dezembro de 2001",
       "situacao": "Em vigor",
@@ -2495,7 +2405,7 @@
     },
     "estaduais/es/leis/ipva/lei-6999-2001.md": {
       "linhas": 1248,
-      "caracteres": 48236,
+      "caracteres": 48231,
       "tipo": "Lei Ordinária",
       "titulo": "Lei nº 6.999, de 27 de dezembro de 2001",
       "situacao": "Em vigor",
@@ -2505,7 +2415,7 @@
     },
     "estaduais/es/leis/itcmd/lei-10011-2013.md": {
       "linhas": 786,
-      "caracteres": 25639,
+      "caracteres": 25634,
       "tipo": "Lei Ordinária",
       "titulo": "Lei nº 10.011, de 20 de maio de 2013",
       "situacao": "Em vigor",
@@ -2547,7 +2457,7 @@
     },
     "estaduais/es/ricms/lei-10568-2016-compete-es-invest-es.md": {
       "linhas": 2844,
-      "caracteres": 112338,
+      "caracteres": 112309,
       "tipo": "Lei Ordinária",
       "titulo": "Lei nº 10.568, de 26 de julho de 2016",
       "situacao": "Em vigor",
@@ -2767,7 +2677,7 @@
     },
     "estaduais/mg/leis/fundos/lei-19990-2011-fem.md": {
       "linhas": 465,
-      "caracteres": 11293,
+      "caracteres": 11292,
       "tipo": "Lei Ordinária",
       "titulo": "Lei nº 19.990, de 29 de dezembro de 2011",
       "situacao": "Em vigor",
@@ -2777,7 +2687,7 @@
     },
     "estaduais/mg/leis/icms/lei-24475-2023-aliquota-fem.md": {
       "linhas": 594,
-      "caracteres": 7267,
+      "caracteres": 7263,
       "tipo": "Lei Ordinária",
       "titulo": "Lei nº 24.475, de 29 de setembro de 2023",
       "situacao": "Em vigor",
@@ -2787,7 +2697,7 @@
     },
     "estaduais/mg/leis/icms/lei-6763-1975.md": {
       "linhas": 12361,
-      "caracteres": 738546,
+      "caracteres": 732653,
       "tipo": "Lei Ordinária",
       "titulo": "Lei nº 6.763, de 26 de dezembro de 1975",
       "situacao": "Em vigor",
@@ -2797,7 +2707,7 @@
     },
     "estaduais/mg/leis/ipva/lei-14937-2003.md": {
       "linhas": 1022,
-      "caracteres": 29199,
+      "caracteres": 29145,
       "tipo": "Lei Ordinária",
       "titulo": "Lei nº 14.937, de 23 de dezembro de 2003",
       "situacao": "Em vigor",
@@ -2807,7 +2717,7 @@
     },
     "estaduais/mg/leis/itcmd/lei-14941-2003.md": {
       "linhas": 1445,
-      "caracteres": 39074,
+      "caracteres": 39012,
       "tipo": "Lei Ordinária",
       "titulo": "Lei nº 14.941, de 29 de dezembro de 2003",
       "situacao": "Em vigor",
@@ -2817,7 +2727,7 @@
     },
     "estaduais/mg/leis/pat/decreto-44747-2008-rpta-ccmg.md": {
       "linhas": 8109,
-      "caracteres": 216210,
+      "caracteres": 215567,
       "tipo": "Decreto Estadual",
       "titulo": "Decreto nº 44.747, de 3 de março de 2008",
       "situacao": "Em vigor",
@@ -2825,19 +2735,9 @@
       "avisos": [],
       "conforme": true
     },
-    "estaduais/mg/ricms/decreto-48589-2023-tts-corredor-importacao-ecommerce-mg.md": {
-      "linhas": 5210,
-      "caracteres": 344156,
-      "tipo": "Decreto Estadual",
-      "titulo": "Decreto nº 48.589, de 22 de março de 2023 (TTS, Corredor de Importação e E-commerce)",
-      "situacao": "Em vigor",
-      "erros": [],
-      "avisos": [],
-      "conforme": true
-    },
     "estaduais/mg/ricms/decreto-48589-2023.md": {
       "linhas": 5219,
-      "caracteres": 344324,
+      "caracteres": 341121,
       "tipo": "Decreto Estadual",
       "titulo": "Decreto nº 48.589, de 22 de março de 2023",
       "situacao": "Em vigor",
@@ -2867,7 +2767,7 @@
     },
     "estaduais/ms/leis/icms/lei-1810-1997.md": {
       "linhas": 7723,
-      "caracteres": 601746,
+      "caracteres": 601695,
       "tipo": "Lei Ordinária",
       "titulo": "Lei Estadual nº 1.810, de 22 de dezembro de 1997 (Código Tributário Estadual - CTE/MS)",
       "situacao": "Em vigor",
@@ -2877,7 +2777,7 @@
     },
     "estaduais/ms/leis/ipva/lei-1810-1997.md": {
       "linhas": 787,
-      "caracteres": 47123,
+      "caracteres": 47116,
       "tipo": "Lei Ordinária",
       "titulo": "Lei Estadual nº 1.810, de 22 de dezembro de 1997 (IPVA/MS - Recorte do CTE/MS)",
       "situacao": "Em vigor",
@@ -2887,7 +2787,7 @@
     },
     "estaduais/ms/leis/itcmd/lei-1810-1997.md": {
       "linhas": 405,
-      "caracteres": 27396,
+      "caracteres": 27391,
       "tipo": "Lei Ordinária",
       "titulo": "Lei Estadual nº 1.810, de 22 de dezembro de 1997 (ITCD/MS - Recorte do CTE/MS)",
       "situacao": "Em vigor",
@@ -2897,7 +2797,7 @@
     },
     "estaduais/ms/leis/pat/lei-2315-2001-pat.md": {
       "linhas": 3034,
-      "caracteres": 264475,
+      "caracteres": 264430,
       "tipo": "Lei Ordinária",
       "titulo": "Lei Estadual nº 2.315, de 25 de outubro de 2001 (PAT/MS)",
       "situacao": "Em vigor",
@@ -2907,7 +2807,7 @@
     },
     "estaduais/ms/ricms/decreto-9203-1998.md": {
       "linhas": 7953,
-      "caracteres": 614892,
+      "caracteres": 614816,
       "tipo": "Decreto Estadual",
       "titulo": "Decreto nº 9.203, de 18 de setembro de 1998 (RICMS/MS)",
       "situacao": "Em vigor",
@@ -2917,7 +2817,7 @@
     },
     "estaduais/mt/leis/fundos/lei-7263-2000-fethab.md": {
       "linhas": 2393,
-      "caracteres": 183340,
+      "caracteres": 183178,
       "tipo": "Lei Ordinária",
       "titulo": "Lei Estadual nº 7.263, de 27 de março de 2000 (FETHAB)",
       "situacao": "Em vigor",
@@ -2927,7 +2827,7 @@
     },
     "estaduais/mt/leis/icms/lei-12358-2023-aliquota-modal.md": {
       "linhas": 185,
-      "caracteres": 18828,
+      "caracteres": 18826,
       "tipo": "Lei Ordinária",
       "titulo": "Lei Estadual nº 12.358, de 15 de dezembro de 2023",
       "situacao": "Em vigor",
@@ -2937,7 +2837,7 @@
     },
     "estaduais/mt/leis/icms/lei-7098-1998.md": {
       "linhas": 5249,
-      "caracteres": 423346,
+      "caracteres": 423067,
       "tipo": "Lei Ordinária",
       "titulo": "Lei Estadual nº 7.098, de 30 de dezembro de 1998",
       "situacao": "Em vigor",
@@ -2947,7 +2847,7 @@
     },
     "estaduais/mt/leis/ipva/lei-7301-2000.md": {
       "linhas": 801,
-      "caracteres": 51414,
+      "caracteres": 51399,
       "tipo": "Lei Ordinária",
       "titulo": "Lei Estadual nº 7.301, de 17 de julho de 2000 (IPVA/MT)",
       "situacao": "Em vigor",
@@ -2957,7 +2857,7 @@
     },
     "estaduais/mt/leis/itcmd/lei-7850-2002.md": {
       "linhas": 715,
-      "caracteres": 44336,
+      "caracteres": 44320,
       "tipo": "Lei Ordinária",
       "titulo": "Lei Estadual nº 7.850, de 18 de dezembro de 2002 (ITCD/MT)",
       "situacao": "Em vigor",
@@ -2967,7 +2867,7 @@
     },
     "estaduais/mt/leis/pat/lei-8797-2008-pat.md": {
       "linhas": 2037,
-      "caracteres": 95587,
+      "caracteres": 95444,
       "tipo": "Lei Ordinária",
       "titulo": "Lei Estadual nº 8.797, de 8 de janeiro de 2008 (PAT/MT)",
       "situacao": "Em vigor",
@@ -2977,7 +2877,7 @@
     },
     "estaduais/mt/ricms/decreto-2214-2014.md": {
       "linhas": 111,
-      "caracteres": 3850,
+      "caracteres": 3849,
       "tipo": "Decreto Estadual",
       "titulo": "Decreto nº 2.212, de 20 de março de 2014 (Aprova o RICMS/MT)",
       "situacao": "Em vigor",
@@ -3049,7 +2949,7 @@
     },
     "estaduais/pb/leis/icms/lei-12788-2023-aliquota-modal.md": {
       "linhas": 144,
-      "caracteres": 6736,
+      "caracteres": 6701,
       "tipo": "Lei Ordinária",
       "titulo": "Lei Estadual nº 12.788, de 28 de setembro de 2023 (Alíquota Modal do ICMS da Paraíba)",
       "situacao": "Em vigor",
@@ -3059,7 +2959,7 @@
     },
     "estaduais/pb/leis/icms/lei-6379-1996.md": {
       "linhas": 6717,
-      "caracteres": 358105,
+      "caracteres": 358082,
       "tipo": "Lei Ordinária",
       "titulo": "Lei Estadual nº 6.379, de 2 de dezembro de 1996 (Lei Geral do ICMS da Paraíba)",
       "situacao": "Em vigor; redações históricas preservadas",
@@ -3069,7 +2969,7 @@
     },
     "estaduais/pb/leis/ipva/lei-11007-2017.md": {
       "linhas": 1007,
-      "caracteres": 61137,
+      "caracteres": 61070,
       "tipo": "Lei Ordinária",
       "titulo": "Lei Estadual nº 11.007, de 6 de novembro de 2017 (IPVA da Paraíba)",
       "situacao": "Em vigor; redações históricas preservadas",
@@ -3079,7 +2979,7 @@
     },
     "estaduais/pb/leis/itcmd/lei-5123-1989.md": {
       "linhas": 1560,
-      "caracteres": 77188,
+      "caracteres": 77083,
       "tipo": "Lei Ordinária",
       "titulo": "Lei Estadual nº 5.123, de 27 de janeiro de 1989 (ITCD da Paraíba)",
       "situacao": "Em vigor; redações históricas preservadas",
@@ -3089,7 +2989,7 @@
     },
     "estaduais/pb/leis/pat/lei-10094-2013.md": {
       "linhas": 3185,
-      "caracteres": 190328,
+      "caracteres": 190175,
       "tipo": "Lei Ordinária",
       "titulo": "Lei Estadual nº 10.094, de 27 de setembro de 2013 (Processo Administrativo Tributário da Paraíba - PAT/PB)",
       "situacao": "Em vigor; redações históricas preservadas",
@@ -3099,7 +2999,7 @@
     },
     "estaduais/pb/ricms/decreto-18930-1997.md": {
       "linhas": 64,
-      "caracteres": 2851,
+      "caracteres": 2852,
       "tipo": "Decreto Estadual",
       "titulo": "Decreto Estadual nº 18.930, de 19 de junho de 1997 (Aprova o Regulamento do ICMS da Paraíba - RICMS/PB)",
       "situacao": "Em vigor; consolidação oficial atualizada",
@@ -3187,16 +3087,6 @@
       "avisos": [],
       "conforme": true
     },
-    "estaduais/pi/leis/icms/lei-7907-2022-aliquota-modal.md": {
-      "linhas": 448,
-      "caracteres": 20777,
-      "tipo": "Lei Complementar",
-      "titulo": "Lei Complementar Estadual nº 269, de 8 de dezembro de 2022 (Alíquota Modal 21% e FDI - Piauí)",
-      "situacao": "Em vigor",
-      "erros": [],
-      "avisos": [],
-      "conforme": true
-    },
     "estaduais/pi/leis/icms/lei-complementar-269-2022-aliquota-modal.md": {
       "linhas": 448,
       "caracteres": 20777,
@@ -3219,19 +3109,9 @@
     },
     "estaduais/pi/leis/itcmd/lei-4261-1989.md": {
       "linhas": 163,
-      "caracteres": 11146,
+      "caracteres": 11104,
       "tipo": "Lei Ordinária",
       "titulo": "Lei Estadual nº 4.261, de 1º de fevereiro de 1989 (ITCMD/PI - Piauí)",
-      "situacao": "Em vigor",
-      "erros": [],
-      "avisos": [],
-      "conforme": true
-    },
-    "estaduais/pi/leis/pat/lei-5025-1998.md": {
-      "linhas": 905,
-      "caracteres": 57982,
-      "tipo": "Lei Ordinária",
-      "titulo": "Lei Estadual nº 6.949, de 11 de janeiro de 2017 (Processo Administrativo Tributário - PAT/PI)",
       "situacao": "Em vigor",
       "erros": [],
       "avisos": [],
@@ -3339,7 +3219,7 @@
     },
     "estaduais/rj/leis/fundos/lei-4056-2002-fecp.md": {
       "linhas": 628,
-      "caracteres": 40995,
+      "caracteres": 40980,
       "tipo": "Lei Ordinária",
       "titulo": "Lei nº 4.056, de 30 de dezembro de 2002",
       "situacao": "Em vigor",
@@ -3349,7 +3229,7 @@
     },
     "estaduais/rj/leis/fundos/lei-7428-2016-feef.md": {
       "linhas": 415,
-      "caracteres": 19108,
+      "caracteres": 19106,
       "tipo": "Lei Ordinária",
       "titulo": "Lei nº 7.428, de 25 de agosto de 2016",
       "situacao": "Em vigor",
@@ -3359,7 +3239,7 @@
     },
     "estaduais/rj/leis/fundos/lei-8645-2019-fot.md": {
       "linhas": 225,
-      "caracteres": 16132,
+      "caracteres": 16131,
       "tipo": "Lei Ordinária",
       "titulo": "Lei nº 8.645, de 9 de dezembro de 2019",
       "situacao": "Em vigor",
@@ -3369,7 +3249,7 @@
     },
     "estaduais/rj/leis/icms/lei-10253-2023-aliquota-modal.md": {
       "linhas": 74,
-      "caracteres": 2011,
+      "caracteres": 2010,
       "tipo": "Lei Ordinária",
       "titulo": "Lei nº 10.253, de 20 de dezembro de 2023",
       "situacao": "Em vigor",
@@ -3379,7 +3259,7 @@
     },
     "estaduais/rj/leis/icms/lei-2657-1996.md": {
       "linhas": 5488,
-      "caracteres": 386436,
+      "caracteres": 386291,
       "tipo": "Lei Ordinária",
       "titulo": "Lei nº 2.657, de 26 de dezembro de 1996",
       "situacao": "Em vigor",
@@ -3389,7 +3269,7 @@
     },
     "estaduais/rj/leis/ipva/lei-2877-1997.md": {
       "linhas": 818,
-      "caracteres": 51113,
+      "caracteres": 51065,
       "tipo": "Lei Ordinária",
       "titulo": "Lei nº 2.877, de 22 de dezembro de 1997",
       "situacao": "Em vigor",
@@ -3399,7 +3279,7 @@
     },
     "estaduais/rj/leis/itcmd/lei-7174-2015.md": {
       "linhas": 732,
-      "caracteres": 49839,
+      "caracteres": 49828,
       "tipo": "Lei Ordinária",
       "titulo": "Lei nº 7.174, de 28 de dezembro de 2015",
       "situacao": "Em vigor",
@@ -3409,7 +3289,7 @@
     },
     "estaduais/rj/leis/pat/decreto-lei-5-1975-conselho-contribuintes-rj.md": {
       "linhas": 817,
-      "caracteres": 55466,
+      "caracteres": 55418,
       "tipo": "Decreto-Lei",
       "titulo": "Decreto-Lei nº 5, de 15 de março de 1975 (Código Tributário do RJ - Livro Terceiro: Do Processo Administrativo-Tributário)",
       "situacao": "Em vigor",
@@ -3419,7 +3299,7 @@
     },
     "estaduais/rj/ricms/decreto-27427-2000.md": {
       "linhas": 87,
-      "caracteres": 3116,
+      "caracteres": 3115,
       "tipo": "Decreto Estadual",
       "titulo": "Decreto nº 27.427, de 17 de novembro de 2000",
       "situacao": "Em vigor",
@@ -3429,7 +3309,7 @@
     },
     "estaduais/rn/leis/fundos/lei-5887-1989-fcp.md": {
       "linhas": 615,
-      "caracteres": 37600,
+      "caracteres": 37601,
       "tipo": "Lei Ordinária e Decreto Regulamentar",
       "titulo": "Lei Estadual nº 5.887, de 15 de fevereiro de 1989 e Decreto nº 22.063/2010 (ITCD e Regulação Fiscal do Rio Grande do Norte)",
       "situacao": "Em vigor; regulamentação consolidada",
@@ -3439,7 +3319,7 @@
     },
     "estaduais/rn/leis/icms/lei-11314-2022-aliquota-modal.md": {
       "linhas": 75,
-      "caracteres": 3748,
+      "caracteres": 3749,
       "tipo": "Lei Ordinária",
       "titulo": "Lei Estadual nº 11.314, de 23 de dezembro de 2022 (Alíquota Modal do ICMS do Rio Grande do Norte)",
       "situacao": "Em vigor; efeitos financeiros observados no texto",
@@ -3459,7 +3339,7 @@
     },
     "estaduais/rn/leis/ipva/lei-6967-1996.md": {
       "linhas": 431,
-      "caracteres": 24005,
+      "caracteres": 24006,
       "tipo": "Lei Ordinária",
       "titulo": "Lei Estadual nº 6.967, de 30 de dezembro de 1996 (IPVA do Rio Grande do Norte)",
       "situacao": "Em vigor; redações históricas preservadas",
@@ -3469,7 +3349,7 @@
     },
     "estaduais/rn/leis/itcmd/lei-9993-2015.md": {
       "linhas": 65,
-      "caracteres": 3544,
+      "caracteres": 3545,
       "tipo": "Lei Ordinária",
       "titulo": "Lei Estadual nº 9.993, de 29 de outubro de 2015 (Alíquotas Progressivas do ITCD do Rio Grande do Norte)",
       "situacao": "Em vigor",
@@ -3491,7 +3371,7 @@
     },
     "estaduais/ro/leis/icms/lei-5629-2023-aliquota-modal.md": {
       "linhas": 188,
-      "caracteres": 10987,
+      "caracteres": 10982,
       "tipo": "Lei Estadual",
       "titulo": "Lei Estadual nº 5.629, de 13 de outubro de 2023 (Alíquota Modal de 19,5% ICMS-RO)",
       "situacao": "Em vigor",
@@ -3501,7 +3381,7 @@
     },
     "estaduais/ro/leis/icms/lei-688-1996.md": {
       "linhas": 4362,
-      "caracteres": 274016,
+      "caracteres": 273437,
       "tipo": "Lei Estadual",
       "titulo": "Lei Estadual nº 688, de 27 de dezembro de 1996 (ICMS-RO)",
       "situacao": "Em vigor; consolidação oficial atualizada",
@@ -3531,7 +3411,7 @@
     },
     "estaduais/ro/leis/pat/lei-1059-2002-pat-ro.md": {
       "linhas": 1402,
-      "caracteres": 81338,
+      "caracteres": 81114,
       "tipo": "Lei Estadual",
       "titulo": "Lei Estadual nº 688/1996 — Regime do Processo Administrativo Tributário (PAT / TATE-RO)",
       "situacao": "Em vigor; consolidação oficial atualizada",
@@ -3541,7 +3421,7 @@
     },
     "estaduais/ro/ricms/decreto-22721-2018.md": {
       "linhas": 4577,
-      "caracteres": 255111,
+      "caracteres": 254460,
       "tipo": "Decreto Estadual",
       "titulo": "Decreto nº 22.721, de 05 de abril de 2018 (RICMS-RO)",
       "situacao": "Em vigor; consolidação oficial atualizada",
@@ -3550,8 +3430,8 @@
       "conforme": true
     },
     "estaduais/rr/leis/icms/lei-1640-2022.md": {
-      "linhas": 54,
-      "caracteres": 1647,
+      "linhas": 53,
+      "caracteres": 1646,
       "tipo": "Lei Ordinária Estadual",
       "titulo": "Lei Ordinária Estadual nº 1.640, de 25 de janeiro de 2022 — Altera o CTE-RR (DIFAL)",
       "situacao": "Em vigor",
@@ -3560,8 +3440,8 @@
       "conforme": true
     },
     "estaduais/rr/leis/icms/lei-1767-2022-aliquota-modal.md": {
-      "linhas": 53,
-      "caracteres": 1422,
+      "linhas": 52,
+      "caracteres": 1421,
       "tipo": "Lei Ordinária Estadual",
       "titulo": "Lei Ordinária Estadual nº 1.767, de 22 de dezembro de 2022 — Alíquota Modal ICMS 20% (Roraima)",
       "situacao": "Em vigor",
@@ -3570,8 +3450,8 @@
       "conforme": true
     },
     "estaduais/rr/leis/icms/lei-59-1993.md": {
-      "linhas": 8544,
-      "caracteres": 282714,
+      "linhas": 8543,
+      "caracteres": 282713,
       "tipo": "Lei Ordinária Estadual",
       "titulo": "Lei Ordinária Estadual nº 59, de 28 de dezembro de 1993 — Código Tributário do Estado de Roraima",
       "situacao": "Em vigor",
@@ -3600,8 +3480,8 @@
       "conforme": true
     },
     "estaduais/rr/leis/pat/lei-72-1994-pat-rr.md": {
-      "linhas": 2169,
-      "caracteres": 62670,
+      "linhas": 2168,
+      "caracteres": 62669,
       "tipo": "Lei Ordinária Estadual",
       "titulo": "Lei Ordinária Estadual nº 72, de 30 de junho de 1994 — Processo Administrativo Tributário (TARF-RR)",
       "situacao": "Em vigor",
@@ -3779,16 +3659,6 @@
       "avisos": [],
       "conforme": true
     },
-    "estaduais/se/leis/icms/lei-9151-2022-aliquota-modal.md": {
-      "linhas": 206,
-      "caracteres": 10765,
-      "tipo": "Lei Ordinária",
-      "titulo": "Lei Estadual nº 9.176, de 31 de março de 2023 (Alíquota Modal do ICMS de 19% - Sergipe)",
-      "situacao": "Em vigor",
-      "erros": [],
-      "avisos": [],
-      "conforme": true
-    },
     "estaduais/se/leis/icms/lei-9176-2023-aliquota-modal.md": {
       "linhas": 206,
       "caracteres": 10765,
@@ -3841,7 +3711,7 @@
     },
     "estaduais/sp/leis/fundos/lei-16006-2015-fecoep.md": {
       "linhas": 85,
-      "caracteres": 4298,
+      "caracteres": 4297,
       "tipo": "Lei Ordinária",
       "titulo": "Lei nº 16.006, de 24 de novembro de 2015",
       "situacao": "Em vigor",
@@ -3851,7 +3721,7 @@
     },
     "estaduais/sp/leis/icms/lei-17293-2020-ajuste-fiscal-aliquotas.md": {
       "linhas": 1087,
-      "caracteres": 82187,
+      "caracteres": 82177,
       "tipo": "Lei Ordinária",
       "titulo": "Lei nº 17.293, de 15 de outubro de 2020",
       "situacao": "Em vigor",
@@ -3861,7 +3731,7 @@
     },
     "estaduais/sp/leis/icms/lei-6374-1989.md": {
       "linhas": 8037,
-      "caracteres": 502066,
+      "caracteres": 502049,
       "tipo": "Lei Ordinária",
       "titulo": "Lei nº 6.374, de 1º de março de 1989",
       "situacao": "Em vigor",
@@ -3871,7 +3741,7 @@
     },
     "estaduais/sp/leis/ipva/lei-13296-2008.md": {
       "linhas": 1103,
-      "caracteres": 78341,
+      "caracteres": 78334,
       "tipo": "Lei Ordinária",
       "titulo": "Lei nº 13.296, de 23 de dezembro de 2008",
       "situacao": "Em vigor",
@@ -3881,7 +3751,7 @@
     },
     "estaduais/sp/leis/itcmd/lei-10705-2000.md": {
       "linhas": 485,
-      "caracteres": 31876,
+      "caracteres": 31874,
       "tipo": "Lei Ordinária",
       "titulo": "Lei nº 10.705, de 28 de dezembro de 2000",
       "situacao": "Em vigor",
@@ -3901,7 +3771,7 @@
     },
     "estaduais/sp/ricms/decreto-45490-2000.md": {
       "linhas": 33819,
-      "caracteres": 1096251,
+      "caracteres": 1073599,
       "tipo": "Decreto Estadual",
       "titulo": "Decreto nº 45.490, de 30 de novembro de 2000",
       "situacao": "Em vigor",
@@ -3981,6 +3851,90 @@
       "avisos": [],
       "conforme": true
     },
+    "federal/beneficios-tributarios/decreto-12808-2025-reducao-beneficios-tributarios.md": {
+      "linhas": 201,
+      "caracteres": 13885,
+      "tipo": "Decreto",
+      "titulo": "Decreto nº 12.808, de 29 de dezembro de 2025 (Redução de Benefícios Tributários - LC 224/2025)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "federal/beneficios-tributarios/lei-15504-2026-redata-datacenter.md": {
+      "linhas": 201,
+      "caracteres": 20645,
+      "tipo": "Lei Ordinária",
+      "titulo": "Lei nº 15.504, de 15 de setembro de 2026 (Redata (regime especial de tributação para datacenter); altera a Lei 11.196/2005)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "federal/beneficios-tributarios/lei-complementar-222-2025-incentivos-fiscais-esporte.md": {
+      "linhas": 259,
+      "caracteres": 19939,
+      "tipo": "Lei Complementar",
+      "titulo": "Lei Complementar nº 222, de 26 de novembro de 2025 (Condições e limites para incentivos fiscais ao esporte (União, Estados e Municípios))",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "federal/beneficios-tributarios/lei-complementar-224-2025-reducao-beneficios-tributarios.md": {
+      "linhas": 369,
+      "caracteres": 25097,
+      "tipo": "Lei Complementar",
+      "titulo": "Lei Complementar nº 224, de 26 de dezembro de 2025 (Redução de Incentivos e Benefícios Tributários da União)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "federal/beneficios-tributarios/lei-complementar-229-2026-beneficios-tributarios-2026.md": {
+      "linhas": 45,
+      "caracteres": 3424,
+      "tipo": "Lei Complementar",
+      "titulo": "Lei Complementar nº 229, de 30 de março de 2026 (Benefícios Tributários e Despesas Obrigatórias em 2026)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [
+        "Norma primária de alta complexidade em micro-resumo (45 linhas)"
+      ],
+      "conforme": true
+    },
+    "federal/beneficios-tributarios/lei-complementar-235-2026-renuncias-choque-energia.md": {
+      "linhas": 259,
+      "caracteres": 21117,
+      "tipo": "Lei Complementar",
+      "titulo": "Lei Complementar nº 235, de 27 de agosto de 2026 (Renúncias de Receita e Choque no Mercado de Energia)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "federal/beneficios-tributarios/lei-complementar-237-2026-altera-lc-229.md": {
+      "linhas": 47,
+      "caracteres": 4753,
+      "tipo": "Lei Complementar",
+      "titulo": "Lei Complementar nº 237, de 15 de setembro de 2026 (Altera a LC 229/2026: Datacenter, Resseguradoras e Programas Federais)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [
+        "Norma primária de alta complexidade em micro-resumo (47 linhas)"
+      ],
+      "conforme": true
+    },
+    "federal/beneficios-tributarios/lei-complementar-239-2026-instrumentos-gestao-fiscal.md": {
+      "linhas": 181,
+      "caracteres": 18182,
+      "tipo": "Lei Complementar",
+      "titulo": "Lei Complementar nº 239, de 24 de novembro de 2026 (Instrumentos de Gestão Fiscal; Altera as LC 224/2025 e 235/2026)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
     "federal/decretos-leis/decreto-lei-288-1967.md": {
       "linhas": 283,
       "caracteres": 20075,
@@ -4041,6 +3995,16 @@
       "avisos": [],
       "conforme": true
     },
+    "federal/leis-complementares/emenda-constitucional-137-2025-imunidade-ipva.md": {
+      "linhas": 56,
+      "caracteres": 3232,
+      "tipo": "Emenda Constitucional",
+      "titulo": "Emenda Constitucional nº 137, de 9 de dezembro de 2025 (Imunidade de IPVA para veículos que especifica; altera o art. 155 da Constituição)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
     "federal/leis-complementares/iss/decreto-lei-406-1968-sociedades-uniprofissionais.md": {
       "linhas": 87,
       "caracteres": 7390,
@@ -4089,6 +4053,18 @@
       "situacao": "Em vigor",
       "erros": [],
       "avisos": [],
+      "conforme": true
+    },
+    "federal/leis-complementares/iss/lei-complementar-218-2025-iss-guincho-obra.md": {
+      "linhas": 47,
+      "caracteres": 2509,
+      "tipo": "Lei Complementar",
+      "titulo": "Lei Complementar nº 218, de 24 de setembro de 2025 (Altera a LC 116/2003: ISS de guincho e içamento, local da obra)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [
+        "Norma primária de alta complexidade em micro-resumo (47 linhas)"
+      ],
       "conforme": true
     },
     "federal/leis-complementares/kandir/lei-190-2022.md": {
@@ -4201,6 +4177,56 @@
       "avisos": [],
       "conforme": true
     },
+    "federal/leis-complementares/lei-complementar-225-2026-codigo-defesa-contribuinte.md": {
+      "linhas": 1011,
+      "caracteres": 68939,
+      "tipo": "Lei Complementar",
+      "titulo": "Lei Complementar nº 225, de 8 de janeiro de 2026 (Código de Defesa do Contribuinte)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "federal/leis-complementares/lei-complementar-228-2026-pis-cofins-industria-quimica.md": {
+      "linhas": 87,
+      "caracteres": 7020,
+      "tipo": "Lei Complementar",
+      "titulo": "Lei Complementar nº 228, de 19 de março de 2026 (Redução de PIS/Pasep e Cofins na indústria química e petroquímica)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "federal/leis-complementares/lei-complementar-236-2026-solucao-controversias-ctn.md": {
+      "linhas": 447,
+      "caracteres": 31536,
+      "tipo": "Lei Complementar",
+      "titulo": "Lei Complementar nº 236, de 4 de setembro de 2026 (Solução de Controvérsias, Consensualidade e Processo Administrativo Tributário - CTN)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "federal/leis-complementares/lei-complementar-241-2026-acesso-anp-dados-fiscais.md": {
+      "linhas": 77,
+      "caracteres": 5693,
+      "tipo": "Lei Complementar",
+      "titulo": "Lei Complementar nº 241, de 7 de dezembro de 2026 (Acesso da ANP às informações fiscais)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "federal/leis-complementares/lei-complementar-242-2026-pdp-cultura-transporte-aereo-residuos-solidos.md": {
+      "linhas": 203,
+      "caracteres": 18024,
+      "tipo": "Lei Complementar",
+      "titulo": "Lei Complementar nº 242, de 18 de dezembro de 2026 (PDP, fomento cultural, transporte aéreo, resíduos sólidos, FIFA 2027 e LC 224/2025)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
     "federal/leis-complementares/pis-pasep/lei-complementar-26-1975-unificacao-pis-pasep.md": {
       "linhas": 131,
       "caracteres": 12160,
@@ -4221,11 +4247,71 @@
       "avisos": [],
       "conforme": true
     },
+    "federal/leis-complementares/simples/lei-complementar-216-2025-programa-acredita-exportacao.md": {
+      "linhas": 199,
+      "caracteres": 11959,
+      "tipo": "Lei Complementar",
+      "titulo": "Lei Complementar nº 216, de 28 de julho de 2025 (Programa Acredita Exportação; altera a LC 123/2006)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "federal/leis-complementares/simples/lei-complementar-238-2026-mei-limite-e-remissao.md": {
+      "linhas": 125,
+      "caracteres": 12038,
+      "tipo": "Lei Complementar",
+      "titulo": "Lei Complementar nº 238, de 21 de outubro de 2026 (Limite de receita e de empregados do MEI e remissão de créditos da União)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
     "federal/leis-complementares/simples/resolucao-cgsn-140-2018-simples-nacional.md": {
       "linhas": 73,
       "caracteres": 8681,
       "tipo": "Resolução CGSN",
       "titulo": "Resolução CGSN nº 140, de 22 de maio de 2018 (Regulamento Consolidado do Simples Nacional: Anexos I a V, Fator 'r', Sublimite Estadual e Regras Interestaduais)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "federal/leis-ordinarias/combustiveis/decreto-13116-2026-reduz-pis-cofins-gasolina-etanol.md": {
+      "linhas": 57,
+      "caracteres": 4463,
+      "tipo": "Decreto",
+      "titulo": "Decreto nº 13.116, de 9 de setembro de 2026 (Reduz PIS/Cofins sobre gasolina e etanol hidratado (10/09 a 09/10/2026))",
+      "situacao": "Em vigor (alterado pelo Decreto nº 13.134/2026)",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "federal/leis-ordinarias/combustiveis/decreto-13134-2026-reduz-pis-cofins-cide-gasolina-etanol.md": {
+      "linhas": 81,
+      "caracteres": 7662,
+      "tipo": "Decreto",
+      "titulo": "Decreto nº 13.134, de 9 de outubro de 2026 (Reduz PIS/Cofins sobre gasolina e etanol hidratado e a Cide-Combustíveis (LC 235/2026))",
+      "situacao": "Em vigor (alterado pelo Decreto nº 13.159/2026)",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "federal/leis-ordinarias/combustiveis/decreto-13159-2026-prorroga-reducoes-gasolina-etanol.md": {
+      "linhas": 67,
+      "caracteres": 5380,
+      "tipo": "Decreto",
+      "titulo": "Decreto nº 13.159, de 9 de novembro de 2026 (Prorroga até 09/12/2026 as reduções de PIS/Cofins e Cide sobre gasolina e etanol hidratado)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "federal/leis-ordinarias/combustiveis/decreto-13200-2026-prorroga-reducoes-gasolina-etanol.md": {
+      "linhas": 67,
+      "caracteres": 4819,
+      "tipo": "Decreto",
+      "titulo": "Decreto nº 13.200, de 9 de dezembro de 2026 (Prorroga as reduções de PIS/Cofins e Cide sobre gasolina e etanol hidratado)",
       "situacao": "Em vigor",
       "erros": [],
       "avisos": [],
@@ -4401,6 +4487,16 @@
       "avisos": [],
       "conforme": true
     },
+    "federal/leis-ordinarias/dividendos-jcp/lei-15270-2025-irpf-altas-rendas-dividendos.md": {
+      "linhas": 307,
+      "caracteres": 24323,
+      "tipo": "Lei Ordinária",
+      "titulo": "Lei nº 15.270, de 26 de novembro de 2025 (Redução do IRPF, Tributação Mínima de Altas Rendas e IRRF sobre Dividendos)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
     "federal/leis-ordinarias/dividendos-jcp/lei-6404-1976.md": {
       "linhas": 3513,
       "caracteres": 236080,
@@ -4531,6 +4627,16 @@
       "avisos": [],
       "conforme": true
     },
+    "federal/leis-ordinarias/irpj-csll/lei-15525-2026-csll-irpj-resseguradoras-locais.md": {
+      "linhas": 75,
+      "caracteres": 5217,
+      "tipo": "Lei Ordinária",
+      "titulo": "Lei nº 15.525, de 28 de setembro de 2026 (CSLL e adicional de IRPJ das resseguradoras locais)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
     "federal/leis-ordinarias/irpj-csll/lei-7689-1988.md": {
       "linhas": 93,
       "caracteres": 6073,
@@ -4631,6 +4737,16 @@
       "avisos": [],
       "conforme": true
     },
+    "federal/leis-ordinarias/irrf-folha-plr/lei-15191-2025-tabela-progressiva-irpf-mensal.md": {
+      "linhas": 65,
+      "caracteres": 3217,
+      "tipo": "Lei Ordinária",
+      "titulo": "Lei nº 15.191, de 11 de agosto de 2025 (Tabela progressiva mensal do IRPF; altera a Lei 11.482/2007)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
     "federal/leis-ordinarias/irrf-folha-plr/lei-7713-1988.md": {
       "linhas": 518,
       "caracteres": 44769,
@@ -4689,6 +4805,18 @@
       "situacao": "Em vigor",
       "erros": [],
       "avisos": [],
+      "conforme": true
+    },
+    "federal/leis-ordinarias/itr/lei-15574-2026-itr-area-utilizada-calamidade.md": {
+      "linhas": 49,
+      "caracteres": 2601,
+      "tipo": "Lei",
+      "titulo": "Lei nº 15.574, de 7 de dezembro de 2026 (ITR: área utilizada em calamidade pública)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [
+        "Norma primária de alta complexidade em micro-resumo (49 linhas)"
+      ],
       "conforme": true
     },
     "federal/leis-ordinarias/itr/lei-9393-1996.md": {
@@ -4831,6 +4959,26 @@
       "avisos": [],
       "conforme": true
     },
+    "federal/leis-ordinarias/lei-15394-2026-creditos-pis-cofins.md": {
+      "linhas": 57,
+      "caracteres": 4740,
+      "tipo": "Lei Ordinária",
+      "titulo": "Lei nº 15.394, de 22 de abril de 2026 (Créditos de PIS/Pasep e Cofins; altera a Lei 11.196/2005)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "federal/leis-ordinarias/lei-15588-2026-cide-digital.md": {
+      "linhas": 675,
+      "caracteres": 49643,
+      "tipo": "Lei",
+      "titulo": "Lei nº 15.588, de 15 de dezembro de 2026 (CIDE-Digital)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
     "federal/leis-ordinarias/lei-9718-1998.md": {
       "linhas": 183,
       "caracteres": 13883,
@@ -4866,6 +5014,16 @@
       "caracteres": 65534,
       "tipo": "Lei Ordinária",
       "titulo": "Lei nº 14.754, de 12 de dezembro de 2023",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "federal/leis-ordinarias/offshores/lei-15265-2025-rearp-emprestimo-titulos-hedge.md": {
+      "linhas": 601,
+      "caracteres": 47729,
+      "tipo": "Lei Ordinária",
+      "titulo": "Lei nº 15.265, de 21 de novembro de 2025 (Rearp, empréstimo de títulos e hedge)",
       "situacao": "Em vigor",
       "erros": [],
       "avisos": [],
@@ -5021,6 +5179,16 @@
       "avisos": [],
       "conforme": true
     },
+    "federal/leis-ordinarias/previdencia-custeio/lei-15371-2026-licenca-e-salario-paternidade.md": {
+      "linhas": 309,
+      "caracteres": 21935,
+      "tipo": "Lei Ordinária",
+      "titulo": "Lei nº 15.371, de 31 de março de 2026 (Licença-paternidade e salário-paternidade; altera as Leis 8.212/1991 e 8.213/1991)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
     "federal/leis-ordinarias/previdencia-custeio/lei-8212-1991.md": {
       "linhas": 963,
       "caracteres": 79976,
@@ -5131,6 +5299,16 @@
       "avisos": [],
       "conforme": true
     },
+    "federal/regulamentos/aduana/lei-15502-2026-remessas-postais-internacionais.md": {
+      "linhas": 155,
+      "caracteres": 10599,
+      "tipo": "Lei Ordinária",
+      "titulo": "Lei nº 15.502, de 10 de setembro de 2026 (Remessas postais internacionais; altera o Decreto-Lei 1.804/1980)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
     "federal/regulamentos/cide/decreto-5060-2004.md": {
       "linhas": 55,
       "caracteres": 2720,
@@ -5147,6 +5325,16 @@
       "tipo": "Decreto",
       "titulo": "Decreto nº 7.574, de 29 de setembro de 2011 (Processo de Consulta Tributária Federal)",
       "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "federal/regulamentos/iof/decreto-12499-2025-altera-riof.md": {
+      "linhas": 211,
+      "caracteres": 15458,
+      "tipo": "Decreto",
+      "titulo": "Decreto nº 12.499, de 11 de junho de 2025 (Altera o RIOF)",
+      "situacao": "Em vigor (com ressalva: DLG 176/2025 e decisão do STF de 16/07/2025, exceto risco sacado)",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -5201,6 +5389,38 @@
       "avisos": [],
       "conforme": true
     },
+    "federal/regulamentos/ripi/decreto-12549-2025-altera-tipi.md": {
+      "linhas": 67,
+      "caracteres": 4868,
+      "tipo": "Decreto",
+      "titulo": "Decreto nº 12.549, de 10 de julho de 2025 (Altera a TIPI)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "federal/regulamentos/ripi/decreto-12665-2025-altera-tipi.md": {
+      "linhas": 39,
+      "caracteres": 2097,
+      "tipo": "Decreto",
+      "titulo": "Decreto nº 12.665, de 10 de outubro de 2025 (Altera a TIPI)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [
+        "Norma primária de alta complexidade em micro-resumo (39 linhas)"
+      ],
+      "conforme": true
+    },
+    "federal/regulamentos/ripi/decreto-12922-2026-altera-ripi-tabagismo.md": {
+      "linhas": 83,
+      "caracteres": 4191,
+      "tipo": "Decreto",
+      "titulo": "Decreto nº 12.922, de 7 de abril de 2026 (Altera o RIPI (tabagismo) e o Decreto 12.226/2025 (jurisdições de tributação favorecida))",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
     "federal/regulamentos/ripi/decreto-7212-2010.md": {
       "linhas": 6599,
       "caracteres": 569102,
@@ -5246,6 +5466,16 @@
       "caracteres": 1234104,
       "tipo": "Decreto",
       "titulo": "Decreto nº 9.580, de 22 de novembro de 2018 (Regulamento do Imposto de Renda - RIR/2018)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "federal/regulamentos/rps/decreto-13054-2026-altera-rps-segurado-especial-cooperativas.md": {
+      "linhas": 97,
+      "caracteres": 4940,
+      "tipo": "Decreto",
+      "titulo": "Decreto nº 13.054, de 3 de julho de 2026 (Altera o Regulamento da Previdência Social (segurado especial em cooperativas))",
       "situacao": "Em vigor",
       "erros": [],
       "avisos": [],
@@ -5901,190 +6131,6 @@
       "avisos": [],
       "conforme": true
     },
-    "obsidian/MOC-01-Legislacao-Estruturante.md": {
-      "linhas": 42,
-      "caracteres": 2834,
-      "tipo": "",
-      "titulo": "",
-      "situacao": "",
-      "erros": [
-        "Frontmatter ausente (arquivo não inicia com ---)",
-        "Campo 'fonte' vazio ou nulo"
-      ],
-      "avisos": [
-        "Possível tabela Markdown quebrada (faltando separador |---|)"
-      ],
-      "conforme": false
-    },
-    "obsidian/MOC-02-Dividendos-IRPJ-CSLL.md": {
-      "linhas": 42,
-      "caracteres": 3748,
-      "tipo": "",
-      "titulo": "",
-      "situacao": "",
-      "erros": [
-        "Frontmatter ausente (arquivo não inicia com ---)",
-        "Campo 'fonte' vazio ou nulo"
-      ],
-      "avisos": [
-        "Possível tabela Markdown quebrada (faltando separador |---|)"
-      ],
-      "conforme": false
-    },
-    "obsidian/MOC-03-Folha-Previdencia.md": {
-      "linhas": 52,
-      "caracteres": 4018,
-      "tipo": "",
-      "titulo": "",
-      "situacao": "",
-      "erros": [
-        "Frontmatter ausente (arquivo não inicia com ---)",
-        "Campo 'fonte' vazio ou nulo"
-      ],
-      "avisos": [
-        "Possível tabela Markdown quebrada (faltando separador |---|)"
-      ],
-      "conforme": false
-    },
-    "obsidian/MOC-04-ICMS-27-UFs-Produtos.md": {
-      "linhas": 94,
-      "caracteres": 10104,
-      "tipo": "",
-      "titulo": "",
-      "situacao": "",
-      "erros": [
-        "Frontmatter ausente (arquivo não inicia com ---)",
-        "Campo 'fonte' vazio ou nulo"
-      ],
-      "avisos": [],
-      "conforme": false
-    },
-    "obsidian/MOC-05-ISSQN-26-Capitais-Servicos.md": {
-      "linhas": 56,
-      "caracteres": 7902,
-      "tipo": "",
-      "titulo": "",
-      "situacao": "",
-      "erros": [
-        "Frontmatter ausente (arquivo não inicia com ---)",
-        "Campo 'fonte' vazio ou nulo"
-      ],
-      "avisos": [],
-      "conforme": false
-    },
-    "obsidian/MOC-06-Patrimonio-ITCMD-IPVA-ITR.md": {
-      "linhas": 48,
-      "caracteres": 6051,
-      "tipo": "",
-      "titulo": "",
-      "situacao": "",
-      "erros": [
-        "Frontmatter ausente (arquivo não inicia com ---)",
-        "Campo 'fonte' vazio ou nulo"
-      ],
-      "avisos": [
-        "Possível tabela Markdown quebrada (faltando separador |---|)"
-      ],
-      "conforme": false
-    },
-    "obsidian/MOC-07-Combustiveis-Energia.md": {
-      "linhas": 30,
-      "caracteres": 2518,
-      "tipo": "",
-      "titulo": "",
-      "situacao": "",
-      "erros": [
-        "Frontmatter ausente (arquivo não inicia com ---)",
-        "Campo 'fonte' vazio ou nulo"
-      ],
-      "avisos": [
-        "Possível tabela Markdown quebrada (faltando separador |---|)"
-      ],
-      "conforme": false
-    },
-    "obsidian/MOC-08-Financeiro-IOF.md": {
-      "linhas": 28,
-      "caracteres": 2040,
-      "tipo": "",
-      "titulo": "",
-      "situacao": "",
-      "erros": [
-        "Frontmatter ausente (arquivo não inicia com ---)",
-        "Campo 'fonte' vazio ou nulo"
-      ],
-      "avisos": [
-        "Possível tabela Markdown quebrada (faltando separador |---|)"
-      ],
-      "conforme": false
-    },
-    "obsidian/MOC-09-Reforma-Tributaria-Dual.md": {
-      "linhas": 47,
-      "caracteres": 4121,
-      "tipo": "",
-      "titulo": "",
-      "situacao": "",
-      "erros": [
-        "Frontmatter ausente (arquivo não inicia com ---)",
-        "Campo 'fonte' vazio ou nulo"
-      ],
-      "avisos": [],
-      "conforme": false
-    },
-    "obsidian/MOC-10-Contabilidade-Precedentes-CARF.md": {
-      "linhas": 55,
-      "caracteres": 6710,
-      "tipo": "",
-      "titulo": "",
-      "situacao": "",
-      "erros": [
-        "Frontmatter ausente (arquivo não inicia com ---)",
-        "Campo 'fonte' vazio ou nulo"
-      ],
-      "avisos": [
-        "Possível tabela Markdown quebrada (faltando separador |---|)"
-      ],
-      "conforme": false
-    },
-    "obsidian/MOC-Fundos-Agropecuarios-Art-136-ADCT.md": {
-      "linhas": 29,
-      "caracteres": 3814,
-      "tipo": "",
-      "titulo": "",
-      "situacao": "",
-      "erros": [
-        "Frontmatter ausente (arquivo não inicia com ---)",
-        "Campo 'fonte' vazio ou nulo"
-      ],
-      "avisos": [],
-      "conforme": false
-    },
-    "obsidian/MOC-Matriz-Interestadual-27-UFs.md": {
-      "linhas": 75,
-      "caracteres": 8668,
-      "tipo": "",
-      "titulo": "",
-      "situacao": "",
-      "erros": [
-        "Frontmatter ausente (arquivo não inicia com ---)",
-        "Campo 'fonte' vazio ou nulo"
-      ],
-      "avisos": [],
-      "conforme": false
-    },
-    "obsidian/MOC-Processo-Administrativo-Tributario-PAT.md": {
-      "linhas": 27,
-      "caracteres": 4259,
-      "tipo": "",
-      "titulo": "",
-      "situacao": "",
-      "erros": [
-        "Frontmatter ausente (arquivo não inicia com ---)",
-        "Campo 'fonte' vazio ou nulo",
-        "HTML residual detectado (8 ocorrências): ['<br>']"
-      ],
-      "avisos": [],
-      "conforme": false
-    },
     "reforma-tributaria/cbs-receita-federal/nota-tecnica-nfse-nacional-ibs-cbs.md": {
       "linhas": 99,
       "caracteres": 14366,
@@ -6100,6 +6146,240 @@
       "caracteres": 3645,
       "tipo": "Portaria",
       "titulo": "Portaria MF nº 34, de 11 de janeiro de 2024 (Programa de Assessoramento Técnico à Implementação da Reforma Tributária - PAT-RTC)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/cgibs/resolucao-cgibs-14-2026-percentual-ibs-financiamento-cgibs-2027.md": {
+      "linhas": 268,
+      "caracteres": 21755,
+      "tipo": "Resolução",
+      "titulo": "Resolução CGIBS nº 14, de 29 de julho de 2026 (Percentual do IBS para o Financiamento do CGIBS e Estimativa de Arrecadação em 2027)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/cgibs/resolucao-cgibs-16-2026-competencia-presidente-obrigatoriedade-dfe.md": {
+      "linhas": 35,
+      "caracteres": 3807,
+      "tipo": "Resolução",
+      "titulo": "Resolução CGIBS nº 16, de 29 de julho de 2026 (Competência do Presidente do Conselho Superior para o ato conjunto de obrigatoriedade dos DF-e)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [
+        "Norma primária de alta complexidade em micro-resumo (35 linhas)"
+      ],
+      "conforme": true
+    },
+    "reforma-tributaria/cgibs/resolucao-cgibs-17-2026-competencia-direx-atos-tecnicos.md": {
+      "linhas": 62,
+      "caracteres": 9205,
+      "tipo": "Resolução",
+      "titulo": "Resolução CGIBS nº 17, de 30 de julho de 2026 (Competência da Diretoria Executiva para atos técnicos)",
+      "situacao": "Em vigor (efeitos até a entrada em vigor do regimento interno estrutural)",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/cgibs/resolucao-cgibs-20-2026-tipologia-dos-atos.md": {
+      "linhas": 181,
+      "caracteres": 27129,
+      "tipo": "Resolução",
+      "titulo": "Resolução CGIBS nº 20, de 17 de novembro de 2026 (Tipologia dos Atos e Instrumentos Formais do CGIBS)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/cgibs/resolucao-cgibs-4-2026-regimento-interno-procedimental.md": {
+      "linhas": 132,
+      "caracteres": 17012,
+      "tipo": "Resolução",
+      "titulo": "Resolução CGIBS nº 4, de 8 de abril de 2026 (Regimento Interno Procedimental do CGIBS)",
+      "situacao": "Em vigor (alterada pelas Resoluções CGIBS nº 5 e nº 9/2026)",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/cgibs/resolucao-cgibs-5-2026-altera-regimento-interno.md": {
+      "linhas": 47,
+      "caracteres": 4346,
+      "tipo": "Resolução",
+      "titulo": "Resolução CGIBS nº 5, de 30 de abril de 2026 (Altera o Regimento Interno Procedimental)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [
+        "Norma primária de alta complexidade em micro-resumo (47 linhas)"
+      ],
+      "conforme": true
+    },
+    "reforma-tributaria/cgibs/resolucao-cgibs-9-2026-altera-regimento-procedimental.md": {
+      "linhas": 70,
+      "caracteres": 8029,
+      "tipo": "Resolução",
+      "titulo": "Resolução CGIBS nº 9, de 10 de junho de 2026 (Altera o Regimento Procedimental)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/documentos-fiscais-eletronicos/nota-tecnica-cte-2025-001-v1-14b-leiaute-base-reforma-tributaria.md": {
+      "linhas": 1136,
+      "caracteres": 72455,
+      "tipo": "Nota Técnica",
+      "titulo": "Nota Técnica CT-e nº 2025.001-RTC, versão 1.14b, de 30 de abril de 2026 (Leiaute base da Reforma Tributária do Consumo no CT-e)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/documentos-fiscais-eletronicos/nota-tecnica-cte-2026-004-v1-02-reforma-tributaria.md": {
+      "linhas": 968,
+      "caracteres": 67364,
+      "tipo": "Nota Técnica",
+      "titulo": "Nota Técnica CT-e nº 2026.004, versão 1.02, de 3 de dezembro de 2026 (CT-e, CT-e OS e GTV-e na Reforma Tributária do Consumo: valor líquido, multa e juros, formas de emissão e crédito presumido)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/documentos-fiscais-eletronicos/nota-tecnica-cte-2026-005-v1-02-simples-nacional.md": {
+      "linhas": 548,
+      "caracteres": 35052,
+      "tipo": "Nota Técnica",
+      "titulo": "Nota Técnica CT-e nº 2026.005, versão 1.02, de 24 de dezembro de 2026 (Simples Nacional na Reforma Tributária do Consumo)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/documentos-fiscais-eletronicos/nota-tecnica-cte-2027-001-v1-00-valor-final-servico.md": {
+      "linhas": 309,
+      "caracteres": 22366,
+      "tipo": "Nota Técnica",
+      "titulo": "Nota Técnica CT-e nº 2027.001, versão 1.00, de 24 de dezembro de 2026 (Valor Final do Serviço)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/documentos-fiscais-eletronicos/nota-tecnica-nfe-2025-002-v1-62-leiaute-ibs-cbs-is.md": {
+      "linhas": 4006,
+      "caracteres": 420156,
+      "tipo": "Nota Técnica",
+      "titulo": "Nota Técnica NF-e/NFC-e nº 2025.002-RTC, versão 1.62, de 24 de dezembro de 2026 (Reforma Tributária do Consumo: leiaute de IBS, CBS e IS)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/documentos-fiscais-eletronicos/nota-tecnica-nfe-2026-005-v1-01-simples-nacional.md": {
+      "linhas": 318,
+      "caracteres": 25807,
+      "tipo": "Nota Técnica",
+      "titulo": "Nota Técnica NF-e/NFC-e nº 2026.005, versão 1.01, de 2 de dezembro de 2026 (Simples Nacional na Reforma Tributária do Consumo)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/documentos-fiscais-eletronicos/nota-tecnica-nfe-2026-006-v1-02-vinculacao-pagamento-split-payment.md": {
+      "linhas": 218,
+      "caracteres": 16529,
+      "tipo": "Nota Técnica",
+      "titulo": "Nota Técnica NF-e/NFC-e nº 2026.006, versão 1.02, de 2 de dezembro de 2026 (Vinculação com a Transação de Pagamento do DF-e, Split Payment)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/documentos-fiscais-eletronicos/nota-tecnica-nfe-2026-007-v1-12-contribuinte-exclusivo-ibs-cbs.md": {
+      "linhas": 474,
+      "caracteres": 44548,
+      "tipo": "Nota Técnica",
+      "titulo": "Nota Técnica NF-e/NFC-e nº 2026.007, versão 1.12, de 23 de dezembro de 2026 (Emissão por Contribuinte Exclusivo do IBS/CBS)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/documentos-fiscais-eletronicos/nota-tecnica-nfe-2026-008-v1-02-valor-liquido-produto.md": {
+      "linhas": 226,
+      "caracteres": 16880,
+      "tipo": "Nota Técnica",
+      "titulo": "Nota Técnica NF-e/NFC-e nº 2026.008, versão 1.02, de 2 de dezembro de 2026 (Valor Líquido do Produto)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/documentos-fiscais-eletronicos/nota-tecnica-nfe-2026-010-v1-10-danfe-reforma-tributaria.md": {
+      "linhas": 545,
+      "caracteres": 54841,
+      "tipo": "Nota Técnica",
+      "titulo": "Nota Técnica NF-e/NFC-e nº 2026.010, versão 1.10, de 7 de dezembro de 2026 (DANFE para a Reforma Tributária do Consumo)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/documentos-fiscais-eletronicos/nota-tecnica-nfe-2026-011-v1-01-eventos.md": {
+      "linhas": 1854,
+      "caracteres": 151867,
+      "tipo": "Nota Técnica",
+      "titulo": "Nota Técnica NF-e/NFC-e nº 2026.011, versão 1.01, de 24 de dezembro de 2026 (Eventos da NF-e e da NFC-e na Reforma Tributária do Consumo)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/documentos-fiscais-eletronicos/nota-tecnica-nfe-2026-012-v1-00-valor-final-produto.md": {
+      "linhas": 476,
+      "caracteres": 44968,
+      "tipo": "Nota Técnica",
+      "titulo": "Nota Técnica NF-e/NFC-e nº 2026.012, versão 1.00, de 23 de dezembro de 2026 (Valor Final do Produto - Preço de Gôndola)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/documentos-fiscais-eletronicos/nota-tecnica-nfe-2026-013-v1-00-imposto-seletivo.md": {
+      "linhas": 413,
+      "caracteres": 44010,
+      "tipo": "Nota Técnica",
+      "titulo": "Nota Técnica NF-e/NFC-e nº 2026.013, versão 1.00, de 18 de dezembro de 2026 (Adequações da NF-e e da NFC-e ao Imposto Seletivo)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/documentos-fiscais-eletronicos/nota-tecnica-nfse-008-v1-03-danfse.md": {
+      "linhas": 2230,
+      "caracteres": 177117,
+      "tipo": "Nota Técnica SE/CGNFS-e",
+      "titulo": "Nota Técnica SE/CGNFS-e nº 008, versão 1.03, de 15 de dezembro de 2026 (Especificações técnicas do DANFSe)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/documentos-fiscais-eletronicos/nota-tecnica-nfse-009-v1-02-leiaute-reforma-tributaria.md": {
+      "linhas": 1374,
+      "caracteres": 133704,
+      "tipo": "Nota Técnica SE/CGNFS-e",
+      "titulo": "Nota Técnica SE/CGNFS-e nº 009, versão 1.02, de 23 de outubro de 2026 (Leiaute da NFS-e na Reforma Tributária do Consumo)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/documentos-fiscais-eletronicos/nota-tecnica-nfse-via-010-v1-00-leiaute.md": {
+      "linhas": 196,
+      "caracteres": 13973,
+      "tipo": "Nota Técnica SE/CGNFS-e",
+      "titulo": "Nota Técnica SE/CGNFS-e nº 010, versão 1.00, de 11 de setembro de 2026 (Leiaute da NFS-e Via e evento de Manifestação do Adquirente)",
       "situacao": "Em vigor",
       "erros": [],
       "avisos": [],
@@ -6135,9 +6415,19 @@
       "avisos": [],
       "conforme": true
     },
+    "reforma-tributaria/medida-provisoria-1399-2026-aliquotas-imposto-seletivo-2027.md": {
+      "linhas": 323,
+      "caracteres": 23876,
+      "tipo": "Medida Provisória",
+      "titulo": "Medida Provisória nº 1.399, de 4 de novembro de 2026 (Alíquotas e normas do Imposto Seletivo para 2027)",
+      "situacao": "Em vigor (medida provisória; conversão em lei pendente)",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
     "reforma-tributaria/plp-108-2024.md": {
       "linhas": 86,
-      "caracteres": 5817,
+      "caracteres": 5751,
       "tipo": "Projeto de Lei Complementar",
       "titulo": "Projeto de Lei Complementar nº 108, de 2024 (Comitê Gestor do IBS e Processo Administrativo Tributário)",
       "situacao": "Aprovado no Congresso Nacional (Convertido na LC 227/2026)",
@@ -6147,7 +6437,7 @@
     },
     "reforma-tributaria/plp-68-2024.md": {
       "linhas": 87,
-      "caracteres": 7882,
+      "caracteres": 7816,
       "tipo": "Projeto de Lei Complementar",
       "titulo": "Projeto de Lei Complementar nº 68, de 2024 (Lei Geral do IBS, CBS e Imposto Seletivo)",
       "situacao": "Aprovado no Congresso Nacional (Convertido na LC 214/2025)",
@@ -6167,7 +6457,7 @@
     },
     "reforma-tributaria/publicacoes/2026/rfb-cronograma-documentos-fiscais.md": {
       "linhas": 44,
-      "caracteres": 2092,
+      "caracteres": 2304,
       "tipo": "Orientação institucional",
       "titulo": "Cronograma dos documentos fiscais eletrônicos da reforma tributária",
       "situacao": "Informativo — sem força normativa",
@@ -6177,12 +6467,96 @@
     },
     "reforma-tributaria/publicacoes/2026/tcu-calculo-referencia-cbs-2027.md": {
       "linhas": 38,
-      "caracteres": 1743,
+      "caracteres": 2662,
       "tipo": "Notícia institucional",
       "titulo": "TCU calcula alíquota de referência de 11,3% para a CBS",
       "situacao": "Informativo — sem força normativa",
       "erros": [],
       "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/regulamentos/decreto-12955-2026-regulamento-cbs.md": {
+      "linhas": 9893,
+      "caracteres": 731911,
+      "tipo": "Decreto",
+      "titulo": "Decreto nº 12.955, de 29 de abril de 2026 (Regulamento da Contribuição sobre Bens e Serviços - CBS)",
+      "situacao": "Em vigor (alterado pelos Decretos nº 13.075/2026 e nº 13.194/2026)",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/regulamentos/decreto-13075-2026-altera-regulamento-cbs.md": {
+      "linhas": 77,
+      "caracteres": 3046,
+      "tipo": "Decreto",
+      "titulo": "Decreto nº 13.075, de 21 de julho de 2026 (Altera o Regulamento da CBS)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/regulamentos/decreto-13133-2026-delega-aliquotas-cbs-combustiveis.md": {
+      "linhas": 79,
+      "caracteres": 4158,
+      "tipo": "Decreto",
+      "titulo": "Decreto nº 13.133, de 9 de outubro de 2026 (Delega ao Ministro da Fazenda a divulgação das alíquotas da CBS sobre combustíveis)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/regulamentos/decreto-13194-2026-altera-regulamento-cbs.md": {
+      "linhas": 1165,
+      "caracteres": 79297,
+      "tipo": "Decreto",
+      "titulo": "Decreto nº 13.194, de 2 de dezembro de 2026 (Altera o Regulamento da CBS)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/regulamentos/resolucao-cgibs-13-2026-altera-regulamento-ibs.md": {
+      "linhas": 33,
+      "caracteres": 2658,
+      "tipo": "Resolução",
+      "titulo": "Resolução CGIBS nº 13, de 22 de julho de 2026 (Altera o Regulamento do IBS)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [
+        "Norma primária de alta complexidade em micro-resumo (33 linhas)"
+      ],
+      "conforme": true
+    },
+    "reforma-tributaria/regulamentos/resolucao-cgibs-23-2026-altera-regulamento-ibs.md": {
+      "linhas": 454,
+      "caracteres": 73857,
+      "tipo": "Resolução",
+      "titulo": "Resolução CGIBS nº 23, de 2 de dezembro de 2026 (Altera o Regulamento do IBS)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/regulamentos/resolucao-cgibs-6-2026-regulamento-ibs.md": {
+      "linhas": 7349,
+      "caracteres": 954243,
+      "tipo": "Resolução",
+      "titulo": "Resolução CGIBS nº 6, de 30 de abril de 2026 (Regulamento do Imposto sobre Bens e Serviços - IBS)",
+      "situacao": "Em vigor (alterada pelas Resoluções CGIBS nº 13/2026 e nº 23/2026)",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reforma-tributaria/resolucao-senado-61-2026-aliquota-referencia-cbs-2027.md": {
+      "linhas": 31,
+      "caracteres": 2795,
+      "tipo": "Resolução",
+      "titulo": "Resolução do Senado Federal nº 61, de 10 de dezembro de 2026 (Alíquota de referência da CBS e redutor das compras públicas em 2027)",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [
+        "Norma primária de alta complexidade em micro-resumo (31 linhas)"
+      ],
       "conforme": true
     },
     "reforma-tributaria/split-payment/nota-tecnica-nfe-2024-002-ibs-cbs-is.md": {
@@ -6377,10 +6751,10 @@
     },
     "reguladores/mte-caixa/fgts-esocial/portaria-conjunta-rfb-mps-mte-44-2023-esocial.md": {
       "linhas": 69,
-      "caracteres": 7180,
+      "caracteres": 7179,
       "tipo": "Portaria Conjunta",
       "titulo": "Portaria Conjunta RFB / MPS / MTE nº 44, de 11 de agosto de 2023 (Leiautes do eSocial e Substituição da DIRF)",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -6417,67 +6791,67 @@
     },
     "reguladores/rfb/instrucoes-normativas/2011/ato-36692-1208-2011.md": {
       "linhas": 395,
-      "caracteres": 29871,
+      "caracteres": 29870,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 1208, de 4 de novembro de 2011",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2011/ato-36794-1211-2011.md": {
       "linhas": 169,
-      "caracteres": 12308,
+      "caracteres": 12307,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 1211, de 24 de novembro de 2011",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2011/ato-37094-1223-2011.md": {
       "linhas": 175,
-      "caracteres": 11416,
+      "caracteres": 11415,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 1223, de 23 de dezembro de 2011",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2011/ato-37095-1224-2011.md": {
       "linhas": 261,
-      "caracteres": 19429,
+      "caracteres": 19428,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 1224, de 23 de dezembro de 2011",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2011/ato-37097-1226-2011.md": {
       "linhas": 107,
-      "caracteres": 9304,
+      "caracteres": 9303,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 1226, de 23 de dezembro de 2011",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2011/ato-37127-1229-2011.md": {
       "linhas": 177,
-      "caracteres": 10313,
+      "caracteres": 10312,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 1229, de 21 de dezembro de 2011",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2012/ato-37200-1234-2012.md": {
-      "linhas": 1002,
-      "caracteres": 106375,
+      "linhas": 1196,
+      "caracteres": 119852,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 1234, de 11 de janeiro de 2012",
       "situacao": "Em vigor",
@@ -6487,7 +6861,7 @@
     },
     "reguladores/rfb/instrucoes-normativas/2012/ato-39240-1307-2012.md": {
       "linhas": 155,
-      "caracteres": 13221,
+      "caracteres": 13219,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 1307, de 27 de dezembro de 2012",
       "situacao": "Em vigor",
@@ -6507,27 +6881,27 @@
     },
     "reguladores/rfb/instrucoes-normativas/2012/ato-39257-1312-2012.md": {
       "linhas": 1289,
-      "caracteres": 114959,
+      "caracteres": 114958,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 1312, de 28 de dezembro de 2012",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2013/ato-48807-1425-2013.md": {
       "linhas": 113,
-      "caracteres": 6579,
+      "caracteres": 6578,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 1425, de 19 de dezembro de 2013",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2013/ato-48865-1432-2013.md": {
-      "linhas": 699,
-      "caracteres": 50950,
+      "linhas": 827,
+      "caracteres": 58044,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 1432, de 26 de dezembro de 2013",
       "situacao": "Em vigor",
@@ -6547,37 +6921,37 @@
     },
     "reguladores/rfb/instrucoes-normativas/2014/ato-59786-1539-2014.md": {
       "linhas": 309,
-      "caracteres": 22645,
+      "caracteres": 22644,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 1539, de 26 de dezembro de 2014",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2015/ato-69971-1597-2015.md": {
-      "linhas": 117,
-      "caracteres": 9981,
+      "linhas": 1738,
+      "caracteres": 93237,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 1597, de 1º de dezembro de 2015",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2015/ato-70249-1599-2015.md": {
       "linhas": 396,
-      "caracteres": 34181,
+      "caracteres": 34180,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 1599, de 11 de dezembro de 2015",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2016/ato-79115-1677-2016.md": {
-      "linhas": 139,
-      "caracteres": 9184,
+      "linhas": 179,
+      "caracteres": 11624,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 1677, de 8 de dezembro de 2016",
       "situacao": "Em vigor",
@@ -6587,10 +6961,10 @@
     },
     "reguladores/rfb/instrucoes-normativas/2016/ato-79344-1678-2016.md": {
       "linhas": 143,
-      "caracteres": 12264,
+      "caracteres": 12263,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 1678, de 22 de dezembro de 2016",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -6617,17 +6991,17 @@
     },
     "reguladores/rfb/instrucoes-normativas/2016/ato-79445-1682-2016.md": {
       "linhas": 78,
-      "caracteres": 8438,
+      "caracteres": 8435,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 1682, de 28 de dezembro de 2016",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2017/ato-81268-1700-2017.md": {
-      "linhas": 5483,
-      "caracteres": 462863,
+      "linhas": 10768,
+      "caracteres": 894072,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 1700, de 14 de março de 2017",
       "situacao": "Em vigor",
@@ -6657,17 +7031,17 @@
     },
     "reguladores/rfb/instrucoes-normativas/2019/ato-100592-1888-2019.md": {
       "linhas": 225,
-      "caracteres": 13324,
+      "caracteres": 13323,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 1888, de 3 de maio de 2019",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2020/ato-114672-2002-2020.md": {
-      "linhas": 83,
-      "caracteres": 5174,
+      "linhas": 1372,
+      "caracteres": 74397,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 2002, de 29 de dezembro de 2020",
       "situacao": "Em vigor",
@@ -6697,10 +7071,10 @@
     },
     "reguladores/rfb/instrucoes-normativas/2021/ato-115131-2005-2021.md": {
       "linhas": 749,
-      "caracteres": 58240,
+      "caracteres": 58239,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 2005, de 29 de janeiro de 2021",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -6716,8 +7090,8 @@
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2021/ato-122005-2053-2021.md": {
-      "linhas": 555,
-      "caracteres": 51614,
+      "linhas": 949,
+      "caracteres": 67207,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 2.053, de 6 de dezembro de 2021",
       "situacao": "Em vigor",
@@ -6737,7 +7111,7 @@
     },
     "reguladores/rfb/instrucoes-normativas/2021/ato-122107-2058-2021.md": {
       "linhas": 82,
-      "caracteres": 7325,
+      "caracteres": 7323,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 2058, de 9 de dezembro de 2021",
       "situacao": "Em vigor",
@@ -6746,8 +7120,8 @@
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2022/ato-122718-2063-2022.md": {
-      "linhas": 521,
-      "caracteres": 36361,
+      "linhas": 561,
+      "caracteres": 38723,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 2063, de 27 de janeiro de 2022",
       "situacao": "Em vigor",
@@ -6807,27 +7181,27 @@
     },
     "reguladores/rfb/instrucoes-normativas/2022/ato-124859-2092-2022.md": {
       "linhas": 77,
-      "caracteres": 6573,
+      "caracteres": 6572,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 2092, de 6 de julho de 2022",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2022/ato-125060-2094-2022.md": {
       "linhas": 143,
-      "caracteres": 9835,
+      "caracteres": 9834,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 2094, de 15 de julho de 2022",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2022/ato-125102-2097-2022.md": {
-      "linhas": 477,
-      "caracteres": 30797,
+      "linhas": 549,
+      "caracteres": 32748,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 2097, de 18 de julho de 2022",
       "situacao": "Em vigor",
@@ -6847,7 +7221,7 @@
     },
     "reguladores/rfb/instrucoes-normativas/2022/ato-126057-2102-2022.md": {
       "linhas": 449,
-      "caracteres": 34855,
+      "caracteres": 34853,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 2102, de 12 de setembro de 2022",
       "situacao": "Em vigor",
@@ -6867,27 +7241,27 @@
     },
     "reguladores/rfb/instrucoes-normativas/2022/ato-126432-2107-2022.md": {
       "linhas": 69,
-      "caracteres": 7006,
+      "caracteres": 7003,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 2107, de 4 de outubro de 2022",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2022/ato-126434-2109-2022.md": {
       "linhas": 211,
-      "caracteres": 16644,
+      "caracteres": 16643,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 2109, de 4 de outubro de 2022",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2022/ato-126687-2110-2022.md": {
-      "linhas": 4631,
-      "caracteres": 505070,
+      "linhas": 8243,
+      "caracteres": 738040,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 2110, de 17 de outubro de 2022",
       "situacao": "Em vigor",
@@ -6896,8 +7270,8 @@
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2022/ato-127411-2117-2022.md": {
-      "linhas": 225,
-      "caracteres": 17969,
+      "linhas": 340,
+      "caracteres": 24833,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 2117, de 25 de novembro de 2022",
       "situacao": "Em vigor",
@@ -6906,8 +7280,8 @@
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2022/ato-127567-2119-2022.md": {
-      "linhas": 1539,
-      "caracteres": 93128,
+      "linhas": 2380,
+      "caracteres": 171916,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 2119, de 6 de dezembro de 2022",
       "situacao": "Em vigor",
@@ -6916,8 +7290,8 @@
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2022/ato-127905-2121-2022.md": {
-      "linhas": 10603,
-      "caracteres": 1013199,
+      "linhas": 16093,
+      "caracteres": 1201181,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 2121, de 15 de dezembro de 2022",
       "situacao": "Em vigor",
@@ -7027,7 +7401,7 @@
     },
     "reguladores/rfb/instrucoes-normativas/2024/ato-135610-2171-2024.md": {
       "linhas": 63,
-      "caracteres": 6656,
+      "caracteres": 6654,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 2171, de 2 de janeiro de 2024",
       "situacao": "Em vigor",
@@ -7066,8 +7440,8 @@
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2024/ato-138735-2198-2024.md": {
-      "linhas": 191,
-      "caracteres": 11531,
+      "linhas": 1878,
+      "caracteres": 213205,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 2198, de 17 de junho de 2024",
       "situacao": "Em vigor",
@@ -7176,8 +7550,8 @@
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2024/ato-142276-2241-2024.md": {
-      "linhas": 39,
-      "caracteres": 2351,
+      "linhas": 2145,
+      "caracteres": 155298,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 2241, de 27 de dezembro de 2024",
       "situacao": "Em vigor",
@@ -7215,6 +7589,16 @@
       "avisos": [],
       "conforme": true
     },
+    "reguladores/rfb/instrucoes-normativas/2025/ato-143007-2253-2025.md": {
+      "linhas": 51,
+      "caracteres": 3431,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2253, de 21 de fevereiro de 2025",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
     "reguladores/rfb/instrucoes-normativas/2025/ato-143233-2255-2025.md": {
       "linhas": 377,
       "caracteres": 25110,
@@ -7225,11 +7609,41 @@
       "avisos": [],
       "conforme": true
     },
+    "reguladores/rfb/instrucoes-normativas/2025/ato-143374-2257-2025.md": {
+      "linhas": 35,
+      "caracteres": 2639,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2257, de 18 de março de 2025",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2025/ato-143464-2259-2025.md": {
+      "linhas": 57,
+      "caracteres": 3777,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2259, de 24 de março de 2025",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
     "reguladores/rfb/instrucoes-normativas/2025/ato-144058-2264-2025.md": {
-      "linhas": 1335,
-      "caracteres": 141642,
+      "linhas": 1594,
+      "caracteres": 157909,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 2264, de 30 de abril de 2025",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2025/ato-144202-2265-2025.md": {
+      "linhas": 49,
+      "caracteres": 2919,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2265, de 9 de maio de 2025",
       "situacao": "Em vigor",
       "erros": [],
       "avisos": [],
@@ -7245,11 +7659,41 @@
       "avisos": [],
       "conforme": true
     },
+    "reguladores/rfb/instrucoes-normativas/2025/ato-145172-2272-2025.md": {
+      "linhas": 35,
+      "caracteres": 2042,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2272, de 17 de julho de 2025",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
     "reguladores/rfb/instrucoes-normativas/2025/ato-145711-2275-2025.md": {
       "linhas": 95,
       "caracteres": 5931,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 2275, de 15 de agosto de 2025",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2025/ato-145940-2278-2025.md": {
+      "linhas": 37,
+      "caracteres": 2938,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2278, de 28 de agosto de 2025",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2025/ato-146523-2281-2025.md": {
+      "linhas": 79,
+      "caracteres": 6747,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2281, de 15 de setembro de 2025",
       "situacao": "Em vigor",
       "erros": [],
       "avisos": [],
@@ -7265,6 +7709,36 @@
       "avisos": [],
       "conforme": true
     },
+    "reguladores/rfb/instrucoes-normativas/2025/ato-147406-2290-2025.md": {
+      "linhas": 279,
+      "caracteres": 18380,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2290, de 30 de outubro de 2025",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2025/ato-147567-2288-2025.md": {
+      "linhas": 93,
+      "caracteres": 5524,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2288, de 30 de outubro de 2025",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2025/ato-147671-2289-2025.md": {
+      "linhas": 53,
+      "caracteres": 4056,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2289, de 30 de outubro de 2025",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
     "reguladores/rfb/instrucoes-normativas/2025/ato-147709-2291-2025.md": {
       "linhas": 689,
       "caracteres": 55914,
@@ -7275,9 +7749,29 @@
       "avisos": [],
       "conforme": true
     },
+    "reguladores/rfb/instrucoes-normativas/2025/ato-148102-2296-2025.md": {
+      "linhas": 67,
+      "caracteres": 4767,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2296, de 3 de dezembro de 2025",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2025/ato-148173-2295-2025.md": {
+      "linhas": 1828,
+      "caracteres": 113688,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2295, de 3 de dezembro de 2025",
+      "situacao": "Em vigor (alterada pelas INs RFB nº 2317 e nº 2328/2026)",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
     "reguladores/rfb/instrucoes-normativas/2025/ato-148316-2294-2025.md": {
-      "linhas": 43,
-      "caracteres": 3073,
+      "linhas": 1730,
+      "caracteres": 204747,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 2294, de 3 de dezembro de 2025",
       "situacao": "Em vigor",
@@ -7285,11 +7779,31 @@
       "avisos": [],
       "conforme": true
     },
+    "reguladores/rfb/instrucoes-normativas/2025/ato-148320-2297-2025.md": {
+      "linhas": 47,
+      "caracteres": 3862,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2297, de 11 de dezembro de 2025",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
     "reguladores/rfb/instrucoes-normativas/2025/ato-148383-2299-2025.md": {
-      "linhas": 367,
-      "caracteres": 28216,
+      "linhas": 391,
+      "caracteres": 30033,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 2299, de 17 de dezembro de 2025",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2025/ato-148510-2301-2025.md": {
+      "linhas": 329,
+      "caracteres": 25342,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2301, de 23 de dezembro de 2025",
       "situacao": "Em vigor",
       "erros": [],
       "avisos": [],
@@ -7306,10 +7820,30 @@
       "conforme": true
     },
     "reguladores/rfb/instrucoes-normativas/2025/ato-148694-2305-2025.md": {
-      "linhas": 285,
-      "caracteres": 20196,
+      "linhas": 324,
+      "caracteres": 37232,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 2305, de 31 de dezembro de 2025",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2026/ato-148959-2306-2026.md": {
+      "linhas": 85,
+      "caracteres": 7526,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2306, de 22 de janeiro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2026/ato-149398-2307-2026.md": {
+      "linhas": 385,
+      "caracteres": 18876,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2307, de 20 de fevereiro de 2026",
       "situacao": "Em vigor",
       "erros": [],
       "avisos": [],
@@ -7325,11 +7859,231 @@
       "avisos": [],
       "conforme": true
     },
+    "reguladores/rfb/instrucoes-normativas/2026/ato-150017-2314-2026.md": {
+      "linhas": 109,
+      "caracteres": 9742,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2314, de 18 de março de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2026/ato-150037-2315-2026.md": {
+      "linhas": 83,
+      "caracteres": 4222,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2315, de 18 de março de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2026/ato-150220-2317-2026.md": {
+      "linhas": 251,
+      "caracteres": 19878,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2317, de 25 de março de 2026",
+      "situacao": "Em vigor (alterada pela IN RFB nº 2328/2026)",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2026/ato-150221-2316-2026.md": {
+      "linhas": 415,
+      "caracteres": 34087,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2316, de 25 de março de 2026",
+      "situacao": "Em vigor (alterada pela IN RFB nº 2339/2026)",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2026/ato-150228-2318-2026.md": {
+      "linhas": 813,
+      "caracteres": 46313,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2318, de 26 de março de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2026/ato-150345-2319-2026.md": {
+      "linhas": 45,
+      "caracteres": 3031,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2319, de 30 de março de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2026/ato-150565-2321-2026.md": {
+      "linhas": 607,
+      "caracteres": 51445,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2321, de 6 de abril de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2026/ato-150886-2324-2026.md": {
+      "linhas": 290,
+      "caracteres": 25217,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2324, de 24 de abril de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2026/ato-151067-2325-2026.md": {
+      "linhas": 67,
+      "caracteres": 4870,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2325, de 12 de maio de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2026/ato-151846-2328-2026.md": {
+      "linhas": 477,
+      "caracteres": 30397,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2328, de 17 de junho de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2026/ato-151902-2329-2026.md": {
+      "linhas": 69,
+      "caracteres": 3659,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2329, de 18 de junho de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2026/ato-152155-2331-2026.md": {
+      "linhas": 131,
+      "caracteres": 7397,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2331, de 23 de junho de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2026/ato-152158-2332-2026.md": {
+      "linhas": 149,
+      "caracteres": 15400,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2332, de 25 de junho de 2026",
+      "situacao": "Em vigor (alterada pela IN RFB nº 2341/2026)",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
     "reguladores/rfb/instrucoes-normativas/2026/ato-152386-2336-2026.md": {
       "linhas": 83,
       "caracteres": 4218,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 2336, de 14 de julho de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2026/ato-153174-2339-2026.md": {
+      "linhas": 75,
+      "caracteres": 5738,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2339, de 21 de agosto de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2026/ato-153242-2341-2026.md": {
+      "linhas": 115,
+      "caracteres": 11234,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2341, de 31 de agosto de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2026/ato-153616-2343-2026.md": {
+      "linhas": 65,
+      "caracteres": 5587,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2343, de 17 de setembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2026/ato-153622-2342-2026.md": {
+      "linhas": 257,
+      "caracteres": 17875,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2342, de 15 de setembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2026/ato-153636-2344-2026.md": {
+      "linhas": 91,
+      "caracteres": 7761,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2344, de 18 de setembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2026/ato-154367-2346-2026.md": {
+      "linhas": 251,
+      "caracteres": 13985,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2346, de 13 de outubro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2026/ato-154660-2351-2026.md": {
+      "linhas": 77,
+      "caracteres": 5304,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2351, de 17 de novembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2026/ato-154937-2352-2026.md": {
+      "linhas": 177,
+      "caracteres": 12675,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2.352, de 23 de novembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/instrucoes-normativas/2026/ato-155214-2356-2026.md": {
+      "linhas": 2778,
+      "caracteres": 265031,
+      "tipo": "Instrução Normativa",
+      "titulo": "Instrução Normativa RFB nº 2.356, de 15 de dezembro de 2026",
       "situacao": "Em vigor",
       "erros": [],
       "avisos": [],
@@ -7357,10 +8111,10 @@
     },
     "reguladores/rfb/instrucoes-normativas/financeiro/in-rfb-1888-2019-criptoativos.md": {
       "linhas": 29,
-      "caracteres": 1775,
+      "caracteres": 1774,
       "tipo": "Instrução Normativa",
       "titulo": "Instrução Normativa RFB nº 1.888, de 3 de maio de 2019 (Obrigatoriedade de Declaração de Operações com Criptoativos)",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -7387,20 +8141,20 @@
     },
     "reguladores/rfb/outros-atos/2001/ato-5605-7-2001.md": {
       "linhas": 69,
-      "caracteres": 6581,
+      "caracteres": 6580,
       "tipo": "Ato Declaratório Interpretativo",
       "titulo": "Ato Declaratório Interpretativo SRF nº 7, de 20 de novembro de 2001",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2002/ato-5707-26-2002.md": {
       "linhas": 75,
-      "caracteres": 7195,
+      "caracteres": 7194,
       "tipo": "Ato Declaratório Interpretativo",
       "titulo": "Ato Declaratório Interpretativo SRF nº 26, de 19 de dezembro de 2002",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -7447,10 +8201,10 @@
     },
     "reguladores/rfb/outros-atos/2007/ato-5685-20-2007.md": {
       "linhas": 64,
-      "caracteres": 6454,
+      "caracteres": 6453,
       "tipo": "Ato Declaratório Interpretativo",
       "titulo": "Ato Declaratório Interpretativo RFB nº 20, de 13 de dezembro de 2007",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -7487,20 +8241,20 @@
     },
     "reguladores/rfb/outros-atos/2010/ato-28821-587-2010.md": {
       "linhas": 67,
-      "caracteres": 50141,
+      "caracteres": 50140,
       "tipo": "Portaria",
       "titulo": "Portaria MF nº 587, de 21 de dezembro de 2010",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2010/ato-30584-2466-2010.md": {
       "linhas": 169,
-      "caracteres": 10932,
+      "caracteres": 10931,
       "tipo": "Portaria",
       "titulo": "Portaria RFB nº 2466, de 28 de dezembro de 2010",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -7517,10 +8271,10 @@
     },
     "reguladores/rfb/outros-atos/2010/ato-5454-97-2010.md": {
       "linhas": 57,
-      "caracteres": 5249,
+      "caracteres": 5248,
       "tipo": "Ato Declaratório Executivo",
       "titulo": "Ato Declaratório Executivo Codac nº 97, de 28 de dezembro de 2010",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -7556,8 +8310,8 @@
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2011/ato-37116-95-2011.md": {
-      "linhas": 119,
-      "caracteres": 11176,
+      "linhas": 982,
+      "caracteres": 82108,
       "tipo": "Ato Declaratório Executivo",
       "titulo": "Ato Declaratório Executivo Codac nº 95, de 23 de dezembro de 2011",
       "situacao": "Em vigor",
@@ -7597,20 +8351,20 @@
     },
     "reguladores/rfb/outros-atos/2012/ato-39122-107-2012.md": {
       "linhas": 68,
-      "caracteres": 6667,
+      "caracteres": 6666,
       "tipo": "Ato Declaratório Executivo",
       "titulo": "Ato Declaratório Executivo Codac nº 107, de 18 de dezembro de 2012",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2012/ato-39228-105-2012.md": {
       "linhas": 82,
-      "caracteres": 6968,
+      "caracteres": 6967,
       "tipo": "Resolução",
       "titulo": "Resolução CGSN nº 105, de 21 de dezembro de 2012",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -7627,10 +8381,10 @@
     },
     "reguladores/rfb/outros-atos/2013/ato-48632-19-2013.md": {
       "linhas": 51,
-      "caracteres": 5722,
+      "caracteres": 5721,
       "tipo": "Ato Declaratório Executivo",
       "titulo": "Ato Declaratório Executivo SRRF02 nº 19, de 16 de dezembro de 2013",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -7757,7 +8511,7 @@
     },
     "reguladores/rfb/outros-atos/2015/ato-70539-225-2015.md": {
       "linhas": 62,
-      "caracteres": 7046,
+      "caracteres": 7044,
       "tipo": "Solução de Consulta",
       "titulo": "Solução de Consulta Cosit nº 225, de 29 de outubro de 2015",
       "situacao": "Em vigor",
@@ -7787,30 +8541,30 @@
     },
     "reguladores/rfb/outros-atos/2015/ato-70597-123-2015.md": {
       "linhas": 257,
-      "caracteres": 25539,
+      "caracteres": 25538,
       "tipo": "Portaria",
       "titulo": "Portaria Coana nº 123, de 17 de dezembro de 2015",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2015/ato-70620-1754-2015.md": {
       "linhas": 51,
-      "caracteres": 3817,
+      "caracteres": 3816,
       "tipo": "Portaria",
       "titulo": "Portaria RFB nº 1754, de 17 de dezembro de 2015",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2015/ato-70662-217-2015.md": {
       "linhas": 93,
-      "caracteres": 7759,
+      "caracteres": 7758,
       "tipo": "Portaria",
       "titulo": "Portaria DRF/CTA nº 217, de 23 de dezembro de 2015",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -7967,10 +8721,10 @@
     },
     "reguladores/rfb/outros-atos/2016/ato-79132-130-2016.md": {
       "linhas": 86,
-      "caracteres": 7230,
+      "caracteres": 7229,
       "tipo": "Resolução",
       "titulo": "Resolução CGSN nº 130, de 6 de dezembro de 2016",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -7987,7 +8741,7 @@
     },
     "reguladores/rfb/outros-atos/2016/ato-79368-160-2016.md": {
       "linhas": 63,
-      "caracteres": 8721,
+      "caracteres": 8719,
       "tipo": "Solução de Consulta",
       "titulo": "Solução de Consulta Cosit nº 160, de 7 de dezembro de 2016",
       "situacao": "Em vigor",
@@ -8086,11 +8840,11 @@
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2017/ato-89021-6447-2017.md": {
-      "linhas": 51,
-      "caracteres": 2934,
+      "linhas": 170,
+      "caracteres": 8686,
       "tipo": "Portaria",
       "titulo": "Portaria RFB nº 6447, de 27 de dezembro de 2017",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -8206,8 +8960,8 @@
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2018/ato-97787-2131-2018.md": {
-      "linhas": 63,
-      "caracteres": 2471,
+      "linhas": 305,
+      "caracteres": 17450,
       "tipo": "Portaria",
       "titulo": "Portaria RFB nº 2131, de 27 de dezembro de 2018",
       "situacao": "Em vigor",
@@ -8317,7 +9071,7 @@
     },
     "reguladores/rfb/outros-atos/2019/ato-105816-317-2019.md": {
       "linhas": 60,
-      "caracteres": 7147,
+      "caracteres": 7145,
       "tipo": "Solução de Consulta",
       "titulo": "Solução de Consulta Cosit nº 317, de 23 de dezembro de 2019",
       "situacao": "Em vigor",
@@ -8417,10 +9171,10 @@
     },
     "reguladores/rfb/outros-atos/2020/ato-114629-4-2020.md": {
       "linhas": 69,
-      "caracteres": 8664,
+      "caracteres": 8663,
       "tipo": "Ato Declaratório Executivo",
       "titulo": "Ato Declaratório Executivo SRRF03 nº 4, de 28 de dezembro de 2020",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -8547,7 +9301,7 @@
     },
     "reguladores/rfb/outros-atos/2021/ato-122399-221-2021.md": {
       "linhas": 61,
-      "caracteres": 6207,
+      "caracteres": 6205,
       "tipo": "Solução de Consulta",
       "titulo": "Solução de Consulta Cosit nº 221, de 22 de dezembro de 2021",
       "situacao": "Em vigor",
@@ -8557,7 +9311,7 @@
     },
     "reguladores/rfb/outros-atos/2021/ato-122400-103-2021.md": {
       "linhas": 97,
-      "caracteres": 6550,
+      "caracteres": 6548,
       "tipo": "Portaria Conjunta",
       "titulo": "Portaria Conjunta RFB / PGFN nº 103, de 20 de dezembro de 2021",
       "situacao": "Em vigor",
@@ -8567,10 +9321,10 @@
     },
     "reguladores/rfb/outros-atos/2021/ato-122412-102-2021.md": {
       "linhas": 69,
-      "caracteres": 7170,
+      "caracteres": 7167,
       "tipo": "Portaria Conjunta",
       "titulo": "Portaria Conjunta RFB / PGFN nº 102, de 20 de dezembro de 2021",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -8587,10 +9341,10 @@
     },
     "reguladores/rfb/outros-atos/2021/ato-122425-20-2021.md": {
       "linhas": 195,
-      "caracteres": 17348,
+      "caracteres": 17347,
       "tipo": "Portaria",
       "titulo": "Portaria ALF/ITJ nº 20, de 27 de dezembro de 2021",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -8637,10 +9391,10 @@
     },
     "reguladores/rfb/outros-atos/2022/ato-122738-1-2022.md": {
       "linhas": 435,
-      "caracteres": 28312,
+      "caracteres": 28311,
       "tipo": "Portaria",
       "titulo": "Portaria IRF/SLS nº 1, de 31 de janeiro de 2022",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -8727,7 +9481,7 @@
     },
     "reguladores/rfb/outros-atos/2022/ato-123570-13-2022.md": {
       "linhas": 62,
-      "caracteres": 5937,
+      "caracteres": 5935,
       "tipo": "Solução de Consulta",
       "titulo": "Solução de Consulta Cosit nº 13, de 28 de março de 2022",
       "situacao": "Em vigor",
@@ -8746,8 +9500,8 @@
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2022/ato-123666-167-2022.md": {
-      "linhas": 111,
-      "caracteres": 5842,
+      "linhas": 180,
+      "caracteres": 8977,
       "tipo": "Portaria",
       "titulo": "Portaria RFB nº 167, de 14 de abril de 2022",
       "situacao": "Em vigor",
@@ -8777,7 +9531,7 @@
     },
     "reguladores/rfb/outros-atos/2022/ato-124109-18-2022.md": {
       "linhas": 69,
-      "caracteres": 7233,
+      "caracteres": 7231,
       "tipo": "Solução de Consulta",
       "titulo": "Solução de Consulta Cosit nº 18, de 20 de abril de 2022",
       "situacao": "Em vigor",
@@ -8916,11 +9670,11 @@
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2022/ato-124717-81-2022.md": {
-      "linhas": 51,
-      "caracteres": 2787,
+      "linhas": 21391,
+      "caracteres": 725499,
       "tipo": "Portaria",
       "titulo": "Portaria Coana nº 81, de 28 de junho de 2022",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -8976,8 +9730,8 @@
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2022/ato-125063-200-2022.md": {
-      "linhas": 2149,
-      "caracteres": 180315,
+      "linhas": 2207,
+      "caracteres": 182902,
       "tipo": "Portaria",
       "titulo": "Portaria RFB nº 200, de 18 de julho de 2022",
       "situacao": "Em vigor",
@@ -9017,7 +9771,7 @@
     },
     "reguladores/rfb/outros-atos/2022/ato-125071-31-2022.md": {
       "linhas": 63,
-      "caracteres": 6786,
+      "caracteres": 6784,
       "tipo": "Solução de Consulta",
       "titulo": "Solução de Consulta Cosit nº 31, de 14 de julho de 2022",
       "situacao": "Em vigor",
@@ -9087,10 +9841,10 @@
     },
     "reguladores/rfb/outros-atos/2022/ato-125375-64-2022.md": {
       "linhas": 69,
-      "caracteres": 7144,
+      "caracteres": 7141,
       "tipo": "Portaria Conjunta",
       "titulo": "Portaria Conjunta RFB / PGFN nº 64, de 2 de agosto de 2022",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -9176,8 +9930,8 @@
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2022/ato-125873-7913-2022.md": {
-      "linhas": 71,
-      "caracteres": 7109,
+      "linhas": 3726,
+      "caracteres": 407085,
       "tipo": "Portaria",
       "titulo": "Portaria ME nº 7913, de 1º de setembro de 2022",
       "situacao": "Em vigor",
@@ -9247,7 +10001,7 @@
     },
     "reguladores/rfb/outros-atos/2022/ato-126230-220-2022.md": {
       "linhas": 63,
-      "caracteres": 3418,
+      "caracteres": 3416,
       "tipo": "Portaria",
       "titulo": "Portaria RFB nº 220, de 20 de setembro de 2022",
       "situacao": "Em vigor",
@@ -9346,11 +10100,11 @@
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2022/ato-126900-242-2022.md": {
-      "linhas": 75,
-      "caracteres": 6291,
+      "linhas": 94,
+      "caracteres": 12065,
       "tipo": "Portaria",
       "titulo": "Portaria RFB nº 242, de 1º de novembro de 2022",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -9467,10 +10221,10 @@
     },
     "reguladores/rfb/outros-atos/2022/ato-127603-12-2022.md": {
       "linhas": 70,
-      "caracteres": 7473,
+      "caracteres": 7472,
       "tipo": "Ato Declaratório Executivo",
       "titulo": "Ato Declaratório Executivo DRF/BSB nº 12, de 7 de dezembro de 2022",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -9497,30 +10251,30 @@
     },
     "reguladores/rfb/outros-atos/2022/ato-127606-15-2022.md": {
       "linhas": 70,
-      "caracteres": 7506,
+      "caracteres": 7505,
       "tipo": "Ato Declaratório Executivo",
       "titulo": "Ato Declaratório Executivo DRF/BSB nº 15, de 7 de dezembro de 2022",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2022/ato-127607-16-2022.md": {
       "linhas": 70,
-      "caracteres": 7498,
+      "caracteres": 7497,
       "tipo": "Ato Declaratório Executivo",
       "titulo": "Ato Declaratório Executivo DRF/BSB nº 16, de 7 de dezembro de 2022",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2022/ato-127608-17-2022.md": {
       "linhas": 70,
-      "caracteres": 7483,
+      "caracteres": 7482,
       "tipo": "Ato Declaratório Executivo",
       "titulo": "Ato Declaratório Executivo DRF/BSB nº 17, de 7 de dezembro de 2022",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -9537,20 +10291,20 @@
     },
     "reguladores/rfb/outros-atos/2022/ato-127749-214-2022.md": {
       "linhas": 67,
-      "caracteres": 6767,
+      "caracteres": 6766,
       "tipo": "Ato Declaratório Executivo",
       "titulo": "Ato Declaratório Executivo DRF/SOR nº 214, de 13 de dezembro de 2022",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2022/ato-127750-215-2022.md": {
       "linhas": 67,
-      "caracteres": 6769,
+      "caracteres": 6768,
       "tipo": "Ato Declaratório Executivo",
       "titulo": "Ato Declaratório Executivo DRF/SOR nº 215, de 13 de dezembro de 2022",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -9657,20 +10411,20 @@
     },
     "reguladores/rfb/outros-atos/2022/ato-127962-150-2022.md": {
       "linhas": 74,
-      "caracteres": 7547,
+      "caracteres": 7546,
       "tipo": "Ato Declaratório Executivo",
       "titulo": "Ato Declaratório Executivo Decex/RJO nº 150, de 18 de dezembro de 2022",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2022/ato-127965-66-2022.md": {
-      "linhas": 69,
-      "caracteres": 4036,
+      "linhas": 88,
+      "caracteres": 7746,
       "tipo": "Portaria",
       "titulo": "Portaria ALF/VCP nº 66, de 21 de dezembro de 2022",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -9687,10 +10441,10 @@
     },
     "reguladores/rfb/outros-atos/2022/ato-127977-103-2022.md": {
       "linhas": 69,
-      "caracteres": 7170,
+      "caracteres": 7167,
       "tipo": "Portaria Conjunta",
       "titulo": "Portaria Conjunta RFB / PGFN nº 103, de 21 de dezembro de 2022",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -9737,10 +10491,10 @@
     },
     "reguladores/rfb/outros-atos/2022/ato-128016-277-2022.md": {
       "linhas": 70,
-      "caracteres": 7442,
+      "caracteres": 7441,
       "tipo": "Portaria",
       "titulo": "Portaria RFB nº 277, de 22 de dezembro de 2022",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -10027,10 +10781,10 @@
     },
     "reguladores/rfb/outros-atos/2022/ato-132784-33-2022.md": {
       "linhas": 73,
-      "caracteres": 6632,
+      "caracteres": 6631,
       "tipo": "Portaria Conjunta",
       "titulo": "Portaria Conjunta MTP / RFB nº 33, de 6 de outubro de 2022",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -10156,8 +10910,8 @@
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2023/ato-129873-309-2023.md": {
-      "linhas": 301,
-      "caracteres": 22431,
+      "linhas": 318,
+      "caracteres": 27875,
       "tipo": "Portaria",
       "titulo": "Portaria RFB nº 309, de 31 de março de 2023",
       "situacao": "Em vigor",
@@ -10167,7 +10921,7 @@
     },
     "reguladores/rfb/outros-atos/2023/ato-129897-3-2023.md": {
       "linhas": 74,
-      "caracteres": 6507,
+      "caracteres": 6505,
       "tipo": "Portaria Conjunta",
       "titulo": "Portaria Conjunta PGFN / RFB nº 3, de 31 de março de 2023",
       "situacao": "Em vigor",
@@ -10256,18 +11010,18 @@
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2023/ato-130676-319-2023.md": {
-      "linhas": 229,
-      "caracteres": 11057,
+      "linhas": 307,
+      "caracteres": 27667,
       "tipo": "Portaria",
       "titulo": "Portaria RFB nº 319, de 11 de maio de 2023",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2023/ato-130709-7007-2023.md": {
       "linhas": 64,
-      "caracteres": 6891,
+      "caracteres": 6889,
       "tipo": "Solução de Consulta",
       "titulo": "Solução de Consulta Disit/SRRF07 nº 7007, de 10 de abril de 2023",
       "situacao": "Em vigor",
@@ -10307,7 +11061,7 @@
     },
     "reguladores/rfb/outros-atos/2023/ato-131016-8-2023.md": {
       "linhas": 74,
-      "caracteres": 6499,
+      "caracteres": 6497,
       "tipo": "Portaria Conjunta",
       "titulo": "Portaria Conjunta PGFN / RFB nº 8, de 31 de maio de 2023",
       "situacao": "Em vigor",
@@ -10406,8 +11160,8 @@
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2023/ato-131461-328-2023.md": {
-      "linhas": 145,
-      "caracteres": 7415,
+      "linhas": 167,
+      "caracteres": 9676,
       "tipo": "Portaria",
       "titulo": "Portaria RFB nº 328, de 16 de junho de 2023",
       "situacao": "Em vigor",
@@ -10636,8 +11390,8 @@
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2023/ato-132287-130-2023.md": {
-      "linhas": 463,
-      "caracteres": 25314,
+      "linhas": 508,
+      "caracteres": 28661,
       "tipo": "Portaria",
       "titulo": "Portaria Coana nº 130, de 25 de julho de 2023",
       "situacao": "Em vigor",
@@ -10657,7 +11411,7 @@
     },
     "reguladores/rfb/outros-atos/2023/ato-132331-168-2023.md": {
       "linhas": 65,
-      "caracteres": 5740,
+      "caracteres": 5738,
       "tipo": "Portaria",
       "titulo": "Portaria Cotec nº 168, de 27 de julho de 2023",
       "situacao": "Em vigor",
@@ -10677,7 +11431,7 @@
     },
     "reguladores/rfb/outros-atos/2023/ato-132369-13-2023.md": {
       "linhas": 74,
-      "caracteres": 6514,
+      "caracteres": 6512,
       "tipo": "Portaria Conjunta",
       "titulo": "Portaria Conjunta PGFN / RFB nº 13, de 28 de julho de 2023",
       "situacao": "Em vigor",
@@ -10746,11 +11500,11 @@
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2023/ato-132670-133-2023.md": {
-      "linhas": 115,
-      "caracteres": 4837,
+      "linhas": 2403,
+      "caracteres": 168169,
       "tipo": "Portaria",
       "titulo": "Portaria Coana nº 133, de 11 de agosto de 2023",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -10777,10 +11531,10 @@
     },
     "reguladores/rfb/outros-atos/2023/ato-132735-44-2023.md": {
       "linhas": 68,
-      "caracteres": 7446,
+      "caracteres": 7445,
       "tipo": "Portaria Conjunta",
       "titulo": "Portaria Conjunta RFB / MPS / MTE nº 44, de 11 de agosto de 2023",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -10927,10 +11681,10 @@
     },
     "reguladores/rfb/outros-atos/2023/ato-133034-346-2023.md": {
       "linhas": 71,
-      "caracteres": 6224,
+      "caracteres": 6221,
       "tipo": "Portaria",
       "titulo": "Portaria RFB nº 346, de 24 de agosto de 2023",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -11406,11 +12160,11 @@
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2023/ato-134080-368-2023.md": {
-      "linhas": 111,
-      "caracteres": 6036,
+      "linhas": 151,
+      "caracteres": 8405,
       "tipo": "Portaria",
       "titulo": "Portaria RFB nº 368, de 16 de outubro de 2023",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -12007,10 +12761,10 @@
     },
     "reguladores/rfb/outros-atos/2023/ato-135324-14-2023.md": {
       "linhas": 69,
-      "caracteres": 7471,
+      "caracteres": 7470,
       "tipo": "Ato Declaratório Executivo",
       "titulo": "Ato Declaratório Executivo Coana nº 14, de 14 de dezembro de 2023",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -12077,10 +12831,10 @@
     },
     "reguladores/rfb/outros-atos/2023/ato-135349-847-2023.md": {
       "linhas": 72,
-      "caracteres": 8092,
+      "caracteres": 8091,
       "tipo": "Ato Declaratório Executivo",
       "titulo": "Ato Declaratório Executivo SRRF08 nº 847, de 18 de dezembro de 2023",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -12107,10 +12861,10 @@
     },
     "reguladores/rfb/outros-atos/2023/ato-135371-15-2023.md": {
       "linhas": 72,
-      "caracteres": 6815,
+      "caracteres": 6814,
       "tipo": "Ato Declaratório Executivo",
       "titulo": "Ato Declaratório Executivo Coana nº 15, de 19 de dezembro de 2023",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -12307,7 +13061,7 @@
     },
     "reguladores/rfb/outros-atos/2023/ato-135520-1006-2023.md": {
       "linhas": 64,
-      "caracteres": 6803,
+      "caracteres": 6801,
       "tipo": "Solução de Consulta",
       "titulo": "Solução de Consulta Disit/SRRF01 nº 1006, de 1º de novembro de 2023",
       "situacao": "Em vigor",
@@ -12366,8 +13120,8 @@
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2024/ato-138114-187-2024.md": {
-      "linhas": 89,
-      "caracteres": 5868,
+      "linhas": 265,
+      "caracteres": 16907,
       "tipo": "Portaria Conjunta",
       "titulo": "Portaria Conjunta Cotec / Coana nº 187, de 12 de abril de 2024",
       "situacao": "Em vigor",
@@ -12616,11 +13370,11 @@
       "conforme": true
     },
     "reguladores/rfb/outros-atos/2024/ato-141278-477-2024.md": {
-      "linhas": 72,
-      "caracteres": 7356,
+      "linhas": 85,
+      "caracteres": 8698,
       "tipo": "Portaria",
       "titulo": "Portaria RFB nº 477, de 25 de outubro de 2024",
-      "situacao": "Em vigor",
+      "situacao": "Revogada",
       "erros": [],
       "avisos": [],
       "conforme": true
@@ -12907,7 +13661,7 @@
     },
     "reguladores/rfb/outros-atos/2025/ato-145188-13-2025.md": {
       "linhas": 70,
-      "caracteres": 6091,
+      "caracteres": 6089,
       "tipo": "Portaria Conjunta",
       "titulo": "Portaria Conjunta RFB / SPA nº 13, de 18 de julho de 2025",
       "situacao": "Em vigor",
@@ -12935,11 +13689,33 @@
       "avisos": [],
       "conforme": true
     },
+    "reguladores/rfb/outros-atos/2025/ato-146769-182-2025.md": {
+      "linhas": 38,
+      "caracteres": 1975,
+      "tipo": "Resolução",
+      "titulo": "Resolução CGSN nº 182, de 26 de setembro de 2025",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [
+        "Norma primária de alta complexidade em micro-resumo (38 linhas)"
+      ],
+      "conforme": true
+    },
     "reguladores/rfb/outros-atos/2025/ato-146798-2-2025.md": {
       "linhas": 71,
       "caracteres": 8559,
       "tipo": "Ato Declaratório Interpretativo",
       "titulo": "Ato Declaratório Interpretativo RFB nº 2, de 15 de setembro de 2025",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2025/ato-147034-183-2025.md": {
+      "linhas": 295,
+      "caracteres": 25049,
+      "tipo": "Resolução",
+      "titulo": "Resolução CGSN nº 183, de 26 de setembro de 2025",
       "situacao": "Em vigor",
       "erros": [],
       "avisos": [],
@@ -13225,6 +14001,16 @@
       "avisos": [],
       "conforme": true
     },
+    "reguladores/rfb/outros-atos/2025/ato-148477-1-2025.md": {
+      "linhas": 91,
+      "caracteres": 4985,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 1, de 22 de dezembro de 2025",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
     "reguladores/rfb/outros-atos/2025/ato-148628-4066-2025.md": {
       "linhas": 73,
       "caracteres": 17837,
@@ -13237,7 +14023,7 @@
     },
     "reguladores/rfb/outros-atos/2025/ato-148644-1002-2025.md": {
       "linhas": 63,
-      "caracteres": 7225,
+      "caracteres": 7223,
       "tipo": "Solução de Consulta",
       "titulo": "Solução de Consulta Disit/SRRF01 nº 1002, de 24 de fevereiro de 2025",
       "situacao": "Em vigor",
@@ -13385,11 +14171,81 @@
       "avisos": [],
       "conforme": true
     },
+    "reguladores/rfb/outros-atos/2026/ato-148965-1-2026.md": {
+      "linhas": 39,
+      "caracteres": 3154,
+      "tipo": "Ato Declaratório Interpretativo",
+      "titulo": "Ato Declaratório Interpretativo RFB nº 1, de 22 de janeiro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
     "reguladores/rfb/outros-atos/2026/ato-149052-6-2026.md": {
       "linhas": 60,
       "caracteres": 7647,
       "tipo": "Solução de Consulta",
       "titulo": "Solução de Consulta Cosit nº 6, de 27 de janeiro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-149140-2-2026.md": {
+      "linhas": 39,
+      "caracteres": 2878,
+      "tipo": "Ato Declaratório Interpretativo",
+      "titulo": "Ato Declaratório Interpretativo RFB nº 2, de 3 de fevereiro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-149849-3-2026.md": {
+      "linhas": 31,
+      "caracteres": 2466,
+      "tipo": "Ato Declaratório Interpretativo",
+      "titulo": "Ato Declaratório Interpretativo RFB nº 3, de 9 de março de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-150207-6-2026.md": {
+      "linhas": 319,
+      "caracteres": 27289,
+      "tipo": "Portaria Conjunta",
+      "titulo": "Portaria Conjunta RFB / PGFN nº 6, de 26 de março de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-150653-186-2026.md": {
+      "linhas": 57,
+      "caracteres": 5926,
+      "tipo": "Resolução",
+      "titulo": "Resolução CGSN nº 186, de 9 de abril de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-150769-5-2026.md": {
+      "linhas": 31,
+      "caracteres": 2626,
+      "tipo": "Ato Declaratório Interpretativo",
+      "titulo": "Ato Declaratório Interpretativo RFB nº 5, de 22 de abril de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-150871-7-2026.md": {
+      "linhas": 37,
+      "caracteres": 1806,
+      "tipo": "Portaria Conjunta",
+      "titulo": "Portaria Conjunta MF / CGIBS nº 7, de 30 de abril de 2026",
       "situacao": "Em vigor",
       "erros": [],
       "avisos": [],
@@ -13405,11 +14261,111 @@
       "avisos": [],
       "conforme": true
     },
+    "reguladores/rfb/outros-atos/2026/ato-151582-2-2026.md": {
+      "linhas": 37,
+      "caracteres": 2194,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 2, de 27 de maio de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-151860-1766-2026.md": {
+      "linhas": 53,
+      "caracteres": 4027,
+      "tipo": "Portaria",
+      "titulo": "Portaria MF nº 1766, de 17 de junho de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-151927-3-2026.md": {
+      "linhas": 59,
+      "caracteres": 3206,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 3, de 19 de junho de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-151979-1785-2026.md": {
+      "linhas": 235,
+      "caracteres": 16282,
+      "tipo": "Portaria",
+      "titulo": "Portaria MF nº 1785, de 19 de junho de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-152616-4-2026.md": {
+      "linhas": 159,
+      "caracteres": 10268,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 4, de 30 de julho de 2026",
+      "situacao": "Em vigor (alterado pelos Atos Conjuntos RFB/CGIBS nº 7/2026 e nº 27/2026)",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-152654-1-2026.md": {
+      "linhas": 89,
+      "caracteres": 5891,
+      "tipo": "Ato Técnico Conjunto",
+      "titulo": "Ato Técnico Conjunto RFB / CGIBS nº 1, de 31 de julho de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-152704-207-2026.md": {
+      "linhas": 318,
+      "caracteres": 22266,
+      "tipo": "Nota Cosit",
+      "titulo": "Nota Cosit nº 207, de 14 de julho de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
     "reguladores/rfb/outros-atos/2026/ato-152773-134-2026.md": {
       "linhas": 61,
       "caracteres": 7164,
       "tipo": "Solução de Consulta",
       "titulo": "Solução de Consulta Cosit nº 134, de 4 de agosto de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-152781-191-2026.md": {
+      "linhas": 73,
+      "caracteres": 4563,
+      "tipo": "Resolução",
+      "titulo": "Resolução CGSN nº 191, de 4 de agosto de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-152805-192-2026.md": {
+      "linhas": 73,
+      "caracteres": 4511,
+      "tipo": "Resolução",
+      "titulo": "Resolução CGSN nº 192, de 4 de agosto de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-152832-190-2026.md": {
+      "linhas": 744,
+      "caracteres": 62752,
+      "tipo": "Resolução",
+      "titulo": "Resolução CGSN nº 190, de 4 de agosto de 2026",
       "situacao": "Em vigor",
       "erros": [],
       "avisos": [],
@@ -13425,11 +14381,71 @@
       "avisos": [],
       "conforme": true
     },
+    "reguladores/rfb/outros-atos/2026/ato-152862-5-2026.md": {
+      "linhas": 63,
+      "caracteres": 5118,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 5, de 12 de agosto de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-152863-715-2026.md": {
+      "linhas": 379,
+      "caracteres": 21495,
+      "tipo": "Portaria",
+      "titulo": "Portaria RFB nº 715, de 11 de agosto de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
     "reguladores/rfb/outros-atos/2026/ato-153047-155-2026.md": {
       "linhas": 61,
       "caracteres": 8086,
       "tipo": "Solução de Consulta",
       "titulo": "Solução de Consulta Cosit nº 155, de 20 de agosto de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-153091-2-2026.md": {
+      "linhas": 85,
+      "caracteres": 5154,
+      "tipo": "Ato Técnico Conjunto",
+      "titulo": "Ato Técnico Conjunto Sufis / CGIBS nº 2, de 21 de agosto de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-153216-6-2026.md": {
+      "linhas": 43,
+      "caracteres": 3477,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 6, de 28 de agosto de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-153349-3-2026.md": {
+      "linhas": 57,
+      "caracteres": 4068,
+      "tipo": "Ato Técnico Conjunto",
+      "titulo": "Ato Técnico Conjunto Sufis / CGIBS nº 3, de 2 de setembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-153354-4-2026.md": {
+      "linhas": 49,
+      "caracteres": 3570,
+      "tipo": "Ato Técnico Conjunto",
+      "titulo": "Ato Técnico Conjunto Suara / CGIBS nº 4, de 28 de agosto de 2026",
       "situacao": "Em vigor",
       "erros": [],
       "avisos": [],
@@ -13455,11 +14471,61 @@
       "avisos": [],
       "conforme": true
     },
+    "reguladores/rfb/outros-atos/2026/ato-153687-5-2026.md": {
+      "linhas": 73,
+      "caracteres": 5571,
+      "tipo": "Ato Técnico Conjunto",
+      "titulo": "Ato Técnico Conjunto Suara / CGIBS nº 5, de 22 de setembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-153801-194-2026.md": {
+      "linhas": 53,
+      "caracteres": 4595,
+      "tipo": "Resolução",
+      "titulo": "Resolução CGSN nº 194, de 25 de setembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
     "reguladores/rfb/outros-atos/2026/ato-153839-190-2026.md": {
       "linhas": 71,
       "caracteres": 17236,
       "tipo": "Solução de Consulta",
       "titulo": "Solução de Consulta Cosit nº 190, de 25 de setembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-153885-6-2026.md": {
+      "linhas": 55,
+      "caracteres": 3796,
+      "tipo": "Ato Técnico Conjunto",
+      "titulo": "Ato Técnico Conjunto Sufis / CGIBS nº 6, de 28 de setembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-153886-8-2026.md": {
+      "linhas": 71,
+      "caracteres": 5280,
+      "tipo": "Ato Técnico Conjunto",
+      "titulo": "Ato Técnico Conjunto Sufis / CGIBS nº 8, de 29 de setembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-153887-7-2026.md": {
+      "linhas": 59,
+      "caracteres": 3909,
+      "tipo": "Ato Técnico Conjunto",
+      "titulo": "Ato Técnico Conjunto Sufis / CGIBS nº 7, de 28 de setembro de 2026",
       "situacao": "Em vigor",
       "erros": [],
       "avisos": [],
@@ -13495,9 +14561,31 @@
       "avisos": [],
       "conforme": true
     },
+    "reguladores/rfb/outros-atos/2026/ato-154060-3074-2026.md": {
+      "linhas": 57,
+      "caracteres": 3416,
+      "tipo": "Portaria",
+      "titulo": "Portaria MF nº 3.074, de 9 de outubro de 2026",
+      "situacao": "Em vigor (Anexo substituído pela Portaria MF nº 3.543/2026)",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-154194-195-2026.md": {
+      "linhas": 41,
+      "caracteres": 2923,
+      "tipo": "Resolução",
+      "titulo": "Resolução CGSN nº 195, de 21 de outubro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [
+        "Norma primária de alta complexidade em micro-resumo (41 linhas)"
+      ],
+      "conforme": true
+    },
     "reguladores/rfb/outros-atos/2026/ato-154222-99009-2026.md": {
       "linhas": 62,
-      "caracteres": 6969,
+      "caracteres": 6967,
       "tipo": "Solução de Consulta",
       "titulo": "Solução de Consulta Cosit nº 99009, de 21 de outubro de 2026",
       "situacao": "Em vigor",
@@ -13510,6 +14598,436 @@
       "caracteres": 9410,
       "tipo": "Solução de Consulta",
       "titulo": "Solução de Consulta Cosit nº 204, de 20 de outubro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-154246-9-2026.md": {
+      "linhas": 866,
+      "caracteres": 50033,
+      "tipo": "Ato Técnico Conjunto",
+      "titulo": "Ato Técnico Conjunto RFB / CGIBS nº 9, de 20 de outubro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-154339-740-2026.md": {
+      "linhas": 137,
+      "caracteres": 11191,
+      "tipo": "Portaria Conjunta",
+      "titulo": "Portaria Conjunta RFB / PGFN nº 740, de 22 de outubro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-154369-10-2026.md": {
+      "linhas": 93,
+      "caracteres": 5888,
+      "tipo": "Ato Técnico Conjunto",
+      "titulo": "Ato Técnico Conjunto Sufis / CGIBS nº 10, de 28 de outubro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-154548-7-2026.md": {
+      "linhas": 131,
+      "caracteres": 8234,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 7, de 11 de novembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-154555-11-2026.md": {
+      "linhas": 55,
+      "caracteres": 4672,
+      "tipo": "Ato Técnico Conjunto",
+      "titulo": "Ato Técnico Conjunto Suana / CGIBS nº 11, de 10 de novembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-154556-12-2026.md": {
+      "linhas": 49,
+      "caracteres": 4105,
+      "tipo": "Ato Técnico Conjunto",
+      "titulo": "Ato Técnico Conjunto Suana / CGIBS nº 12, de 10 de novembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-154610-745-2026.md": {
+      "linhas": 1698,
+      "caracteres": 148688,
+      "tipo": "Portaria",
+      "titulo": "Portaria RFB nº 745, de 28 de outubro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-154673-763-2026.md": {
+      "linhas": 145,
+      "caracteres": 9509,
+      "tipo": "Portaria",
+      "titulo": "Portaria RFB nº 763, de 19 de novembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-154689-8-2026.md": {
+      "linhas": 41,
+      "caracteres": 2981,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 8, de 13 de novembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-154694-196-2026.md": {
+      "linhas": 1011,
+      "caracteres": 86128,
+      "tipo": "Resolução",
+      "titulo": "Resolução CGSN nº 196, de 16 de novembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-154765-198-2026.md": {
+      "linhas": 89,
+      "caracteres": 7964,
+      "tipo": "Resolução",
+      "titulo": "Resolução CGSN nº 198, de 16 de novembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-154804-3543-2026.md": {
+      "linhas": 56,
+      "caracteres": 2437,
+      "tipo": "Portaria",
+      "titulo": "Portaria MF nº 3.543, de 30 de novembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-154819-13-2026.md": {
+      "linhas": 103,
+      "caracteres": 5872,
+      "tipo": "Ato Técnico Conjunto",
+      "titulo": "Ato Técnico Conjunto Sufis / CGIBS nº 13, de 30 de novembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-154826-9-2026.md": {
+      "linhas": 209,
+      "caracteres": 12622,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 9, de 1º de dezembro de 2026",
+      "situacao": "Em vigor (efeitos até 31/12/2027)",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-154934-14-2026.md": {
+      "linhas": 57,
+      "caracteres": 3408,
+      "tipo": "Ato Técnico Conjunto",
+      "titulo": "Ato Técnico Conjunto Sufis / CGIBS nº 14, de 3 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155001-10-2026.md": {
+      "linhas": 43,
+      "caracteres": 3430,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 10, de 4 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155072-11-2026.md": {
+      "linhas": 195,
+      "caracteres": 15701,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 11, de 9 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155075-15-2026.md": {
+      "linhas": 45,
+      "caracteres": 2815,
+      "tipo": "Ato Técnico Conjunto",
+      "titulo": "Ato Técnico Conjunto Sufis / CGIBS nº 15, de 9 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155101-12-2026.md": {
+      "linhas": 3011,
+      "caracteres": 185070,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 12, de 9 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155113-13-2026.md": {
+      "linhas": 85,
+      "caracteres": 8761,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 13, de 14 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155140-14-2026.md": {
+      "linhas": 48,
+      "caracteres": 3309,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 14, de 14 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155141-15-2026.md": {
+      "linhas": 91,
+      "caracteres": 7748,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 15, de 14 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155151-10-2026.md": {
+      "linhas": 31,
+      "caracteres": 2302,
+      "tipo": "Ato Declaratório Interpretativo",
+      "titulo": "Ato Declaratório Interpretativo RFB nº 10, de 15 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155173-23-2026.md": {
+      "linhas": 646,
+      "caracteres": 62654,
+      "tipo": "Parecer",
+      "titulo": "Parecer Cosit nº 23, de 28 de outubro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155211-16-2026.md": {
+      "linhas": 41,
+      "caracteres": 4140,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 16, de 15 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155212-17-2026.md": {
+      "linhas": 41,
+      "caracteres": 3487,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 17, de 15 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155213-18-2026.md": {
+      "linhas": 77,
+      "caracteres": 7255,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 18, de 15 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155223-16-2026.md": {
+      "linhas": 45,
+      "caracteres": 3223,
+      "tipo": "Ato Técnico Conjunto",
+      "titulo": "Ato Técnico Conjunto Sufis / CGIBS nº 16, de 15 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155225-17-2026.md": {
+      "linhas": 115,
+      "caracteres": 7338,
+      "tipo": "Portaria Conjunta",
+      "titulo": "Portaria Conjunta MF / CGIBS nº 17, de 17 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155226-16-2026.md": {
+      "linhas": 41,
+      "caracteres": 3688,
+      "tipo": "Portaria Conjunta",
+      "titulo": "Portaria Conjunta MF / CGIBS nº 16, de 16 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155228-9-2026.md": {
+      "linhas": 81,
+      "caracteres": 7494,
+      "tipo": "Ato Declaratório Interpretativo",
+      "titulo": "Ato Declaratório Interpretativo RFB nº 9, de 10 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155256-17-2026.md": {
+      "linhas": 67,
+      "caracteres": 4358,
+      "tipo": "Ato Técnico Conjunto",
+      "titulo": "Ato Técnico Conjunto Suara / CGIBS nº 17, de 17 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155274-22-2026.md": {
+      "linhas": 93,
+      "caracteres": 8173,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 22, de 18 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155276-20-2026.md": {
+      "linhas": 77,
+      "caracteres": 7028,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 20, de 18 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155277-23-2026.md": {
+      "linhas": 45,
+      "caracteres": 4642,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 23, de 18 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155278-19-2026.md": {
+      "linhas": 51,
+      "caracteres": 5051,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 19, de 18 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155279-21-2026.md": {
+      "linhas": 147,
+      "caracteres": 12378,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 21, de 18 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155314-199-2026.md": {
+      "linhas": 308,
+      "caracteres": 18321,
+      "tipo": "Resolução",
+      "titulo": "Resolução CGSN nº 199, de 18 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155339-18-2026.md": {
+      "linhas": 57,
+      "caracteres": 5033,
+      "tipo": "Portaria Conjunta",
+      "titulo": "Portaria Conjunta STN / RFB nº 18, de 21 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155341-24-2026.md": {
+      "linhas": 123,
+      "caracteres": 10940,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 24, de 22 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155342-26-2026.md": {
+      "linhas": 179,
+      "caracteres": 15295,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 26, de 22 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155343-27-2026.md": {
+      "linhas": 55,
+      "caracteres": 4507,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 27, de 22 de dezembro de 2026",
+      "situacao": "Em vigor",
+      "erros": [],
+      "avisos": [],
+      "conforme": true
+    },
+    "reguladores/rfb/outros-atos/2026/ato-155344-25-2026.md": {
+      "linhas": 141,
+      "caracteres": 12057,
+      "tipo": "Ato Conjunto",
+      "titulo": "Ato Conjunto RFB / CGIBS nº 25, de 22 de dezembro de 2026",
       "situacao": "Em vigor",
       "erros": [],
       "avisos": [],
