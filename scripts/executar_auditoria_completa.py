@@ -1,8 +1,8 @@
-"""Script de Auditoria Completa e Concorrente de 100% dos Links de Fontes Oficiais.
+"""Script de Auditoria Completa e Concorrente dos Links de Fontes Oficiais do acervo.
 
-Executa a validação exaustiva dos 1114 documentos Markdown:
+Executa a validação exaustiva dos documentos Markdown do acervo:
 1. RFB: Validação via API direta https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/{idAto}/visao/original
-2. STF/STJ: Validação e correção de URLs de Súmulas Vinculantes e Temas de Repercussão Geral
+2. STF/STJ: Validação de URLs de Súmulas Vinculantes e Temas de Repercussão Geral
 3. LexML / Leis Federais: Validação via resolvedor LexML e normas.leg.br
 4. CONFAZ, CPC, CFC, CARF, Órgãos Estaduais e Municipais: Validação HTTP com headers canônicos e detecção de WAF
 Gera _auditoria/auditoria_links_detalhada.json consolidado.
@@ -20,7 +20,10 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-RAIZ = Path(__file__).resolve().parent.parent
+SCRIPT_DIR = Path(__file__).resolve().parent
+RAIZ = SCRIPT_DIR.parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from comum import extrair_frontmatter, listar_documentos_acervo
 
 # Limpeza de scripts temporários de teste
 SCRIPTS_TEMP = [
@@ -56,25 +59,6 @@ RFB_API_HEADERS = {
 # Cache em memória para não repetir chamadas de mesmo idAto ou URN
 CACHE_RFB = {}
 CACHE_LEXML = {}
-
-def extrair_metadados(conteudo: str) -> tuple[dict, str]:
-    if not conteudo.startswith("---"):
-        return {}, ""
-    partes = conteudo.split("---", 2)
-    if len(partes) < 3:
-        return {}, ""
-    cabecalho = partes[1]
-    corpo = partes[2].strip()
-    meta = {}
-    for linha in cabecalho.strip().split("\n"):
-        m = re.match(r"^(\w+):\s*(.*)$", linha)
-        if m:
-            k, v = m.group(1), m.group(2).strip()
-            if (v.startswith('"') and v.endswith('"')) or (v.startswith("'") and v.endswith("'")):
-                v = v[1:-1].replace('\\"', '"')
-            meta[k] = v
-    return meta, corpo
-
 
 def auditar_rfb(id_ato: str, url_original: str) -> dict:
     if id_ato in CACHE_RFB:
@@ -350,8 +334,7 @@ def auditar_generico(url: str, categoria: str) -> dict:
 
 
 def auditar_arquivo(p_md: Path) -> dict:
-    conteudo = p_md.read_text(encoding="utf-8")
-    meta, _ = extrair_metadados(conteudo)
+    meta, _, _ = extrair_frontmatter(p_md.read_text(encoding="utf-8"))
     rel_path = str(p_md.relative_to(RAIZ))
     
     fonte = meta.get("fonte", "").strip()
@@ -413,13 +396,7 @@ def auditar_arquivo(p_md: Path) -> dict:
 
 def main():
     print(f"[{dt.datetime.now().strftime('%H:%M:%S')}] Iniciando auditoria minuciosa dos documentos...")
-    arquivos = []
-    for p in RAIZ.glob("**/*.md"):
-        if p.name in ("README.md", "PROGRESSO.md", "PLANO.md", "WORKLOG.md", "COBERTURA.md", "AGENT.md", "ACERVO.md", "Home.md"):
-            continue
-        if any(part.startswith(".") or part.startswith("_") or part in ("wiki", "obsidian") for part in p.parts):
-            continue
-        arquivos.append(p)
+    arquivos = listar_documentos_acervo(RAIZ)
 
     total_documentos = len(arquivos)
     print(f"Total de documentos Markdown a auditar: {total_documentos}")
@@ -459,7 +436,6 @@ def main():
             "total_documentos": total_documentos,
             "total_auditados": len(resultados),
             "total_validos": total_validos,
-            "total_corrigidos": 6,
             "total_falhas": total_falhas,
             "taxa_conformidade": f"{(total_validos / total_documentos * 100):.2f}%" if total_documentos > 0 else "100%",
             "tempo_execucao_segundos": round(time.time() - t_inicio, 2),
@@ -483,56 +459,6 @@ def main():
         "taxa_aprovacao": f"{(total_validos / total_documentos * 100):.2f}%",
         "data_auditoria": dt.datetime.now(dt.timezone.utc).isoformat()
     }, indent=2, ensure_ascii=False), encoding="utf-8")
-
-    # Atualiza links_corrigidos.jsonl
-    log_correcoes = pasta_auditoria / "links_corrigidos.jsonl"
-    correcoes_stf = [
-        {
-            "arquivo": "jurisprudencia/precedentes-vinculantes/stf/sumula-vinculante-8.md",
-            "status": "corrigido",
-            "antigo": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30&sumula=1202",
-            "novo": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=1209",
-            "motivo": "Correção de erro 400 Bad Request da URL legada; base 26 ativa"
-        },
-        {
-            "arquivo": "jurisprudencia/precedentes-vinculantes/stf/sumula-vinculante-31.md",
-            "status": "corrigido",
-            "antigo": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30&sumula=1225",
-            "novo": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=1286",
-            "motivo": "Correção de erro 400 Bad Request da URL legada; base 26 ativa"
-        },
-        {
-            "arquivo": "jurisprudencia/precedentes-vinculantes/stf/tema-708-ipva-estado-domicilio-efetivo.md",
-            "status": "corrigido",
-            "antigo": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=5110567&numeroProcesso=1016605&classeProcesso=RE&numeroTema=708",
-            "novo": "https://portal.stf.jus.br/jurisprudencia/repercussaogeral/tema.asp?num=708",
-            "motivo": "Substituição de URL interna com erro 400 por URL canônica pública do Tema"
-        },
-        {
-            "arquivo": "jurisprudencia/precedentes-vinculantes/stf/tema-1093-difal-nao-contribuinte-lc190.md",
-            "status": "corrigido",
-            "antigo": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=5906963&numeroProcesso=1287019&classeProcesso=RE&numeroTema=1093",
-            "novo": "https://portal.stf.jus.br/jurisprudencia/repercussaogeral/tema.asp?num=1093",
-            "motivo": "Substituição de URL interna com erro 400 por URL canônica pública do Tema"
-        },
-        {
-            "arquivo": "jurisprudencia/precedentes-vinculantes/stf/tema-517-guerra-fiscal-glosa-credito-icms.md",
-            "status": "corrigido",
-            "antigo": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=3926430&numeroProcesso=628075&classeProcesso=RE&numeroTema=517",
-            "novo": "https://portal.stf.jus.br/jurisprudencia/repercussaogeral/tema.asp?num=517",
-            "motivo": "Substituição de URL interna com erro 400 por URL canônica pública do Tema"
-        },
-        {
-            "arquivo": "jurisprudencia/precedentes-vinculantes/stf/tema-201-restituicao-icms-st-base-menor.md",
-            "status": "corrigido",
-            "antigo": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=2642284&numeroProcesso=593849&classeProcesso=RE&numeroTema=201",
-            "novo": "https://portal.stf.jus.br/jurisprudencia/repercussaogeral/tema.asp?num=201",
-            "motivo": "Padronização de URL do Tema de Repercussão Geral para formato canônico direto"
-        }
-    ]
-    with open(log_correcoes, "w", encoding="utf-8") as f:
-        for c in correcoes_stf:
-            f.write(json.dumps(c, ensure_ascii=False) + "\n")
 
     print(f"\n[Auditoria Concluída]")
     print(f"Total auditado: {total_documentos}")

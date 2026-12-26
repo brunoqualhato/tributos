@@ -22,7 +22,7 @@ import urllib.request
 RAIZ = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from comum import Rede
+from comum import Rede, extrair_frontmatter, listar_documentos_acervo
 
 # Mapeamento canônico para correção automática de precedentes do STF
 CORRECOES_CANONICAS_STF = {
@@ -65,21 +65,7 @@ class AgenteLinkAuditor:
         self.cache_lexml = {}
 
     def extrair_metadados(self, conteudo: str) -> tuple[dict, str]:
-        if not conteudo.startswith("---"):
-            return {}, ""
-        partes = conteudo.split("---", 2)
-        if len(partes) < 3:
-            return {}, ""
-        cabecalho = partes[1]
-        corpo = partes[2].strip()
-        meta = {}
-        for linha in cabecalho.strip().split("\n"):
-            m = re.match(r"^(\w+):\s*(.*)$", linha)
-            if m:
-                k, v = m.group(1), m.group(2).strip()
-                if (v.startswith('"') and v.endswith('"')) or (v.startswith("'") and v.endswith("'")):
-                    v = v[1:-1].replace('\\"', '"')
-                meta[k] = v
+        meta, corpo, _ = extrair_frontmatter(conteudo)
         return meta, corpo
 
     def corrigir_e_higienizar_link(self, caminho_md: Path) -> dict:
@@ -310,13 +296,7 @@ class AgenteLinkAuditor:
         }
 
     def executar_auditoria_completa(self) -> dict:
-        arquivos = []
-        for p in sorted(RAIZ.glob("**/*.md")):
-            if p.name in ("README.md", "PROGRESSO.md", "PLANO.md", "WORKLOG.md", "COBERTURA.md", "AGENT.md", "ACERVO.md"):
-                continue
-            if any(part.startswith(".") or part.startswith("_") or part == "wiki" for part in p.parts):
-                continue
-            arquivos.append(p)
+        arquivos = listar_documentos_acervo(RAIZ)
 
         total_documentos = len(arquivos)
         correcoes = []
@@ -332,10 +312,11 @@ class AgenteLinkAuditor:
             res_val = self.validar_documento(arq)
             docs_auditados.append(res_val)
 
-        # Atualiza log de correções
-        with open(self.log_correcoes, "w", encoding="utf-8") as f:
-            for item in correcoes:
-                f.write(json.dumps(item, ensure_ascii=False) + "\n")
+        # Atualiza o log somente quando houver correções (preserva o histórico)
+        if correcoes:
+            with open(self.log_correcoes, "a", encoding="utf-8") as f:
+                for item in correcoes:
+                    f.write(json.dumps(item, ensure_ascii=False) + "\n")
 
         # Consolidação estatística
         total_validos = sum(1 for r in docs_auditados if r.get("acessivel", False))
