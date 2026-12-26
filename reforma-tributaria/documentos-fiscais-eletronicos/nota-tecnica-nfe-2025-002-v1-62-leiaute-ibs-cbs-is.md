@@ -1,10 +1,10 @@
 ---
-titulo: "Nota Técnica NF-e/NFC-e nº 2025.002-RTC, versão 1.61, de 9 de dezembro de 2026 (Reforma Tributária do Consumo: leiaute de IBS, CBS e IS)"
+titulo: "Nota Técnica NF-e/NFC-e nº 2025.002-RTC, versão 1.62, de 24 de dezembro de 2026 (Reforma Tributária do Consumo: leiaute de IBS, CBS e IS)"
 esfera: "Federal"
 orgao: "Secretaria Especial da Receita Federal do Brasil / ENCAT - CONFAZ"
 tipo: "Nota Técnica"
 numero: "2025.002"
-data: "2026-12-09"
+data: "2026-12-24"
 ano: "2026"
 tema_tributario: "Reforma Tributária e Transição"
 tributos_afetados: ["IBS", "CBS", "Imposto Seletivo"]
@@ -12,13 +12,13 @@ situacao: "Em vigor"
 revogada: false
 fonte: "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY="
 ementa: "Nota técnica de adequação dos leiautes da NF-e (modelo 55) e da NFC-e (modelo 65) para inclusão dos campos e das regras de validação referentes à Reforma Tributária do Consumo - RTC (IBS, CBS e Imposto Seletivo)."
-data_consulta: "2026-12-18"
-versao_texto: "Versão 1.61 (PDF oficial, 09/12/2026)"
+data_consulta: "2026-12-26"
+versao_texto: "Versão 1.62 (PDF oficial, 24/12/2026)"
 ---
 
-# Nota Técnica NF-e/NFC-e nº 2025.002-RTC, versão 1.61, de 9 de dezembro de 2026 (Reforma Tributária do Consumo: leiaute de IBS, CBS e IS)
+# Nota Técnica NF-e/NFC-e nº 2025.002-RTC, versão 1.62, de 24 de dezembro de 2026 (Reforma Tributária do Consumo: leiaute de IBS, CBS e IS)
 
-> **Nota editorial.** Texto extraído da camada de texto do PDF oficial da Nota Técnica 2025.002, versão 1.61, divulgado no Portal Nacional da NF-e (98 páginas), consultado em 18/12/2026. A data do documento (09/12/2026) é a de publicação da versão, lida na lista de Notas Técnicas do portal. Versão aprovada ou ratificada pelo Ato Técnico Conjunto Sufis/CGIBS nº 16/2026 (`reguladores/rfb/outros-atos/2026/ato-155223-16-2026.md`). Foram removidos a capa, o sumário, os cabeçalhos e rodapés repetidos e a numeração de página. Os 13 títulos de primeiro nível do sumário viraram seções e o texto de cada uma, com os quadros e os leiautes, ficou em bloco de texto que mantém as colunas do PDF. O texto que antecede esses títulos e não consta do sumário ficou em seção própria (Controle de Versões). Figuras e imagens do PDF não foram convertidas. Em caso de dúvida, prevalece o PDF. O portal só entrega o PDF com cookie de sessão; o link da fonte é a página de lista de Notas Técnicas, onde a versão consta como "Publicada em 09/12/2026". Sucede a versão 1.60, aprovada pelo Ato Técnico Conjunto Sufis/CGIBS nº 14/2026 (`reguladores/rfb/outros-atos/2026/ato-154934-14-2026.md`), e a 1.53, aprovada pelo Ato Técnico Conjunto Sufis/CGIBS nº 10/2026 (`reguladores/rfb/outros-atos/2026/ato-154369-10-2026.md`). A seção 1 do PDF informa que esta NT substitui, no âmbito da NF-e e da NFC-e, a NT 2024.002 v1.10 (`reforma-tributaria/split-payment/nota-tecnica-nfe-2024-002-ibs-cbs-is.md`). No PDF, os Anexos I e II só trazem a indicação "Tabela a ser publicada" e os Anexos III e IV remetem à tabela publicada na aba "Documentos", opção "Diversos", do Portal Nacional da NF-e; as tabelas não constam do texto.
+> **Nota editorial.** Texto extraído da camada de texto do PDF oficial da Nota Técnica 2025.002, versão 1.62, divulgado no Portal Nacional da NF-e (96 páginas), consultado em 26/12/2026. A data do documento (24/12/2026) é a de publicação da versão, lida na lista de Notas Técnicas do portal. Nenhum Ato Técnico Conjunto do acervo fixa esta versão. Foram removidos a capa, o sumário, os cabeçalhos e rodapés repetidos e a numeração de página. Os 13 títulos de primeiro nível do sumário viraram seções e o texto de cada uma, com os quadros e os leiautes, ficou em bloco de texto que mantém as colunas do PDF. O texto que antecede esses títulos e não consta do sumário ficou em seção própria (Controle de Versões). Figuras e imagens do PDF não foram convertidas. Em caso de dúvida, prevalece o PDF. O portal só entrega o PDF com cookie de sessão; o link da fonte é a página de lista de Notas Técnicas, onde a versão consta como "Publicada em 24/12/2026". Sucede a versão 1.61, aprovada pelo Ato Técnico Conjunto Sufis/CGIBS nº 16/2026 (`reguladores/rfb/outros-atos/2026/ato-155223-16-2026.md`), a 1.60, aprovada pelo Ato Técnico Conjunto Sufis/CGIBS nº 14/2026 (`reguladores/rfb/outros-atos/2026/ato-154934-14-2026.md`), e a 1.53, aprovada pelo Ato Técnico Conjunto Sufis/CGIBS nº 10/2026 (`reguladores/rfb/outros-atos/2026/ato-154369-10-2026.md`). A seção 1 do PDF informa que esta NT substitui, no âmbito da NF-e e da NFC-e, a NT 2024.002 v1.10 (`reforma-tributaria/split-payment/nota-tecnica-nfe-2024-002-ibs-cbs-is.md`). No PDF, os Anexos I e II só trazem a indicação "Tabela a ser publicada" e os Anexos III e IV remetem à tabela publicada na aba "Documentos", opção "Diversos", do Portal Nacional da NF-e; as tabelas não constam do texto.
 
 ## Controle de Versões
 
@@ -61,7 +61,10 @@ versao_texto: "Versão 1.61 (PDF oficial, 09/12/2026)"
 
  1.60        12/2026               Cria campos, cria e altera regras de validação e ajustes diversos
 
- 1.61        12/2026               Ajuste em regras de validação
+ 1.61        12/2026               Ajustes em regras de validação
+
+ 1.62        12/2026               Ajustes em regras de validação devido à prorrogação do prazo de implantação da Reforma
+                                   Tributária
 
 Histórico de Alterações / Cronograma
 
@@ -71,15 +74,16 @@ Versão                          Histórico de atualizações                   
  1.01                                                                                      01/07/2025         01/10/2025
              na apuração do IBS, CBS e IS
  1.01        Aplicação das Regras de Validação                                             01/07/2025          01/2026
-
-             Implantação de novo schema com os campos para apuração do IBS,              De 07/07/2025        06/10/2025
+             Implantação de novo schema com os campos para apuração do IBS,
+                                                                                         De 07/07/2025        06/10/2025
  1.10**      CBS e IS, com preenchimento opcional, conforme detalhamento do
-             cronograma abaixo.                                                          até 28/07/2025*
-             Aplicação das regras de validação, conforme detalhamento do
- 1.10**                                                                                  De 07/07/2025        06/10/2025
              cronograma abaixo.
 
-                                                                                    até 11/08/2025*
+                                                                                    até 28/07/2025*
+
+             Aplicação das regras de validação, conforme detalhamento do            De 07/07/2025       06/10/2025
+ 1.10**
+             cronograma abaixo.                                                     até 11/08/2025*
              Implantação dos eventos para utilização na apuração do IBS, CBS e
  1.10                                                                               25/08/2025***       06/10/2025
              IS.
@@ -140,45 +144,46 @@ Versão                          Histórico de atualizações                   
                 C22);
              Atualização dos grupos de devolução de tributos (gDevTrib) -
                 cashback;
+ 1.40
              Criação do grupo gALCZFMCBS (UB66a);
- 1.40        Validações por cClassTrib x tipo de nota de débito e crédito;
+             Validações por cClassTrib x tipo de nota de débito e crédito;
              Alteração da data de início da aplicação da regra de validação UB12-
                 10.
              Ajuste no layout do Evento 211110;
              Eliminação do Evento 211120;
              Regras de validação incluídas: B25d-10, B25d-20, B25d-30, BB05-10,
                 BB05-20, BB05-30, BB05-40, BB05-50, BB05-60, BB05-70, BB05-80,
+
                 BB05-90, BB05-100, BB05-110, BB05-120, BB05-130, BB05-140,
                 BB05-150, BB05-160, BB05-170, BB05-180, BB05-190, BB05-200,
                 C22-10, C22-20, UB14-60, UB14-70, UB14-80, UB24-10, UB43-10,
-
                 UB56-20, UB62-10, UB62a-10, UB63-10, UB66a-10, UB66a-20,
                 UB66c-10, UB66e-10, VC02-40, VC02-50, VC03-20;
              Regras de validação alteradas: B10a-30, BB02-10, E18-30, UB26-20,
                 UB45-20, UB56-10, UB64-20, UB82a-10, UB123-10, UB127-10,
                 UB133-10, VB01-05, VB01-10, VB01-20, VC02-15, W07-10, UB12-10.
              Na devolução, o referenciamento passa a ser realizado
-                                                                                  Até 01/07/2026    05/10/2025
+                                                                                    Até 01/07/2026    05/10/2025
  1.40           exclusivamente no grupo “DFeReferenciado” (regra de validação
                 VC02-14)
              Reformulação do layout da tributação monofásica de combustíveis e
- 1.50                                                                             Até 01/09/2026    03/11/2026
+ 1.50                                                                               Até 01/09/2026    03/11/2026
                 regras de validação
              Alteração de regras de validação: UB13-30, UB13-40, UB18-10, UB22-
-                                                                                  Até 01/09/2026    05/10/2026
+                                                                                    Até 01/09/2026    05/10/2026
                 20, UB26-20, UB37-10, UB40-10, UB45-20, UB56-20, UB59-10,
  1.51           UB64-20; B25-80, I08-140, I08-144, UB13-20, UB13-40, UB22-10,
                 UB40-20, UB45-10, UB56-10, UB59-20, UB64-10, UB66a-20, UB82a-
                 30, UB112-10, UB116-10, UB131-20, VC02-14, VC02-30.
              Alteração do cronograma de implantação das regras de validação
- 1.51                                                                             Até 03/08/2026    03/08/2026
+ 1.51                                                                               Até 03/08/2026    03/08/2026
                 UB12-10
- 1.52        Correção na RV VC02-50                                               Até 05/10/2026   Até 03/11/2026
+ 1.52        Correção na RV VC02-50                                                 Até 05/10/2026   Até 03/11/2026
              Alteração da data de implantação da VC02-14 em Produção, mudou
- 1.52                                                                                   -           03/11/2026
+ 1.52                                                                                     -           03/11/2026
                 de 05/10/2026 para 03/11/2026
              Na devolução é permitido referenciar a Chave de Acesso no
-                                                                                     Imediato        Imediato
+                                                                                      Imediato         Imediato
                 cabeçalho (limitado a 1 ocorrência) ou no item. O campo nItem é
                 opcional.
  1.53
@@ -186,73 +191,71 @@ Versão                          Histórico de atualizações                   
                 VC02-30, VC02-40, VC02-50, VC03-20, 3BA02-50, 3BA02-54, 3BA02-
                 58, 3BA02-64, 3BA02-68.
              Implantação do schema com os campos listados a seguir:
-                                                                                  Até 07/12/2026    14/12/2026
-             Criação do tpNFDebito= 09-Retorno por recusa parcial na
-               entrega (B25.1).
-             Grupo “BC. Grupo de notas de antecipação de pagamento”
-               (no cabeçalho) movido para o Grupo “VD. Grupo de notas
-               de antecipação de pagamento” (no item).
+                                                                                    Até 07/12/2026    14/12/2026
+             Criação do tpNFDebito= 09-Retorno por recusa parcial na entrega
+                (B25.1).
+             Grupo “BC. Grupo de notas de antecipação de pagamento” (no
+                cabeçalho) movido para o Grupo “VD. Grupo de notas de
+                antecipação de pagamento” (no item).
              Campo do total vBCIBSCBS (W35) passa a ser facultativo.
              Criação das opções 2 e 3 no campo indBemMovelUsado (I17c).
-             Grupo DFeReferenciado (VC01) passa a aceitar múltiplas
-               ocorrências na Nota de Débito de Perda em estoque.
+             Grupo DFeReferenciado (VC01) passa a aceitar múltiplas ocorrências
+                na Nota de Débito de Perda em estoque.
              Grupos criados: emit/gIdentificacaoAdicional (C23),
-               dest/gIdentificacaoAdicional (E21), gContranotaPR (C26),
-               identProd (LC01), gRedBC (UB16a), gPagAntecipado (VD01),
-               gRefNFe (VD02).
+                dest/gIdentificacaoAdicional (E21), gContranotaPR (C26),
+                identProd (LC01), gRedBC (UB16a), gPagAntecipado (VD01),
+                gRefNFe (VD02).
              Campos criados: cCIBObra (E20), nDPI (I07), indTransicao408
  1.60
-               (UB56a), gTransfCred/competApur (UB106a),
-               gEstornoCred/dPerda (UB118a), xDecPag (UB122a),
-               DFeReferenciado/indRefPerda (VC04).
+                (UB56a), gTransfCred/competApur (UB106a),
+                gEstornoCred/dPerda (UB118a), xDecPag (UB122a),
+                DFeReferenciado/indRefPerda (VC04).
              Regras de validação criadas: B25.1-30, UB16a-10, UB122a-05.
-             Regras de validação alteradas: B09-20, B25-80, BB05-170, I08-
-               144, N12-70, Q01-20, S01-20, UA01-10, UB13-30, UB14-70,
-               UB116-20, UB18-10, UB26-10, UB27-10, UB35-10, UB37-10,
-               UB45-10, UB46-10, UB54-10, UB56-10, UB56-20, UB64-10,
-               UB65-10, UB66e-10, UB67-10, UB68-10, UB82a-10, UB95a-20,
-               UB100-10, UB106-30, UB106-31, VC02-30, VC02-40, VC03-10,
-               W16-10, YA03-10, YA03-20, YA09-10.
-             Regras de validação removidas: B25.2-40, B34-10, BB02-10,
-               W35-10.
+             Regras de validação alteradas: B09-20, B25-80, BB05-170, I08-144,
+                N12-70, Q01-20, S01-20, UA01-10, UB13-30, UB14-70, UB116-20,
+                UB18-10, UB26-10, UB27-10, UB35-10, UB37-10, UB45-10, UB46-10,
+                UB54-10, UB56-10, UB56-20, UB64-10, UB65-10, UB66e-10, UB67-
+                10, UB68-10, UB82a-10, UB95a-20, UB100-10, UB106-30, UB106-31,
+                VC02-30, VC02-40, VC03-10, W16-10, YA03-10, YA03-20, YA09-10.
+             Regras de validação removidas: B25.2-40, B34-10, BB02-10, W35-10.
              Regras de validação com ajustes de redação, sem alteração no
-               critério de validação: B10a-30, B25-60, B25-100, N11-10,
+                critério de validação: B10a-30, B25-60, B25-100, N11-10, UB14-20,
+                UB14-30, UB14-50, UB14-80, VC02-50, W59a-10 e W59b-10.
+             Remoção dos Eventos desta NT, serão tratados em NT específica.
 
-                UB14-20, UB14-30, UB14-50, UB14-80, VC02-50, W59a-10 e
-                W59b-10.
-              Remoção dos Eventos desta NT, serão tratados em NT
-                específica.
-              Regras de validação criadas: C24-10, C24-20, C25-10, C25-20,
-                                                                                       22/02/2027        22/03/2027
-                C26-10, C26-20, C27-10, C27-20, E22-10, E22-20, E23-10, E23-
-                20, I07-10, I07-20, I07-30, UB16a-20, UB16a-30, UB16b-10,
-                UB16c-10, UB56a-10, UB56a-20, UB118a-20, UB118a-30,
-                UB118a-40, UB122a-10, VC01-60, VC02-60, VC02-70, VC04-10,
-                VC04-30, VC04-32, VC04-40, VD01-10, VD01-20, VD03-05,
-                VD03-10, VD03-20, VD03-30, 5E17-90.
+              Regras de validação criadas: C24-10, C24-20, C25-10, C25-20, C26-10,
+                                                                                       22/02/2027         22/03/2027
+                C26-20, C27-10, C27-20, E22-10, E22-20, E23-10, E23-20, I07-10, I07-
+                20, I07-30, UB16a-20, UB16a-30, UB16b-10, UB16c-10, UB56a-10,
+                UB56a-20, UB118a-20, UB118a-30, UB118a-40, UB122a-10, VC01-
+                60, VC02-60, VC02-70, VC04-10, VC04-30, VC04-32, VC04-40, VD01-
+                10, VD01-20, VD03-05, VD03-10, VD03-20, VD03-30, 5E17-90.
               Regras de validação alteradas: B25-50, C17-30, I08-140, I08-141,
  1.60
-                UB13-40, UB13-44, UB116-10, UB26-20, UB45-20, UB64-20,
-                UB88a-10, UB89a-10, UB91c-10, UB91e-10, UB92c-10, UB93a-
-                10, UB94a-10, UB94b-10, UB98a-10, UB99a-10, UB101c-10,
-                UB102c-10, UB103a-10, UB104a-10, UB104b-10, UB125-10,
-                UB126-10, UB129-10, UB130-10, VC01-10, VC01-20, VC01-40,
-                VC01-50, VC02-20, VC03-20, 3BA02-70, 11VD03-10, 11VD03-
-                20.
+                UB13-40, UB13-44, UB116-10, UB26-20, UB45-20, UB64-20, UB88a-
+                10, UB89a-10, UB91c-10, UB91e-10, UB92c-10, UB93a-10, UB94a-
+                10, UB94b-10, UB98a-10, UB99a-10, UB101c-10, UB102c-10,
+                UB103a-10, UB104a-10, UB104b-10, UB125-10, UB126-10, UB129-
+                10, UB130-10, VC01-10, VC01-20, VC01-40, VC01-50, VC02-20,
+                VC03-20, 3BA02-70, 11VD03-10, 11VD03-20.
               Regras de validação removidas: UB16-10, 11BC01-10.
-              Regras de validação criadas: BC01-10, I17c-10, UB12-05, UB18-
-                                                                                       29/03/2027        26/04/2027
-                20, UB37-20, UB116-40, UB118a-10, UB122-20, UB122-30,
-                UB122-40, UB122a-20, VC01-70, VC02-02, VC02-03, VC02-72,
+              Regras de validação criadas: BC01-10, I17c-10, UB12-05, UB18-20,
+                                                                                       29/03/2027         26/04/2027
+                UB37-20, UB116-40, UB118a-10, UB122-20, UB122-30, UB122-40,
+                UB122a-20, VC01-70, VC02-02, VC02-03, VC02-72, VC04-20, VC04-
  1.60
-                VC04-20, VC04-50, VC04-60, 3VC02-10, 3VC02-20, 5E17-100.
-              Regras de validação alteradas: VB01-05, VC01-30, W60-05, W60-
-                10, 3BA02-20, 3BA02-30.
-              Regra de validação criada: UB122-12.                                      Imediato           Imediato
-              Regras de validação alteradas: N11-10, N12-110, UB62-10,
+                50, VC04-60, 3VC02-10, 3VC02-20, 5E17-100.
+              Regras de validação alteradas: VB01-05, VC01-30, W60-05, W60-10,
+                3BA02-20, 3BA02-30.
+              Regra de validação criada: UB122-12.
+                                                                                        Imediato           Imediato
+              Regras de validação alteradas: N11-10, N12-110, UB62-10, UB89b-10,
  1.61
-                UB89b-10, UB99b-10, UB120-20, W11-10, W16-10.
+                UB99b-10, UB120-20, W11-10, W16-10.
               Regras de validação removidas: UB62a-10, UB63-10.
+              Regras de validação alteradas: B25-80, UB18-10, UB37-10, UB56-20,
+ 1.62                                                                                   Imediato           Imediato
+                UB95a-20, UB100-10
 * Implantação em homologação pode variar por UF neste período.
 ** As regras de validação serão aplicadas exclusivamente nos documentos fiscais que contenham o preenchimento dos
     campos referentes ao Imposto sobre Bens e Serviços (IBS), à Contribuição sobre Bens e Serviços (CBS) e ao Imposto
@@ -261,6 +264,17 @@ Versão                          Histórico de atualizações                   
 ** A validade jurídica das informações dos novos tributos se dará conforme os prazos estabelecidos na legislação,
     independentemente de já estarem preenchidos.
 *** O schema dos novos Eventos será disponibilizado até dia 11/08/2025.
+
+Observação 1: Em virtude da prorrogação do prazo de implantação da Reforma Tributária para 01/03/2027, o ambiente
+  de produção continuará aceitando, até 28/02/2027, tanto as alíquotas de IBS e CBS definidas para 2026 quanto as de
+  2027:
+     • IBS Estadual: 0.1 ou 0.05;
+     • IBS Municipal: 0.0 ou 0.05;
+     • CBS: 0.9 ou 10.40.
+
+Observação 2: O período até 28/02/2027 continua sendo exclusivamente para fins de testes e validação dos sistemas,
+  não implicando efetiva tributação das operações. Portanto, os respectivos valores de IBS e CBS não devem compor
+  o valor a pagar, nem ser cobrados ou repassados ao adquirente.
 
 Detalhamento do Cronograma
 Datas para CRT 3=Regime Normal:
@@ -1335,19 +1349,18 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                                                                                                                               do credito indevidamente apropriado com os
                                                                                                                               acrescimos legais.”
 
-#         ID      Campo              Descrição                                           Ele Pai  Tipo Ocor.     Tam. Observação
-324.123   UB123   gIBSCredPres       Grupo de Informações do Crédito Presumido            G UB120   -   0-1        -   Grupo de Informações do Crédito Presumido do
+#         ID      Campo              Descrição                                            Ele Pai  Tipo Ocor.    Tam. Observação
+324.123   UB123   gIBSCredPres       Grupo de Informações do Crédito Presumido             G UB120   -   0-1       -   Grupo de Informações do Crédito Presumido do
                                      referente ao IBS                                                                  IBS, quando aproveitado pelo emitente do
                                                                                                                        documento.
                                                                                                                        Observação: a obrigatoriedade ou vedação do
                                                                                                                            preenchimento deste grupo está condicionada ao
                                                                                                                            indicador “ind_gIBSCredPres” da tabela de
                                                                                                                            cCredPres do IBS e da CBS.
-324.124   UB124   pCredPres          Percentual do Crédito Presumido                      E UB123      N   1-1   3v2-4
-324.125   UB125   vCredPres          Valor do Crédito Presumido                          CE UB123      N   1-1   13v2
-324.126   UB126   vCredPresCondSus   Valor do Crédito Presumido em condição              CE UB123      N   1-1   13v2 Valor do Crédito Presumido em Condição
-                                     suspensiva.                                                                       Suspensiva. Preencher apenas para cCredPres com
-                                                                                                                       indicação de Condição Suspensiva.
+324.124   UB124   pCredPres          Percentual do Crédito Presumido                       E UB123     N   1-1   3v2-4
+324.125   UB125   vCredPres          Valor do Crédito Presumido                           CE UB123     N   1-1   13v2
+324.126   UB126   vCredPresCondSus   Valor do Crédito Presumido em condição               CE UB123     N   1-1   13v2 Valor do Crédito Presumido em Condição
+                                     suspensiva.                                                                       Suspensiva.
                                                                                                                        Observação: preencher somente quando
                                                                                                                            cCredPres=04 e tpNF=0-Entrada.
 324.127   UB127   gCBSCredPres       Grupo de Informações do Crédito Presumido            G    UB120   -   0-1         Grupo de Informações do Crédito Presumido da
@@ -1357,11 +1370,10 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                                                                                                                            preenchimento deste grupo está condicionada ao
                                                                                                                            indicador “ind_gCBSCredPres” da tabela de
                                                                                                                            cCredPres do IBS e da CBS.
-324.128   UB128   pCredPres          Percentual do Crédito Presumido                      E UB127      N   1-1   3v2-4
-324.129   UB129   vCredPres          Valor do Crédito Presumido                          CE UB127      N   1-1   13v2
-324.130   UB130   vCredPresCondSus   Valor do Crédito Presumido em condição              CE UB127      N   1-1   13v2 Valor do Crédito Presumido em Condição
-                                     suspensiva.                                                                       Suspensiva. Preencher apenas para cCredPres com
-                                                                                                                       indicação de Condição Suspensiva.
+324.128   UB128   pCredPres          Percentual do Crédito Presumido                       E UB127     N   1-1   3v2-4
+324.129   UB129   vCredPres          Valor do Crédito Presumido                           CE UB127     N   1-1   13v2
+324.130   UB130   vCredPresCondSus   Valor do Crédito Presumido em condição               CE UB127     N   1-1   13v2 Valor do Crédito Presumido em Condição
+                                     suspensiva.                                                                       Suspensiva.
                                                                                                                        Observação: preencher somente quando
                                                                                                                            cCredPres=04 e tpNF=0-Entrada.
 324.131   UB131   gCredPresIBSZFM    Grupo para apropriação de crédito presumido de CG UB119           -   1-1     -   Observação: a obrigatoriedade ou vedação do
@@ -1370,63 +1382,61 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                                                                                                                            de CST do IBS e da CBS.
 324.132   UB132   competApur         Ano e mês referência do período de apuração           E   UB131   C   1-1     7   Informar período atual ou retroativo.
                                      (AAAA-MM)
-324.133   UB133   tpCredPresIBSZFM   Tipo de classificação de acordo com o art. 450, § 1º, E   UB131   N   1-1     1   Classificação conforme percentuais definidos no art.
-                                     da LC 214/25 para o cálculo do crédito presumido                                  450, § 1º, da LC 214/25 para o cálculo do crédito
-                                     na ZFM                                                                            presumido:
-                                                                                                                       0 - Sem Crédito Presumido
-                                                                                                                       1 - Bens de consumo final (55%)
-                                                                                                                       2 - Bens de capital (75%)
-                                                                                                                       3 - Bens intermediários (90,25%)
-                                                                                                                       4 - Bens de informática e outros definidos em
-                                                                                                                       legislação (100%)
-
-#         ID      Campo                Descrição                                               Ele Pai  Tipo Ocor.     Tam. Observação
-324.134   UB134   vCredPresIBSZFM      Valor do crédito presumido calculado sobre o saldo       E UB131 N     1-1      13v2
-                                       devedor apurado
+324.133   UB133   tpCredPresIBSZFM   Tipo de classificação de acordo com o art. 450, § 1º, E   UB131   N   1-1     1    Classificação conforme percentuais definidos no art.
+                                     da LC 214/25 para o cálculo do crédito presumido                                   450, § 1º, da LC 214/25 para o cálculo do crédito
+                                     na ZFM                                                                             presumido:
+                                                                                                                        0 - Sem Crédito Presumido
+                                                                                                                        1 - Bens de consumo final (55%)
+                                                                                                                        2 - Bens de capital (75%)
+                                                                                                                        3 - Bens intermediários (90,25%)
+                                                                                                                        4 - Bens de informática e outros definidos em
+                                                                                                                        legislação (100%)
+324.134   UB134   vCredPresIBSZFM    Valor do crédito presumido calculado sobre o saldo   E    UB131   N   1-1   13v2
+                                     devedor apurado
 
 Grupo VB. Total do item da NF-e
-#    ID   Campo              Descrição                          Ele   Pai   Tipo Ocor. Tam. Observação
-325h VB01 vItem              Valor Total do Item da NF-e         E    H01    N    0-1  13v2 Valor total do Item, correspondente à sua participação no total da nota.
-                                                                                            A soma dos itens deverá corresponder ao total da nota.
+#    ID   Campo               Descrição                          Ele   Pai   Tipo Ocor. Tam. Observação
+325h VB01 vItem               Valor Total do Item da NF-e         E    H01    N    0-1  13v2 Valor total do Item, correspondente à sua participação no total da nota.
+                                                                                             A soma dos itens deverá corresponder ao total da nota.
 
 Grupo VC. Referenciamento de item de outro Documento Fiscal Eletrônico - DF-e
-#    ID   Campo           Descrição                                         Ele    Pai Tipo Ocor. Tam. Observação
-325i VC01 DFeReferenciado Documento Fiscal Eletrônico Referenciado           G     H01       0-1       Grupo para referenciamento de itens de outro DF-e.
-                                                                                            0-99       Observação: Este grupo pode ocorrer múltiplas vezes somente
-                                                                                                           quando tpNFDebito = “07-Perda em estoque”.
-325j VC02 chaveAcesso        Chave de acesso do DF-e referenciado           E     VC01  N    1-1   44 Chave de acesso do DF-e referenciado.
-325k VC03 nItem              Número do item do documento referenciado.      E     VC01  N    0-1   3 Corresponde ao atributo “nItem” do elemento “det” do documento
-                                                                                                       original.
-                                                                                                       Observação: tag opcional apenas para Nota de Débito
-                                                                                                           (tpNFDebito) = 03-Débitos de notas fiscais não processadas
-                                                                                                           na apuração (RV VC03-20).
-325l   VC04 indRefPerda      Indicador do tributo a ser estornado do DF-e   E     VC01  N    0-1   1 Indicador do tributo a ser estornado na nota de Débito de Perda
-                             referenciado                                                              em estoque (Perecimento, Perda, Furto, Roubo):
-                                                                                                       1=IBS/CBS
-                                                                                                       2=ICMS
-                                                                                                       3=IBS/CBS e ICMS
+#    ID   Campo           Descrição                                          Ele       Pai
+                                                                                         Tipo Ocor. Tam. Observação
+325i VC01 DFeReferenciado Documento Fiscal Eletrônico Referenciado            G        H01    0-99       Grupo para referenciamento de itens de outro DF-e.
+                                                                                                         Observação: Este grupo pode ocorrer múltiplas vezes somente
+                                                                                                             quando tpNFDebito = “07-Perda em estoque”.
+325j VC02 chaveAcesso         Chave de acesso do DF-e referenciado           E      VC01  N    1-1   44 Chave de acesso do DF-e referenciado.
+325k VC03 nItem               Número do item do documento referenciado.      E      VC01  N    0-1   3 Corresponde ao atributo “nItem” do elemento “det” do documento
+                                                                                                         original.
+325l    VC04 indRefPerda      Indicador do tributo a ser estornado do DF-e   E      VC01  N    0-1   1 Indicador do tributo a ser estornado na nota de Débito de Perda
+                              referenciado                                                               em estoque (Perecimento, Perda, Furto, Roubo):
+                                                                                                         1=IBS/CBS
+                                                                                                         2=ICMS
+                                                                                                         3=IBS/CBS e ICMS
 
 Grupo VD. Grupo de notas de antecipação de pagamento
-#      ID   Campo               Descrição                                         Ele    Pai    Tipo Ocor. Tam. Observação
-325p   VD01 gPagAntecipado      Grupo de notas de antecipação de                   G     H01      -   0-1       Informado para abater as parcelas de antecipação de
-                                pagamento                                                                       pagamento, conforme Art. 10. § 4º
-325q   VD02 gRefNFe             Grupo de referências de notas de
-                                                                                  G      VD01     -   1-99
-                                antecipação de pagamento
-325r   VD03 refNFe              Chave de acesso da NF-e de antecipação de                                         Referência a uma NF-e (modelo 55) emitida anteriormente,
-                                                                                  E      VD02    C    1-1    44
-                                pagamento                                                                         referente a pagamento antecipado.
+#       ID   Campo               Descrição                                          Ele      Pai    Tipo Ocor. Tam. Observação
+325p    VD01 gPagAntecipado      Grupo de notas de antecipação de                    G       H01      -   0-1       Informado para abater as parcelas de antecipação de
+                                 pagamento                                                                          pagamento, conforme Art. 10. § 4º
+325q    VD02 gRefNFe             Grupo de referências de notas de
+                                                                                    G        VD01       -         1-99
+                                 antecipação de pagamento
+325r    VD03 refNFe              Chave de acesso da NF-e de antecipação de                                                      Referência a uma NF-e (modelo 55) emitida anteriormente,
+                                                                                    E        VD02       C         1-1      44
+                                 pagamento                                                                                      referente a pagamento antecipado.
 
 Grupo W03. Total da NF-e - IBS / CBS / IS
-#        ID       Campo              Descrição                                    Ele Pai Tipo Ocor. Tam. Observação
-355.1    W31      ISTot              Grupo total do imposto seletivo               G W01    -   0-1    - O grupo de valores totais da NF-e deve ser informado com o
-                                                                                                          somatório do campo correspondente dos itens.
+#        ID       Campo          Descrição                                         Ele Pai Tipo Ocor. Tam. Observação
+355.1    W31      ISTot          Grupo total do imposto seletivo                    G W01    -   0-1    - O grupo de valores totais da NF-e deve ser informado com o
+                                                                                                           somatório do campo correspondente dos itens.
 
-                                                                                                              O IS é “por fora”, portanto seu valor deve ser adicionado ao
-                                                                                                              valor total da NF.
-355.3    W33      vIS                Total do imposto seletivo                    E   W31    N   1-1   13v2
-355.4    W34      IBSCBSTot          Totais da NF-e com IBS e CBS                 G   W01    -   0-1     - O grupo de valores totais da NF-e deve ser informado com o
-                                                                                                            somatório do campo correspondente dos itens.
+                                                                                                                           O IS é “por fora”, portanto seu valor deve ser adicionado ao
+                                                                                                                           valor total da NF.
+355.3    W33      vIS            Total do imposto seletivo                         E      W31       N       1-1     13v2
+
+#        ID       Campo              Descrição                                    Ele Pai Tipo Ocor. Tam. Observação
+355.4    W34      IBSCBSTot          Totais da NF-e com IBS e CBS                  G W01    -   0-1    - O grupo de valores totais da NF-e deve ser informado com o
+                                                                                                          somatório do campo correspondente dos itens.
 
                                                                                                               O IBS e a CBS são “por fora”, por isso seus valores devem
                                                                                                               ser adicionados ao valor total da NF.
@@ -1460,12 +1470,10 @@ Grupo W03. Total da NF-e - IBS / CBS / IS
 355.29c W59c      vIBSMonoRet      Total do IBS monofásico retido anteriormente   E   W57    N   1-1   13v2
 355.29d W59d      vCBSMonoRet      Total da CBS monofásica retida anteriormente   E   W57    N   1-1   13v2
 355.29e W59e      gEstornoCred     Grupo total do Estorno de Crédito              G   W34    -   0-1     -
-
-#       ID   Campo                  Descrição                                       Ele Pai Tipo Ocor. Tam. Observação
-355.29f W59f vIBSEstCred            Valor total do IBS estornado                     E W59e N     1-1 13v2
-355.29g W59g vCBSEstCred            Valor total da CBS estornada                     E W59e N     1-1 13v2
-             -x-
-355.30 W60 vNFTot                   Valor total da NF-e com IBS / CBS / IS           E   W01     N    0-1      13v2
+355.29f W59f      vIBSEstCred      Valor total do IBS estornado                   E   W59e   N   1-1   13v2
+355.29g W59g      vCBSEstCred      Valor total da CBS estornada                   E   W59e   N   1-1   13v2
+                  -x-
+355.30 W60        vNFTot           Valor total da NF-e com IBS / CBS / IS         E   W01    N   0-1   13v2
 ```
 
 ## 7. Regras de Validação
@@ -1504,16 +1512,16 @@ Grupo B. Identificação da Nota Fiscal eletrônica
                       Ocorrência de Transporte):
                     - Proibido informar data de previsão de entrega (tag: dPrevEntrega, id: B10a)
  B25-30      55   Se NF-e Complementar (tag: finNFe=2)                                                         Obrig.   254 Rejeição: NF-e não possui NF referenciada
-
- Campo     Modelo                                     Regra de Validação                                        Aplic. Msg                      Descrição Erro
                   ou NF-e de Crédito do tipo 1-Multa e Juros (tag: tpNFCredito=1)
                   ou NF-e de Crédito do tipo 3-Retorno (tag: tpNFCredito=3)
                   ou NF-e de Crédito do tipo 4-Redução de Valores (tag: tpNFCredito=4):
                     - Não informado NF referenciada (tag: NFref)
- B25-40     55   Se NF-e Complementar (tag: finNFe=2)                                                           Obrig.   255 Rejeição: NF-e possui mais de uma NF referenciada
+ B25-40      55   Se NF-e Complementar (tag: finNFe=2)                                                         Obrig.   255 Rejeição: NF-e possui mais de uma NF referenciada
                   ou NF-e de Devolução (tag: finNFe=4)
                   ou NF-e de Crédito do tipo 1-Multa e Juros (tag: tpNFCredito=1)
                   ou NF-e de Crédito do tipo 3-Retorno (tag: tpNFCredito=3)
+
+ Campo     Modelo                                     Regra de Validação                                        Aplic. Msg                      Descrição Erro
                   ou NF-e de Crédito do tipo 4-Redução de Valores (tag: tpNFCredito=4):
                     - NF referenciada com mais de uma ocorrência (tag: NFref)
  B25-50     55   Se finNFe=”2-NF-e complementar”                                                                Obrig.   269 Rejeição: CNPJ/CPF Emitente da NF-e difere do
@@ -1541,7 +1549,7 @@ Grupo B. Identificação da Nota Fiscal eletrônica
                     - tpNFDebito=07-Perda em estoque;
                     - tpNFDebito=09-Retorno por recusa parcial na entrega.
                  Exceção 2: tpNFDebito=”06-Pagamento Antecipado” permite a informação do PIS,
-                      PISST, COFINS e COFINSST em NF-e com data de emissão em 2026.
+                      PISST, COFINS e COFINSST em NF-e com data de emissão até 28/02/2027.
                  Exceção 3: tpNFDebito=”06-Pagamento Antecipado” permite a informação do IPI.
                  Exceção 4: tpNFDebito=”06-Pagamento Antecipado” permite a informação do grupo
                       ICMS/ICMSPrevistoPagtoAntecip (id: NB01). (NT 2026.008)
@@ -1550,89 +1558,56 @@ Grupo B. Identificação da Nota Fiscal eletrônica
                  Exceção: A regra acima não se aplica caso tpOperGov=2-Recebimento do pagamento.
  B25-100    55   Se NF-e de crédito (tag: finNFe = 5-NFe de Crédito):                                           Obrig. 1003 Rejeição: NF-e de crédito faz referência a documento
                     - NF-e referenciada (tag: NFref/refNFe) com modelo <> 55.                                               fiscal diferente de NF-e modelo 55
+                 Exceção: caso tpNFCredito="03-Retorno”, permite também NFref modelo 65.
+ B25-110    55   Se NF-e de crédito (tag: finNFe = 5-NFe de Crédito):                                           Obrig. 1161 Rejeição: Tipo de Operação incompatível com NF-e de
+                    - Tipo de Operação diferente de “Entrada” (tag: tpNF <> 0)                                              Crédito
+ B25-120    55   Se NF-e de débito (tag: finNFe = 6):                                                           Obrig. 1162 Rejeição: Tipo de Operação incompatível com NF-e de
+                    - Tipo de Operação diferente de “Saída” (tag: tpNF <> “1”)                                              Débito
+B25.1-10    55   Se informado tipo de nota de débito (tag: tpNFDebito)                                          Obrig. 1139 Rejeição: Tipo de nota de débito informado
+                    - Finalidade <> 6-Nota de débito (tag: finNFe)                                                          indevidamente
 
- Campo     Modelo                                        Regra de Validação                                   Aplic.   Msg                      Descrição Erro
-                    Exceção: caso tpNFCredito="03-Retorno”, permite também NFref modelo 65.
- B25-110     55     Se NF-e de crédito (tag: finNFe = 5-NFe de Crédito):                                      Obrig.   1161 Rejeição: Tipo de Operação incompatível com NF-e de
-                      - Tipo de Operação diferente de “Entrada” (tag: tpNF <> 0)                                            Crédito
- B25-120     55     Se NF-e de débito (tag: finNFe = 6):                                                      Obrig.   1162 Rejeição: Tipo de Operação incompatível com NF-e de
-                      - Tipo de Operação diferente de “Saída” (tag: tpNF <> “1”)                                            Débito
-B25.1-10     55     Se informado tipo de nota de débito (tag: tpNFDebito)                                     Obrig.   1139 Rejeição: Tipo de nota de débito informado
-                      - Finalidade <> 6-Nota de débito (tag: finNFe)                                                        indevidamente
-B25.1-20     55     Se finalidade = 6-Nota de débito (tag: finNFe)                                            Obrig.   1009 Rejeição: Não informado tipo de nota de débito
-                      - Não informado tipo de nota de débito (tag: tpNFDebito)
-B25.1-30     55     Se finalidade = 6-Nota de débito (tag: finNFe)                                            Obrig.   1289 Rejeição: Tipo de nota de débito bloqueado
-                      - Informado tipo de nota de débito (tag: tpNFDebito) igual a:
-                         * “03-Débitos de notas fiscais não processadas na apuração” (tag: tpNFDebito=03)
-                         * “08-Desenquadramento do SN” (tag: tpNFDebito=08)
-B25.2-10     55     Se informado tipo de nota de crédito (tag: tpNFCredito)                                   Obrig.   1163 Rejeição: Tipo de nota de crédito informado
-                      - Finalidade <> 5-Nota de crédito (tag: finNFe)                                                       indevidamente
-B25.2-20     55     Se finalidade = 5-Nota de crédito (tag: finNFe)                                           Obrig.   1164 Rejeição: Não informado tipo de nota de crédito
-                      - Não informado tipo de nota de crédito (tag: tpNFCredito)
-B25.2-30     55     Se tipo de nota de crédito (tag: tpNFCredito) igual a 02-Apropriação de crédito presumido Obrig.   1145 Rejeição: Tipo de nota de crédito só pode ser usado a
-                    de IBS sobre o saldo devedor na ZFM (art. 450, § 1º, LC 214/25)                                         partir de janeiro/2029.
-                      - Ano de emissão < 2029
-B25.2-40     55     Se tipo de nota de crédito (tag: tpNFCredito) igual a 03-Retorno:                         Obrig.   1152 Rejeição: Tipo de Operação incompatível com NF-e de
-                      - Tipo de Operação diferente de “Entrada” (tag: tpNF)                                                 Crédito do tipo Retorno
- B25b-20     65     NFC-e em uma operação não presencial (tag: indPres<>1, 4 e 5)                             Obrig.    717 Rejeição: NFC-e em operação não presencial
- B25b-60     65     Se informado município do fato gerador IBS (tag: cMunFGIBS)                               Obrig.   1000 Rejeição: Município do fato gerador do IBS informado
-                      - Não é operação presencial fora do estabelecimento (tag: indPres <> 5)                               indevidamente
- B25b-70     65     Se não informado município do fato gerador IBS (tag: cMunFGIBS)                           Obrig.   1005 Rejeição: Operação presencial fora do estabelecimento
-                      - É operação presencial fora do estabelecimento (tag: indPres = 5)                                    sem informação do município do fato gerador do IBS
- B25d-10     65     Se informado o código indicador do local da operação de fornecimento (tag: cIndOp):       Obrig.   1099 Rejeição: Não é permitido o uso do código indicador do
-                      - Modelo DFe = 65-NFCe                                                                                local da operação de fornecimento na NFC-e modelo 65
- B25d-20     55     Se informado o código indicador do local da operação de fornecimento (tag: cIndOp):       Obrig.   1102 Rejeição: Código indicador do local de operação de
-                      - cIndOp informado possui indicador que não permite ser utilizado na NF-e (indNFe = 0)                fornecimento não permitido neste modelo de DFe
-                    Observação: Consultar tabela “Código Indicador de Local da Operação”.
- B25d-30     55     Se informado o código indicador do local da operação de fornecimento (tag: cIndOp) e      Obrig.   1110 Rejeição: Local de Retirada não informado
-                    cIndOp = “010104” ou “010105”:
-                      - Local de Retirada não informado (grupo: retirada, id: F01)
- B34-10      55     Se informado tipo de operação com o ente governamental igual a 2=recebimento do           Obrig.   1140 Rejeição: NF-e de recebimento de pagamento do ente
-                    pagamento (tag: tpOperGov = 2)                                                                          governamental sem nota de fornecimento referenciada
-                      - Não informado documento fiscal referenciado (tag: NFref/refNFe)
+ Campo Modelo                                      Regra de Validação                                   Aplic.   Msg                      Descrição Erro
+B25.1-20 55   Se finalidade = 6-Nota de débito (tag: finNFe)                                            Obrig.   1009 Rejeição: Não informado tipo de nota de débito
+                - Não informado tipo de nota de débito (tag: tpNFDebito)
+B25.1-30 55   Se finalidade = 6-Nota de débito (tag: finNFe)                                            Obrig.   1289 Rejeição: Tipo de nota de débito bloqueado
+                - Informado tipo de nota de débito (tag: tpNFDebito) igual a:
+                   * “03-Débitos de notas fiscais não processadas na apuração” (tag: tpNFDebito=03)
+                   * “08-Desenquadramento do SN” (tag: tpNFDebito=08)
+B25.2-10 55   Se informado tipo de nota de crédito (tag: tpNFCredito)                                   Obrig.   1163 Rejeição: Tipo de nota de crédito informado
+                - Finalidade <> 5-Nota de crédito (tag: finNFe)                                                       indevidamente
+B25.2-20 55   Se finalidade = 5-Nota de crédito (tag: finNFe)                                           Obrig.   1164 Rejeição: Não informado tipo de nota de crédito
+                - Não informado tipo de nota de crédito (tag: tpNFCredito)
+B25.2-30 55   Se tipo de nota de crédito (tag: tpNFCredito) igual a 02-Apropriação de crédito presumido Obrig.   1145 Rejeição: Tipo de nota de crédito só pode ser usado a
+              de IBS sobre o saldo devedor na ZFM (art. 450, § 1º, LC 214/25)                                         partir de janeiro/2029.
+                - Ano de emissão < 2029
+B25b-20  65   NFC-e em uma operação não presencial (tag: indPres<>1, 4 e 5)                             Obrig.    717 Rejeição: NFC-e em operação não presencial
+B25b-60  65   Se informado município do fato gerador IBS (tag: cMunFGIBS)                               Obrig.   1000 Rejeição: Município do fato gerador do IBS informado
+                - Não é operação presencial fora do estabelecimento (tag: indPres <> 5)                               indevidamente
+B25b-70  65   Se não informado município do fato gerador IBS (tag: cMunFGIBS)                           Obrig.   1005 Rejeição: Operação presencial fora do estabelecimento
+                - É operação presencial fora do estabelecimento (tag: indPres = 5)                                    sem informação do município do fato gerador do IBS
+B25d-10  65   Se informado o código indicador do local da operação de fornecimento (tag: cIndOp):       Obrig.   1099 Rejeição: Não é permitido o uso do código indicador do
+                - Modelo DFe = 65-NFCe                                                                                local da operação de fornecimento na NFC-e modelo 65
+B25d-20  55   Se informado o código indicador do local da operação de fornecimento (tag: cIndOp):       Obrig.   1102 Rejeição: Código indicador do local de operação de
+                - cIndOp informado possui indicador que não permite ser utilizado na NF-e (indNFe = 0)                fornecimento não permitido neste modelo de DFe
+              Observação: Consultar tabela “Código Indicador de Local da Operação”.
+B25d-30  55   Se informado o código indicador do local da operação de fornecimento (tag: cIndOp) e      Obrig.   1110 Rejeição: Local de Retirada não informado
+              cIndOp = “010104” ou “010105”:
+                - Local de Retirada não informado (grupo: retirada, id: F01)
 
 Grupo BB. Grupo de Compras Governamentais
- Campo Modelo                              Regra de Validação                                            Aplic. Msg                    Descrição Erro
- BB01-10 65   Informado gCompraGov na NFCe                                                               Obrig. 1006 Rejeição: NFCe com grupo de compra governamental
+ Campo Modelo                              Regra de Validação                                           Aplic. Msg                    Descrição Erro
+ BB01-10 65   Informado gCompraGov na NFCe                                                              Obrig. 1006 Rejeição: NFCe com grupo de compra governamental
 
- BB02-10     55   Se informado grupo gIBSCBS (id: UB15, grupo: imposto/IBSCBS/gIBSCBS) e informado       Obrig. 1008 Rejeição: Nota de compra governamental e alíquota
-                  tpEnteGov (nota de compra governamental), verificar se alíquota de outros entes está               dos outros entes informada incorretamente
-                  preenchida durante o período de transição:
-                  Se ano de emissão = 2027 a 2032, e tpEnteGov diferente de 5 e 6:                                   1=União
-                    - Se compra da união (tag: tpEnteGov = 1)                                                        2=Estado
-                       - Alíquota do IBS da UF (tag: pIBSUF) MAIOR QUE ZERO OU                                       3=Distrito Federal
-                       - Alíquota do IBS do Município (tag: pIBSMun) MAIOR QUE ZERO                                  4=Município
-                    - Se compra estadual (tag: tpEnteGov = 2):                                                       5=Consórcio Público
-                       - Alíquota do IBS do Município (tag: pIBSMun) MAIOR QUE ZERO                                  6=Comitê Gestor do IBS
-                    - Se compra do DF (tag: tpEnteGov = 3):
-                       - Alíquota do IBS do Município (tag: pIBSMun) MAIOR QUE ZERO
-                    - Se compra municipal (tag: tpEnteGov = 4):
-                       - Alíquota do IBS da UF (tag: pIBSUF) MAIOR QUE ZERO
-                  Se ano de emissão = 2033 ou superior, e tpEnteGov diferente de 5 e 6:
-                    - Se compra da união (tag: tpEnteGov = 1)
-                       - Alíquota do IBS da UF (tag: pIBSUF) MAIOR QUE ZERO OU
-                       - Alíquota do IBS do Município (tag: pIBSMun) MAIOR QUE ZERO
-                    - Se compra estadual (tag: tpEnteGov = 2):
-                       - Alíquota da CBS (tag: pCBS) MAIOR QUE ZERO OU
-                       - Alíquota do IBS do Município (tag: pIBSMun) MAIOR QUE ZERO
-                    - Se compra do DF (tag: tpEnteGov = 3):
-                       - Alíquota da CBS (tag: pCBS) MAIOR QUE ZERO OU
-                       - Alíquota do IBS do Município (tag: pIBSMun) MAIOR QUE ZERO
-                    - Se compra municipal (tag: tpEnteGov = 4):
-                       - Alíquota do IBS da UF (tag: pIBSUF) MAIOR QUE ZERO OU
-                       - Alíquota da CBS (tag: pCBS) MAIOR QUE ZERO
-                  Observação: Conforme Art. 473, § 1o e seus Incisos I, II, III e IV e Art. 372 da LC
-                      214/2025.
- BB05-10     55   Se o tipo da operação com ente governamental for igual a 1-Fornecimento com            Obrig. 1195 Rejeição: Referenciado indevidamente DFe anterior em
-                  pagamento posterior (tpOperGov=1):                                                                 operação com ente governamental na operação de
-                    - Chave de acesso do DFe anterior (gCompraGov/refDFeAnt) informada indevidamente                 fornecimento com pagamento posterior
- BB05-20     55   Se o tipo da operação com ente governamental for igual a 2-Recebimento do pagamento    Obrig. 1196 Rejeição: Não referenciado DFe anterior em operação
-                  com fornecimento já realizado (tpOperGov=2):                                                       com ente governamental na operação de recebimento
-                    - Chave de acesso do DFe anterior (gCompraGov/refDFeAnt) não informada                           do pagamento com fornecimento já realizado
- BB05-30     55   Se o tipo da operação com ente governamental for igual a 2-Recebimento do pagamento    Obrig. 1197 Rejeição: Referenciado mais de um DFe anterior em
-                  com fornecimento já realizado (tpOperGov=2):                                                       operação com ente governamental na operação de
-                    - Informado indevidamente mais de uma chave de acesso do DFe anterior (refDFeAnt)                recebimento do pagamento com fornecimento já
-                                                                                                                     realizado
+ BB05-10     55   Se o tipo da operação com ente governamental for igual a 1-Fornecimento com         Obrig. 1195 Rejeição: Referenciado indevidamente DFe anterior em
+                  pagamento posterior (tpOperGov=1):                                                              operação com ente governamental na operação de
+                    - Chave de acesso do DFe anterior (gCompraGov/refDFeAnt) informada indevidamente              fornecimento com pagamento posterior
+ BB05-20     55   Se o tipo da operação com ente governamental for igual a 2-Recebimento do pagamento Obrig. 1196 Rejeição: Não referenciado DFe anterior em operação
+                  com fornecimento já realizado (tpOperGov=2):                                                    com ente governamental na operação de recebimento
+                    - Chave de acesso do DFe anterior (gCompraGov/refDFeAnt) não informada                        do pagamento com fornecimento já realizado
+ BB05-30     55   Se o tipo da operação com ente governamental for igual a 2-Recebimento do pagamento Obrig. 1197 Rejeição: Referenciado mais de um DFe anterior em
+                  com fornecimento já realizado (tpOperGov=2):                                                    operação com ente governamental na operação de
+                    - Informado indevidamente mais de uma chave de acesso do DFe anterior (refDFeAnt)             recebimento do pagamento com fornecimento já
+                                                                                                                  realizado
 
  Campo Modelo                                     Regra de Validação                                 Aplic. Msg                      Descrição Erro
 BB05-40  55   Se o tipo da operação com ente governamental for igual a 3-Fornecimento com            Obrig. 1198 Rejeição: Não referenciado DFe anterior em operação
@@ -1736,7 +1711,7 @@ BC01-10 55/65 Grupo de notas de antecipação de pagamento do cabeçalho (id: BC
 Grupo C. Identificação do Emitente da Nota Fiscal eletrônica
  Campo    Modelo                                      Regra de Validação                                  Aplic. Msg                      Descrição Erro
  C17-30    55/65 Se IE informada com “ISENTO" e tpEmis <> 3-NFF:                                          Obrig. 554 Rejeição: IE do Emitente informada como ISENTO
-                      - Se Modelo = 65 ou Série difere da faixa 890-919 (NT 2018.001)                                 indevidamente
+                      - Modelo = 65 ou Série difere da faixa 890-919 (NT 2018.001)                                    indevidamente
  C22-10    55/65 Se Inscrição do emitente na SUFRAMA (emit/ISUFEmit) informada:                           Obrig. 1185 Rejeição: Município do Emitente não pertence à área
                    - Município do Emitente (tag: emit/cMun) diferente de:                                             incentivada - CBS
                       ZFM: 1302603-Manaus, 1303569-Rio Preto da Eva, 1301902-Itacoatiara
@@ -2187,8 +2162,6 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                          06=Retorno por recusa parcial na entrega                               Não limitar
                      --
 
- UB16-10      -x-    [Regra removida na NT 2026.008 v1.00]                                                     -x-      -x- -x-
-
   Campo Modelo                                 Regra de Validação                                           Aplic. Msg                    Descrição Erro
  UB16a-10 55   Se indBemMovelUsado diferente de “2-Venda de Bens de Capital” e diferente de “3-             Obrig. 1308 Rejeição: Grupo de Redução da Base de Cálculo
                Revenda de Bens de Capital”:                                                                             informado indevidamente [nItem: 999]
@@ -2227,15 +2200,17 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                     - ou Nota de Débito do tipo “09=Retorno por Recusa Parcial” (tag: tpNFDebito=09).
                    Exceção 3: Em Homologação, em 2026, aceitar também a alíquota do IBS da UF de
                       2027 (0,05%) (para testes).
+                   Exceção 4: Para nota com data de emissão até 28/02/2027, aceitar as alíquotas do IBS
+                      Estadual de 2026 (0,1%) e 2027 (0,05%).
  UB18-20     55/65 Se informado grupo de IBS Estadual (gIBSUF):                                               Obrig. 1313 Rejeição: Alíquota do IBS da UF inválida na compra
                     - Se for Compra Governamental (grupo gCompraGov informado):                                           governamental [nItem: 999]
                        - Se tpEnteGov igual a “1-União”, “2-Estado”, “3-Distrito Federal” ou “4-Município”:
                          - Se ano da data de emissão (tag: dhEmi) for maior ou igual a 2027 e menor que
                            2029:
-                           - Se tpEnteGov=”1-União” ou “4-Município”:
-                              - pIBSUF maior que zero
 
   Campo     Modelo                                       Regra de Validação                                     Aplic. Msg                     Descrição Erro
+                             - Se tpEnteGov=”1-União” ou “4-Município”:
+                                - pIBSUF maior que zero
                              - Se tpEnteGov=”2-Estado” ou “3-Distrito Federal”:
                                 - pIBSUF difere da soma das alíquotas de IBSUF e IBSMun vigentes na data de
                                   emissão
@@ -2269,9 +2244,7 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                       - Grupo de Devolução do IBS da UF informado indevidamente                                             informado indevidamente [nItem: 999]
  UB26-10     55/65   Se CST possui indicador que não permite o uso de Redução de Alíquota (ind_gRed = 0):       Obrig. 1032 Rejeição: CST do IBS/CBS informado não permite
                       - Grupo de Redução de Alíquota informado indevidamente (grupo: gIBSUF/gRed)                           informação de redução de alíquota Estadual [nItem:
-                     Exceção: Percentual de redução da alíquota em compra governamental (tag:                               999]
-                        gCompraGov/pRedutor) informado e gIBSUF/gRed/pRedAliq igual a zero.
-                     Exceção: Não se aplica em compra governamental (grupo gCompraGov informado).
+                     Exceção: Não se aplica em compra governamental (grupo gCompraGov informado).                           999]
                      Observação 1: Consultar Tabela de Indicadores de CST do IBS e CBS.
                      Observação 2: No caso de Compra Governamental (grupo gCompraGov informado), se
                         ind_gIBSCBS=1, o grupo gRed deve ser informado mesmo que o CST possua
@@ -2281,16 +2254,15 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                         foi informado o grupo de compras governamentais (tag: gCompraGov):
                           - Grupo de Redução de Alíquota Estadual não informado (grupo: gIBSUF/gRed)
 
-  Campo     Modelo                                      Regra de Validação                              Aplic.   Msg                     Descrição Erro
+  Campo     Modelo                                      Regra de Validação                               Aplic.   Msg                     Descrição Erro
                    Observação 1: Consultar Tabela de Indicadores de CST do IBS e CBS.
                    Observação 2: No caso de Compra Governamental (grupo gCompraGov informado), se
                       ind_gIBSCBS=1, o grupo gRed deve ser informado mesmo que o CST possua
                       indicador que veda o preenchimento (ind_gRed = 0).
- UB27-10     55/65 Se informado grupo de Redução de Alíquota do IBS da UF (gIBSUF/gRed):                Obrig.   1034 Rejeição: Percentual de redução de alíquota da UF
-                    - Se CST possui indicador que exige o uso de Redução de Alíquota (ind_gRed = 1):                  não é válido para este cClassTrib [nItem: 999]
-                       - Percentual de Redução de Alíquota (pRedAliq) não é válido para este cClassTrib
-                          (gIBSCBS/cClassTrib) difere do percentual de redução do IBS Estadual previsto
-                          na tabela para o cClassTrib do item
+ UB27-10     55/65 Se informado grupo de Redução de Alíquota do IBS da UF (gIBSUF/gRed):                 Obrig.   1034 Rejeição: Percentual de redução de alíquota da UF
+                    - Se CST possui indicador que exige o uso de Redução de Alíquota (ind_gRed = 1):                   não é válido para este cClassTrib [nItem: 999]
+                       - Percentual de Redução de Alíquota (pRedAliq) difere do percentual de redução do
+                          IBS Estadual previsto na tabela para o cClassTrib do item
                     - Se CST possui indicador que veda o uso de Redução de Alíquota (ind_gRed = 0):
                        - Percentual de redução da alíquota em compra governamental (tag:
                           gCompraGov/pRedutor) não informado ou gIBSUF/gRed/pRedAliq maior que zero
@@ -2303,8 +2275,8 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                       ind_gIBSCBS=1, o grupo gRed deve ser informado mesmo que o CST possua
                       indicador que veda o preenchimento (ind_gRed = 0), porém o campo pRedAliq deve
                       ser preenchido exclusivamente com 0 (zero).
- UB28-10     55/65 Se informado grupo de Redução de Alíquota (gIBSUF/gRed):                             Obrig.   1035 Rejeição: Valor da Alíquota Efetiva do IBS da UF
-                    - Alíquota Efetiva (tag: pAliqEfet) deve ser o resultado de:                                      calculado incorretamente [nItem: 999]
+ UB28-10     55/65 Se informado grupo de Redução de Alíquota (gIBSUF/gRed):                              Obrig.   1035 Rejeição: Valor da Alíquota Efetiva do IBS da UF
+                    - Alíquota Efetiva (tag: pAliqEfet) deve ser o resultado de:                                       calculado incorretamente [nItem: 999]
                        - Se NÃO houver compra governamental (grupo gCompraGov não informado):
                       pAliqEfet = pIBSUF × (1 - pRedAliq / 100).
                        - Se houver compra governamental (grupo gCompraGov informado):
@@ -2317,8 +2289,8 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                      E = 10 * (1 - 0,4) * (1 - 0,05) = 5,7
                    Observação: O cálculo da pAliqEfet deve considerar 4 casas decimais, com
                       arredondamento na última casa decimal.
- UB35-10     55/65 Se informado grupo IBS de competência das Unidades Federadas (gIBSUF):               Obrig.   1041 Rejeição: Valor do IBS da UF difere do calculado
-                    - Valor do IBS Estadual (vIBSUF) deverá ser resultante de:                                        [nItem: 999]
+ UB35-10     55/65 Se informado grupo IBS de competência das Unidades Federadas (gIBSUF):                Obrig.   1041 Rejeição: Valor do IBS da UF difere do calculado
+                    - Valor do IBS Estadual (vIBSUF) deverá ser resultante de:                                         [nItem: 999]
                            vIBSUF = ((gIBSCBS/vBC - vRedBCIBS) x (pIBSUF / 100)) - vDif - vDevTrib
                    Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos
                    Observação 2: Em caso de preenchimento do grupo de redução (gIBSUF/gRed) a
@@ -2352,6 +2324,8 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                     - ou Nota de Débito do tipo “09=Retorno por Recusa Parcial” (tag: tpNFDebito=09).
                    Exceção 3: Em Homologação, em 2026, aceitar também a alíquota do IBS do Município
                       de 2027 (0,05%) (para testes).
+                   Exceção 4: Para nota com data de emissão até 28/02/2027, aceitar as alíquotas do IBS
+                      Municipal de 2026 (0%) e 2027 (0,05%).
  UB37-20     55/65 Se informado grupo de IBS Municipal (gIBSMun):                                             Obrig. 1314 Rejeição: Alíquota do IBS do Município inválida na
                     - Se for Compra Governamental (grupo gCompraGov informado):                                           compra governamental [nItem: 999]
                        - Se tpEnteGov igual a “1-União”, “2-Estado”, “3-Distrito Federal” ou “4-Município”:
@@ -2370,10 +2344,10 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                     - ou Nota de Crédito do tipo “01=Multa e Juros” (tag: tpNFCredito=01);
                     - ou Nota de Crédito do tipo “03=Retorno por Recusa Total” (tag: tpNFCredito=03);
                     - ou Nota de Crédito do tipo “04=Redução de valores” (tag: tpNFCredito=04);
-                    - ou Nota de Crédito do tipo “06=Retorno por Recusa Parcial” (tag: tpNFCredito=06);
-                    - ou Nota de Débito do tipo “04=Multa e Juros” (tag: tpNFDebito=04);
 
   Campo     Modelo                                       Regra de Validação                                    Aplic.   Msg                     Descrição Erro
+                      - ou Nota de Crédito do tipo “06=Retorno por Recusa Parcial” (tag: tpNFCredito=06);
+                      - ou Nota de Débito do tipo “04=Multa e Juros” (tag: tpNFDebito=04);
                       - ou Nota de Débito do tipo “09=Retorno por Recusa Parcial” (tag: tpNFDebito=09).
  UB40-10     55/65   Se informado grupo gIBSCBS (id: UB15, grupo: imposto/IBSCBS/gIBSCBS):                     Obrig.   1044 Rejeição: CST do IBS/CBS informado obriga
                       - Se CST possui indicador que exige o uso de diferimento (ind_gDif =1):                                informação de diferimento Municipal [nItem: 999]
@@ -2394,9 +2368,7 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                       - Grupo de Devolução do IBS do Município informado indevidamente                                       informado indevidamente [nItem: 999]
  UB45-10     55/65   Se CST possui indicador que não permite o uso de Redução de Alíquota (ind_gRed = 0): Obrig.        1007 Rejeição: CST do IBS/CBS informado não permite
                       - Grupo de Redução de Alíquota Informado indevidamente (grupo: gIBSMun/gRed)                           informação de redução de alíquota municipal [nItem:
-                     Exceção: Percentual de redução da alíquota em compra governamental (tag:                                999]
-                        gCompraGov/pRedutor) informado e gIBSMun/gRed/pRedAliq igual a zero.
-                     Exceção: Não se aplica em compra governamental (grupo gCompraGov informado).
+                     Exceção: Não se aplica em compra governamental (grupo gCompraGov informado).                            999]
                      Observação 1: Consultar Tabela de Indicadores de CST do IBS e CBS.
                      Observação 2: No caso de Compra Governamental (grupo gCompraGov informado), se
                         ind_gIBSCBS=1, o grupo gRed deve ser informado mesmo que o CST possua
@@ -2411,9 +2383,8 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                         indicador que veda o preenchimento (ind_gRed = 0).
  UB46-10     55/65   Se informado grupo de Redução de Alíquota do IBS do Município (gIBSMun/gRed):             Obrig.   1046 Rejeição: Percentual de redução de alíquota do
                       - Se CST possui indicador que exige o uso de Redução de Alíquota (ind_gRed = 1):                       Município não é válido para este cClassTrib [nItem:
-                         - Percentual de Redução de Alíquota (pRedAliq) não é válido para este cClassTrib                    999]
-                        (gIBSCBS/cClassTrib) difere do percentual de redução do IBS Municipal previsto na
-                        tabela para o cClassTrib do item
+                         - Percentual de Redução de Alíquota (pRedAliq) difere do percentual de redução do                   999]
+                        IBS Municipal previsto na tabela para o cClassTrib do item
                       - Se CST possui indicador que veda o uso de Redução de Alíquota (ind_gRed = 0):
                          - Percentual de redução da alíquota em compra governamental (tag:
                              gCompraGov/pRedutor) não informado ou gIBSMun/gRed/pRedAliq maior que
@@ -2500,12 +2471,12 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                                   1200104-Brasileia (AC)              1200203-Cruzeiro do Sul (AC)
                                   1200252-Epitaciolândia (AC)         1200104-Brasileia (AC)
 
-  Campo     Modelo                                   Regra de Validação                                   Aplic. Msg                     Descrição Erro
-                                   1200252-Epitaciolândia (AC)        1200252-Epitaciolândia (AC)
-                                   1200252-Epitaciolândia (AC)        1200203-Cruzeiro do Sul (AC)
-                                   1200203-Cruzeiro do Sul (AC)       1200104-Brasileia (AC)
-                                   1200203-Cruzeiro do Sul (AC)       1200252-Epitaciolândia (AC)
-                                   1200203-Cruzeiro do Sul (AC)       1200203-Cruzeiro do Sul (AC)
+  Campo     Modelo                                   Regra de Validação                                     Aplic. Msg                     Descrição Erro
+                                    1200252-Epitaciolândia (AC)        1200252-Epitaciolândia (AC)
+                                    1200252-Epitaciolândia (AC)        1200203-Cruzeiro do Sul (AC)
+                                    1200203-Cruzeiro do Sul (AC)       1200104-Brasileia (AC)
+                                    1200203-Cruzeiro do Sul (AC)       1200252-Epitaciolândia (AC)
+                                    1200203-Cruzeiro do Sul (AC)       1200203-Cruzeiro do Sul (AC)
                    Exceção 4: A regra não se aplica caso CRT=“2-Simples Nacional, excesso sublimite de
                       receita bruta” e tpRegimeIBSCBS não informado.
                    Exceção 5: Se informado indTransicao408=1, a alíquota da CBS (tag: pCBS) pode ser
@@ -2513,9 +2484,9 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                    Exceção 6: Em Homologação, em 2026, aceitar também a alíquota da CBS de 2027
                       (para testes).
                    Observação: Alíquota de referência a ser publicada para anos posteriores a 2026.
- UB56-20     55/65 Se informado grupo da CBS (gCBS):                                                       Obrig. 1037 Rejeição: Alíquota da CBS inválida [nItem: 999]
-                       - A partir de 2027, a alíquota da CBS (tag: pCBS) deve ser igual a alíquota vigente
-                      para o período da data de emissão conforme legislação.
+ UB56-20     55/65 Se informado grupo da CBS (gCBS):                                                          Obrig. 1037 Rejeição: Alíquota da CBS inválida [nItem: 999]
+                       - A partir de 2027, a alíquota da CBS (tag: pCBS) deve ser igual a alíquota vigente da
+                      data de emissão conforme legislação.
                    Exceção 1: Se o cClassTrib possuir indicador de Tributação Regular (ind_gTribRegular =
                       1), o pCBS deve ser igual a zero.
                    Exceção 2: A regra não se aplica caso:
@@ -2532,16 +2503,17 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                       receita bruta” e tpRegimeIBSCBS não informado.
                    Exceção 5: Se informado indTransicao408=1, a alíquota da CBS (tag: pCBS) pode ser
                       igual a zero.
-                   Exceção 6: Se ano da data de emissão (tag: dhEmi) for maior ou igual a 2027 e menor
-                      que 2029, no caso de Compra Governamental (grupo gCompraGov informado) com
-                      tpEnteGov=”1-União”, a alíquota da CBS (tag: pCBS) deve ser igual a soma das
+                   Exceção 6: Se ano da data de emissão (tag: dhEmi) for maior ou igual a 01/03/2027 e
+                      menor que 2029, no caso de Compra Governamental (grupo gCompraGov informado)
+                      com tpEnteGov=”1-União”, a alíquota da CBS (tag: pCBS) deve ser igual a soma das
                       alíquotas de IBSUF, IBSMun e CBS vigentes na data de emissão.
+                   Exceção 7: Até 28/02/2027, aceitar as alíquotas da CBS de 2026 e 2027.
                    Observação: Consultar Tabela de Alíquotas da CBS.
- UB56a-10     65   Se informado indTransicao408:                                                           Obrig. 1315 Rejeição: Indicador de enquadramento no Artigo 408
-                    - Modelo igual a 65-NFC-e                                                                          da LC 214/25 informado indevidamente [nItem: 999]
- UB56a-20     55   Se informado indTransicao408:                                                           Obrig. 1316 Rejeição: Indicador de enquadramento no Artigo 408
-                    - Finalidade de emissão (tag: finNFe, id: B25) difere de “1-NF-e normal” e “2-NF-e                 da LC 214/25 não permitido para a finalidade de
-                      complementar”                                                                                    emissão informada [nItem: 999]
+ UB56a-10     65   Se informado indTransicao408:                                                              Obrig. 1315 Rejeição: Indicador de enquadramento no Artigo 408
+                    - Modelo igual a 65-NFC-e                                                                             da LC 214/25 informado indevidamente [nItem: 999]
+ UB56a-20     55   Se informado indTransicao408:                                                              Obrig. 1316 Rejeição: Indicador de enquadramento no Artigo 408
+                    - Finalidade de emissão (tag: finNFe, id: B25) difere de “1-NF-e normal” e “2-NF-e                    da LC 214/25 não permitido para a finalidade de
+                      complementar”                                                                                       emissão informada [nItem: 999]
 
  Campo    Modelo                                    Regra de Validação                                   Aplic.   Msg                     Descrição Erro
  UB59-10   55/65 Se informado grupo gIBSCBS (id: UB15, grupo: imposto/IBSCBS/gIBSCBS):                   Obrig.   1061 Rejeição: CST do IBS/CBS informado obriga
@@ -2572,9 +2544,7 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                  Observação 2: Aceitar uma tolerância de 0,01 a mais ou a menos.
  UB64-10   55/65 Se CST possui indicador que não permite o uso de redução de alíquota (ind_gRed = 0):    Obrig.   1028 Rejeição: CST do IBS/CBS informado não permite
                   - Grupo de Redução de Alíquota da CBS informado indevidamente (grupo: gCBS/gRed)                     informação de redução de alíquota da CBS [nItem:
-                 Exceção: Percentual de redução da alíquota em compra governamental (tag:                              999]
-                    gCompraGov/pRedutor) informado e gCBS/gRed/pRedAliq igual a zero.
-                 Exceção: Não se aplica em compra governamental (grupo gCompraGov informado).
+                 Exceção: Não se aplica em compra governamental (grupo gCompraGov informado).                          999]
                  Observação 1: Consultar Tabela de Indicadores de CST do IBS e CBS.
                  Observação 2: No caso de Compra Governamental (grupo gCompraGov informado), se
                     ind_gIBSCBS=1, o grupo gRed deve ser informado mesmo que o CST possua
@@ -2591,9 +2561,8 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
  Campo    Modelo                                      Regra de Validação                                Aplic.   Msg                     Descrição Erro
  UB65-10   55/65 Se informado grupo de Redução de Alíquota da CBS (gCBS/gRed):                          Obrig.   1063 Rejeição: Percentual de redução de alíquota da CBS
                   - Se CST possui indicador que exige o uso de Redução de Alíquota (ind_gRed = 1):                    não é válido para este cClassTrib [nItem: 999]
-                     - Percentual de Redução de Alíquota (pRedAliq) não é válido para este cClassTrib
-                    (gIBSCBS/cClassTrib) difere do percentual de redução da CBS previsto na tabela
-                    para o cClassTrib do item
+                     - Percentual de Redução de Alíquota (pRedAliq) difere do percentual de redução da
+                    CBS previsto na tabela para o cClassTrib do item
                   - Se CST possui indicador que veda o uso de Redução de Alíquota (ind_gRed = 0):
                      - Percentual de redução da alíquota em compra governamental (tag:
                          gCompraGov/pRedutor) não informado ou gCBS/gRed/pRedAliq maior que zero
@@ -2632,9 +2601,9 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                   - OU Emitente e destinatário não estão na mesma área incentivada (ou seja, emitente e
                     destinatário não estão dentro da ZFM, ou emitente e destinatário não estão na mesma
                     ALC), conforme relação abaixo:
+                                         Município Emitente              Município Destinatário
 
   Campo     Modelo                                    Regra de Validação                                      Aplic. Msg   Descrição Erro
-                                         Município Emitente                 Município Destinatário
                              ZFM    1301902-Itacoatiara (AM)             1301902-Itacoatiara (AM)
                                     1301902-Itacoatiara (AM)             1302603-Manaus (AM)
                                     1301902-Itacoatiara (AM)             1303569-Rio Preto da Eva (AM)
@@ -2683,12 +2652,9 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                         vCBS = ((gIBSCBS/vBC - vRedBCCBS) x (pAliqEfet / 100)) - vDif – vDevTrib
                 Observação 3: Se não informado algum dos campos da fórmula, deverá ser considerado
                     0 (zero).
- UB68-10  55/65 Se não informado grupo da Tributação Regular (gIBSCBS/gTribRegular):                     Obrig. 1065 Rejeição: Classificação Tributária do IBS e da CBS
-                  - Informado cClassTrib (tag: IBSCBS/cClassTrib) com indicador que exige informação                 informada obriga informação da tributação regular
-                do grupo de Tributação Regular (ind_gTribRegular = 1)                                                [nItem: 999]
-                Se informado grupo gIBSCBS (id: UB15, grupo: imposto/IBSCBS/gIBSCBS):
-                  - Se cClassTrib possui indicador que exige informação do grupo de Tributação Regular
-                    (ind_gTribRegular = 1):
+ UB68-10  55/65 Se informado grupo gIBSCBS (id: UB15, grupo: imposto/IBSCBS/gIBSCBS):                    Obrig. 1065 Rejeição: Classificação Tributária do IBS e da CBS
+                  - Se cClassTrib possui indicador que exige informação do grupo de Tributação Regular               informada obriga informação da tributação regular
+                    (ind_gTribRegular = 1):                                                                          [nItem: 999]
                      - Não informado grupo da Tributação Regular (gIBSCBS/gTribRegular)
                 Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.
  UB68-11  55/65 Se informado grupo da Tributação Regular (gIBSCBS/gTribRegular):                         Obrig. 1114 Rejeição: Classificação Tributária do IBS e da CBS
@@ -2722,8 +2688,6 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                       - Se grupo Compra Governamental (grupo: gCompraGov) informado:                                valor do IBS e da CBS em compras governamentais
                         - Grupo de informações da composição do valor do IBS e da CBS em compras                    não informado [nItem: 999]
                         governamentais (ID:UB82a, grupo: gTribCompraGov) não informado.
-                    Exceção: A regra não se aplica para CST do IBS/CBS (tag: IBSCBS/CST) que possui
-                        indicador que não permite a informação do IBS/CBS (ind_gIBSCBS = 0)
  UB82a-20      55   Se grupo gTribCompraGov informado:                                                  Obrig. 1142 Rejeição: Soma dos valores de IBS e CBS em
                       - Soma dos valores de IBS e CBS do grupo gTribCompraGov (vTribIBSUF +                         compras governamentais divergente [nItem: 999]
                         vTribIBSMun + vTribCBS) difere do resultado de tag:gIBSUF/vIBSUF +
@@ -2737,7 +2701,7 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                     gIBSCBSMono):                                                                                   informada indevidamente [nItem: 999]
                       - Se ano da data de emissão (id: B09, tag: dhEmi) menor ou igual a 2028:
                         - Informado indevidamente o grupo gIBSMonoAdRem (id: UB85a)                                 Observação: Tributação Monofásica do IBS e CBS:
-                                                                                                                              Ano        IBS           CBS
+                                                                                                                               Ano       IBS          CBS
                                                                                                                                2026 AdValorem AdValorem
                                                                                                                                2027 AdValorem AdRem
                                                                                                                                2028 AdValorem AdRem
@@ -2862,7 +2826,7 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                     gIBSCBSMono):                                                                                    informada indevidamente [nItem: 999]
                       - Se ano da data de emissão (id: B09, tag: dhEmi) maior que 2028:
                         - Informado indevidamente o grupo gIBSMonoAdValorem (id: UB90)                               Observação: Tributação Monofásica do IBS e CBS:
-                                                                                                                               Ano        IBS           CBS
+                                                                                                                                Ano       IBS          CBS
                                                                                                                                 2026 AdValorem AdValorem
                                                                                                                                 2027 AdValorem AdRem
                                                                                                                                 2028 AdValorem AdRem
@@ -3007,7 +2971,7 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                     gIBSCBSMono):                                                                                  informada indevidamente [nItem: 999]
                       - Se ano da data de emissão (id: B09, tag: dhEmi) menor ou igual a 2026:
                         - Informado indevidamente o grupo gCBSMonoAdRem (id: UB95a)                                Observação: Tributação Monofásica do IBS e CBS:
-                    Exceção: Essa regra não se aplica para a CBS no ambiente de Homologação.                                 Ano        IBS           CBS
+                    Exceção: Essa regra não se aplica para a CBS no ambiente de Homologação.                                  Ano       IBS          CBS
                                                                                                                               2026 AdValorem AdValorem
                                                                                                                               2027 AdValorem AdRem
                                                                                                                               2028 AdValorem AdRem
@@ -3032,6 +2996,7 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                      - ou tpNFCredito=”06=Retorno por recusa parcial na entrega”
                      - ou tpNFDebito=”09=Retorno por recusa parcial na entrega”
                    Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.
+                   Observação: Implementação em Produção em 01/03/2027.
  UB96-10     55/65 Se informado o grupo gCBSMonoAdRem (id: UB95a):                                       Obrig. 1247 Rejeição: Não informada a Tributação Monofásica
                      - Se cClassTrib possui indicador que exige Tributação Monofásica Padrão de                      Padrão de Combustível da CBS Ad Rem [nItem: 999]
                        Combustível (ind_gMonoPadrao = 1):
@@ -3145,7 +3110,7 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                     gIBSCBSMono):                                                                                       informada indevidamente [nItem: 999]
                       - Se ano da data de emissão (id: B09, tag: dhEmi) maior que 2026:
                          - Informado indevidamente o grupo gCBSMonoAdValorem (id: UB100)                                 Observação: Tributação Monofásica do IBS e CBS:
-                    Exceção 1: Não se aplica para as condições abaixo caso exista NF-e/NFC-e                                     Ano         IBS         CBS
+                    Exceção 1: Não se aplica para as condições abaixo caso exista NF-e/NFC-e                                      Ano        IBS         CBS
                         Referenciada no cabeçalho (grupo: NFref, id: BA01) com data de emissão anterior a                         2026 AdValorem AdValorem
                         2027:                                                                                                     2027 AdValorem AdRem
                       - finNFe=”2-NFe Complementar”                                                                               2028 AdValorem AdRem
@@ -3158,6 +3123,7 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                       - finNFe=”4-Devolução de mercadorias”
                       - ou tpNFCredito=”06=Retorno por recusa parcial na entrega”
                       - ou tpNFDebito=”09=Retorno por recusa parcial na entrega”
+                    Observação: Implementação em Produção em 01/03/2027.
  UB100-20 55/65 Se informado o grupo de Tributação Monofásica do IBS e CBS (id: UB84, grupo:                Obrig. 1259 Rejeição: Não informada Tributação Monofásica Ad
                     gIBSCBSMono):                                                                                       Valorem da CBS [nItem: 999]
                       - Se ano da data de emissão (id: B09, tag: dhEmi) menor ou igual a 2026:
@@ -3173,103 +3139,103 @@ Grupo UB. Informações dos tributos IBS / CBS e Imposto Seletivo
                          - Não informado o grupo gMonoPadrao da CBS Ad Valorem (id: UB101, grupo:
                             gCBSMonoAdValorem/gMonoPadrao)
                     Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.
- UB101-20 55/65 Se informado o grupo gCBSMonoAdValorem (id: UB100):                                         Obrig. 1261 Rejeição: Informada indevidamente a Tributação
-                      - Se cClassTrib possui indicador que não permite Tributação Monofásica Padrão de                  Monofásica Padrão de Combustível da CBS Ad
-                        Combustível (ind_gMonoPadrao = 0):                                                              Valorem [nItem: 999]
 
-  Campo     Modelo                                     Regra de Validação                               Aplic. Msg                    Descrição Erro
-                          - Informado indevidamente o grupo gMonoPadrao da CBS Ad Valorem (id: UB101,
-                              grupo: gCBSMonoAdValorem/gMonoPadrao)
-                     Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.
-UB101c-10    55/65   Se informado o grupo gMonoPadrao da CBS Ad Valorem (id: UB101, grupo:              Obrig. 1262 Rejeição: Valor da CBS Monofásica Padrão Ad
-                     gCBSMonoAdValorem/gMonoPadrao):                                                                Valorem difere do calculado [nItem: 999]
-                      - vCBSMono da CBS Ad Valorem (id: UB101c, tag:
-                        gCBSMonoAdValorem/gMonoPadrao/vCBSMono) deve ser resultante de:
-                         vCBSMono (id: UB101c) = vBCMono (id: UB101a) × ( pAliqMonoCBS (id: UB101b) /
-                               100)
-                     Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.
- UB102-10    55/65   Se informado o grupo gCBSMonoAdValorem (id: UB100):                                Obrig. 1263 Rejeição: Não informada a Tributação Monofásica de
-                      - Se cClassTrib possui indicador que exige Tributação Monofásica com Retenção                 Combustível com Retenção da CBS Ad Valorem
-                        (ind_gMonoReten = 1):                                                                       [nItem: 999]
-                         - Não informado o grupo gMonoReten da CBS Ad Valorem (id: UB102, grupo:
-                              gCBSMonoAdValorem/gMonoReten)
-                     Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.
- UB102-20    55/65   Se informado o grupo gCBSMonoAdValorem (id: UB100):                                Obrig. 1264 Rejeição: Informada indevidamente a Tributação
-                      - Se cClassTrib possui indicador que não permite Tributação Monofásica de                     Monofásica de Combustível com Retenção da CBS Ad
-                        Combustível com Retenção (ind_gMonoReten = 0):                                              Valorem [nItem: 999]
-                         - Informado indevidamente o grupo gMonoReten da CBS Ad Valorem (id: UB102,
-                              grupo: gCBSMonoAdValorem/gMonoReten)
-                     Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.
-UB102c-10    55/65   Se informado o grupo gMonoReten da CBS Ad Valorem (id: UB102, grupo:               Obrig. 1265 Rejeição: Valor da CBS Monofásica Ad Valorem com
-                        gCBSMonoAdValorem/gMonoReten)                                                               Retenção difere do calculado [nItem: 999]
-                      - vCBSMonoReten da CBS Ad Valorem (id: UB102c, tag:
-                        gCBSMonoAdValorem/gMonoReten/vCBSMonoReten) deve ser resultante de:
-                         vCBSMonoReten (id: UB102c) = vBCMonoReten (id: UB102a) × (pAliqMonoReten
-                               (id: UB102b) / 100)
-                     Observação: Aceitar uma tolerância de 0,01 a mais ou a menos.
- UB103-10    55/65   Se informado o grupo gCBSMonoAdValorem (id: UB100):                                Obrig. 1266 Rejeição: Não informada a Tributação Monofásica
-                      - Se cClassTrib possui indicador que exige Tributação Monofásica de Combustível               Retida Anteriormente da CBS Ad Valorem [nItem: 999]
-                        cobrada anteriormente (ind_gMonoRet = 1):
-                          - Não informado o grupo gMonoRet da CBS Ad Valorem (id: UB103, grupo:
-                              gCBSMonoAdValorem/gMonoRet)
-                     Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.
- UB103-20    55/65   Se informado o grupo gCBSMonoAdValorem (id: UB100):                                Obrig. 1267 Rejeição: Informada indevidamente a Tributação
-                      - Se cClassTrib possui indicador que não permite Tributação Monofásica de                     Monofásica Retida Anteriormente da CBS Ad Valorem
-                        Combustível cobrada anteriormente (ind_gMonoRet = 0):                                       [nItem: 999]
-                           - Informado indevidamente o grupo gMonoRet da CBS Ad Valorem (id: UB103,
-                              grupo: gCBSMonoAdValorem/gMonoRet)
-                     Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.
-UB103a-10            Se informado o grupo gMonoRet da CBS Ad Valorem (id: UB103, grupo:                 Obrig. 1268 Rejeição: Valor da CBS Monofásica Ad Valorem retido
-                     gCBSMonoAdValorem/gMonoRet):                                                                   anteriormente difere do calculado [nItem: 999]
-                      - vCBSMonoRet da CBS Ad Valorem (id: UB103a) deve ser resultante de:
+ Campo Modelo                                     Regra de Validação                                Aplic. Msg                    Descrição Erro
+UB101-20 55/65 Se informado o grupo gCBSMonoAdValorem (id: UB100):                                  Obrig. 1261 Rejeição: Informada indevidamente a Tributação
+                 - Se cClassTrib possui indicador que não permite Tributação Monofásica Padrão de               Monofásica Padrão de Combustível da CBS Ad
+                   Combustível (ind_gMonoPadrao = 0):                                                           Valorem [nItem: 999]
+                     - Informado indevidamente o grupo gMonoPadrao da CBS Ad Valorem (id: UB101,
+                         grupo: gCBSMonoAdValorem/gMonoPadrao)
+                Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.
+UB101c-10 55/65 Se informado o grupo gMonoPadrao da CBS Ad Valorem (id: UB101, grupo:               Obrig. 1262 Rejeição: Valor da CBS Monofásica Padrão Ad
+                gCBSMonoAdValorem/gMonoPadrao):                                                                 Valorem difere do calculado [nItem: 999]
+                 - vCBSMono da CBS Ad Valorem (id: UB101c, tag:
+                   gCBSMonoAdValorem/gMonoPadrao/vCBSMono) deve ser resultante de:
+                    vCBSMono (id: UB101c) = vBCMono (id: UB101a) × ( pAliqMonoCBS (id: UB101b) /
+                          100)
+                Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.
+UB102-10 55/65 Se informado o grupo gCBSMonoAdValorem (id: UB100):                                  Obrig. 1263 Rejeição: Não informada a Tributação Monofásica de
+                 - Se cClassTrib possui indicador que exige Tributação Monofásica com Retenção                  Combustível com Retenção da CBS Ad Valorem
+                   (ind_gMonoReten = 1):                                                                        [nItem: 999]
+                    - Não informado o grupo gMonoReten da CBS Ad Valorem (id: UB102, grupo:
+                         gCBSMonoAdValorem/gMonoReten)
+                Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.
+UB102-20 55/65 Se informado o grupo gCBSMonoAdValorem (id: UB100):                                  Obrig. 1264 Rejeição: Informada indevidamente a Tributação
+                 - Se cClassTrib possui indicador que não permite Tributação Monofásica de                      Monofásica de Combustível com Retenção da CBS Ad
+                   Combustível com Retenção (ind_gMonoReten = 0):                                               Valorem [nItem: 999]
+                    - Informado indevidamente o grupo gMonoReten da CBS Ad Valorem (id: UB102,
+                         grupo: gCBSMonoAdValorem/gMonoReten)
+                Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.
+UB102c-10 55/65 Se informado o grupo gMonoReten da CBS Ad Valorem (id: UB102, grupo:                Obrig. 1265 Rejeição: Valor da CBS Monofásica Ad Valorem com
+                   gCBSMonoAdValorem/gMonoReten)                                                                Retenção difere do calculado [nItem: 999]
+                 - vCBSMonoReten da CBS Ad Valorem (id: UB102c, tag:
+                   gCBSMonoAdValorem/gMonoReten/vCBSMonoReten) deve ser resultante de:
+                    vCBSMonoReten (id: UB102c) = vBCMonoReten (id: UB102a) × (pAliqMonoReten
+                          (id: UB102b) / 100)
+                Observação: Aceitar uma tolerância de 0,01 a mais ou a menos.
+UB103-10 55/65 Se informado o grupo gCBSMonoAdValorem (id: UB100):                                  Obrig. 1266 Rejeição: Não informada a Tributação Monofásica
+                 - Se cClassTrib possui indicador que exige Tributação Monofásica de Combustível                Retida Anteriormente da CBS Ad Valorem [nItem: 999]
+                   cobrada anteriormente (ind_gMonoRet = 1):
+                     - Não informado o grupo gMonoRet da CBS Ad Valorem (id: UB103, grupo:
+                         gCBSMonoAdValorem/gMonoRet)
+                Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.
+UB103-20 55/65 Se informado o grupo gCBSMonoAdValorem (id: UB100):                                  Obrig. 1267 Rejeição: Informada indevidamente a Tributação
+                 - Se cClassTrib possui indicador que não permite Tributação Monofásica de                      Monofásica Retida Anteriormente da CBS Ad Valorem
+                   Combustível cobrada anteriormente (ind_gMonoRet = 0):                                        [nItem: 999]
+                      - Informado indevidamente o grupo gMonoRet da CBS Ad Valorem (id: UB103,
+                         grupo: gCBSMonoAdValorem/gMonoRet)
+                Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.
 
-  Campo     Modelo                                    Regra de Validação                                          Aplic. Msg                      Descrição Erro
-                       - Se cProdANP igual a Gasolina C ou suas variações (cProdANP consta na lista
-                      abaixo):
-                          vCBSMonoRet = (qCombPetro × vRefCombPetro × (pAliqCBSCombPetro / 100)) +
-                          (qBioComb × vRefBioComb × (pAliqCBSBioComb / 100)), onde:
-                              qCombPetro = qTrib × (1 - pBio / 100)
-                              qBioComb = qTrib × (1 - pBio / 100) × (pBioObrig / 100) / (1 - pBioObrig / 100)).
-                       - Se cProdANP diferente de Gasolina C e suas variações (cProdANP não consta na
-                      lista abaixo):
-                          vCBSMonoRet = qTrib × (pAliqCBS / 100)
-                   cProdANP Gasolina C = 320102001, 320102002, 320102003, 320102005, 320103001,
-                      320103002, 320103003, 320301001, 320301002.
-                   Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.
-                   Observação 2: Consultar Tabela de Combustíveis Sujeitos à Tributação Monofásica do
-                      IBS e CBS conforme produto (pAliqCBSCombPetro, pAliqCBSBioComb, pAliqCBS) (a
-                      ser publicada).
-                   Observação 3: Consultar Tabela de Código de Índice de Biocombustível do IBS e CBS
-                      conforme produto (pBioObrig).
-                   Observação 4: Consultar Tabela de Valores de Referência da Tributação Monofásica do
-                      IBS e CBS conforme produto (vRefCombPetro e vRefBioComb) (a ser publicada).
-                   Observação 5: Implementação Futura.
- UB104-10    55/65 Se informado o grupo gCBSMonoAdValorem (id: UB100):                                            Obrig. 1269 Rejeição: Não informado o grupo de informações
-                    - Se cClassTrib possui indicador que exige o grupo de informações sobre mistura de                        sobre mistura de EAC com gasolina A em percentual
-                      EAC com gasolina A em percentual inferior ou superior ao obrigatório                                    inferior ou superior ao obrigatório da CBS Monofásica
-                      (ind_gpBioDiferenca = 1):                                                                               Ad Valorem [nItem: 999]
-                        - Não informado o grupo gpBioDiferenca da CBS Ad Valorem (id: UB104, grupo:
-                            gCBSMonoAdValorem/gpBioDiferenca)
-                   Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.
- UB104-20    55/65 Se informado o grupo gCBSMonoAdValorem (id: UB100):                                            Obrig. 1270 Rejeição: Informado indevidamente o grupo de
-                    - Se cClassTrib possui indicador que não permite o grupo de informações sobre mistura                     informações sobre mistura de EAC com gasolina A em
-                      de EAC com gasolina A em percentual inferior ou superior ao obrigatório                                 percentual inferior ou superior ao obrigatório da CBS
-                      (ind_gpBioDiferenca = 0):                                                                               Monofásica Ad Valorem [nItem: 999]
-                         - Informado indevidamente o grupo gpBioDiferenca da CBS Ad Valorem (id: UB104,
-                            grupo: gCBSMonoAdValorem/gpBioDiferenca)
-                   Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.
-UB104a-10    55/65 Se informado o grupo gpBioDiferenca da CBS Ad Valorem (id: UB104, grupo:                       Obrig. 1271 Rejeição: Quantidade de Biocombustível (EAC) a
-                      gCBSMonoAdValorem/gpBioDiferenca):                                                                      recolher ou a ressarcir da CBS Monofásica Ad
-                    - qBCBioComb da CBS Ad Valorem (id: UB104a) deve ser resultante de:                                       Valorem difere do calculado [nItem: 999]
-                       - Se cClassTrib = 620004:
-                          qBCBioComb = qTrib × ( (pBio - pBioObrig) / 100) / (1 - pBioObrig / 100)
-                       - Se cClassTrib = 620005:
-                          qBCBioComb = qTrib × ( (pBioObrig - pBio) / 100) / (1 - pBioObrig / 100)
-                   Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.
-                   Observação 2: Consultar pBioObrig na tabela Índice de Mistura de Biocombustível
-                      usando o cProdANP (id: LA02) do item.
+ Campo Modelo                                      Regra de Validação                                          Aplic. Msg                     Descrição Erro
+UB103a-10       Se informado o grupo gMonoRet da CBS Ad Valorem (id: UB103, grupo:                             Obrig. 1268 Rejeição: Valor da CBS Monofásica Ad Valorem retido
+                gCBSMonoAdValorem/gMonoRet):                                                                               anteriormente difere do calculado [nItem: 999]
+                 - vCBSMonoRet da CBS Ad Valorem (id: UB103a) deve ser resultante de:
+                    - Se cProdANP igual a Gasolina C ou suas variações (cProdANP consta na lista
+                   abaixo):
+                       vCBSMonoRet = (qCombPetro × vRefCombPetro × (pAliqCBSCombPetro / 100)) +
+                       (qBioComb × vRefBioComb × (pAliqCBSBioComb / 100)), onde:
+                           qCombPetro = qTrib × (1 - pBio / 100)
+                           qBioComb = qTrib × (1 - pBio / 100) × (pBioObrig / 100) / (1 - pBioObrig / 100)).
+                    - Se cProdANP diferente de Gasolina C e suas variações (cProdANP não consta na
+                   lista abaixo):
+                       vCBSMonoRet = qTrib × (pAliqCBS / 100)
+                cProdANP Gasolina C = 320102001, 320102002, 320102003, 320102005, 320103001,
+                   320103002, 320103003, 320301001, 320301002.
+                Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.
+                Observação 2: Consultar Tabela de Combustíveis Sujeitos à Tributação Monofásica do
+                   IBS e CBS conforme produto (pAliqCBSCombPetro, pAliqCBSBioComb, pAliqCBS) (a
+                   ser publicada).
+                Observação 3: Consultar Tabela de Código de Índice de Biocombustível do IBS e CBS
+                   conforme produto (pBioObrig).
+                Observação 4: Consultar Tabela de Valores de Referência da Tributação Monofásica do
+                   IBS e CBS conforme produto (vRefCombPetro e vRefBioComb) (a ser publicada).
+                Observação 5: Implementação Futura.
+UB104-10 55/65 Se informado o grupo gCBSMonoAdValorem (id: UB100):                                             Obrig. 1269 Rejeição: Não informado o grupo de informações
+                 - Se cClassTrib possui indicador que exige o grupo de informações sobre mistura de                        sobre mistura de EAC com gasolina A em percentual
+                   EAC com gasolina A em percentual inferior ou superior ao obrigatório                                    inferior ou superior ao obrigatório da CBS Monofásica
+                   (ind_gpBioDiferenca = 1):                                                                               Ad Valorem [nItem: 999]
+                     - Não informado o grupo gpBioDiferenca da CBS Ad Valorem (id: UB104, grupo:
+                         gCBSMonoAdValorem/gpBioDiferenca)
+                Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.
+UB104-20 55/65 Se informado o grupo gCBSMonoAdValorem (id: UB100):                                             Obrig. 1270 Rejeição: Informado indevidamente o grupo de
+                 - Se cClassTrib possui indicador que não permite o grupo de informações sobre mistura                     informações sobre mistura de EAC com gasolina A em
+                   de EAC com gasolina A em percentual inferior ou superior ao obrigatório                                 percentual inferior ou superior ao obrigatório da CBS
+                   (ind_gpBioDiferenca = 0):                                                                               Monofásica Ad Valorem [nItem: 999]
+                      - Informado indevidamente o grupo gpBioDiferenca da CBS Ad Valorem (id: UB104,
+                         grupo: gCBSMonoAdValorem/gpBioDiferenca)
+                Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.
+UB104a-10 55/65 Se informado o grupo gpBioDiferenca da CBS Ad Valorem (id: UB104, grupo:                       Obrig. 1271 Rejeição: Quantidade de Biocombustível (EAC) a
+                   gCBSMonoAdValorem/gpBioDiferenca):                                                                      recolher ou a ressarcir da CBS Monofásica Ad
+                 - qBCBioComb da CBS Ad Valorem (id: UB104a) deve ser resultante de:                                       Valorem difere do calculado [nItem: 999]
+                    - Se cClassTrib = 620004:
+                       qBCBioComb = qTrib × ( (pBio - pBioObrig) / 100) / (1 - pBioObrig / 100)
+                    - Se cClassTrib = 620005:
+                       qBCBioComb = qTrib × ( (pBioObrig - pBio) / 100) / (1 - pBioObrig / 100)
 
-   Campo Modelo                                       Regra de Validação                                    Aplic. Msg                      Descrição Erro
+  Campo     Modelo                                    Regra de Validação                                    Aplic. Msg                      Descrição Erro
+                    Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.
+                    Observação 2: Consultar pBioObrig na tabela Índice de Mistura de Biocombustível
+                       usando o cProdANP (id: LA02) do item.
 UB104b-10 55/65 Se informado o grupo gpBioDiferenca da CBS Ad Valorem (id: UB104, grupo:                    Obrig. 1272 Rejeição: Valor da CBS Monofásica Ad Valorem
                        gCBSMonoAdValorem/gpBioDiferenca):                                                               correspondente a diferença em relação ao
                      - vCBSDiferenca da CBS Ad Valorem (id:UB104b) deve ser resultante de:                              pBioObrigatorio difere do calculado [nItem: 999]
@@ -3309,45 +3275,44 @@ UB105b-10 55/65 Se informado grupo do IBS e CBS monofásico (grupo: gIBSCBSMono)
                    (ind_gAjusteCompet = 0):                                                                          indevidamente [nItem: 999]
                       - Grupo “gAjusteCompet” (id: UB112) informado indevidamente
                    Observação: Consultar tabela de CST.
- UB112-20     55   Se CST possui indicador que obriga o preenchimento do grupo de ajuste de competência: Obrig. 1170 Rejeição: Grupo de Ajuste de Competência não
-                   (ind_gAjusteCompet = 1):                                                                          informado [nItem: 999]
-                      - Não informado grupo “gAjusteCompet” (id: UB112)
-                   Observação: Consultar tabela de CST.
 
- Campo Modelo                                     Regra de Validação                                 Aplic.   Msg                      Descrição Erro
-UB112-30  55   Se informado grupo “gAjusteCompet” (id: UB112):                                       Obrig.   1171 Rejeição: Valor do IBS ou da CBS deve ser maior que
-                 - Valor do IBS (gAjusteCompet/vIBS, id: UB114) ou Valor da CBS (gAjusteCompet/vCBS,               zero no ajuste de competência [nItem: 999]
-                   id: UB115) deve ser maior que zero.
-UB116-10 55/65 Se cClassTrib possui indicador que veda o preenchimento do grupo de informações do Obrig.      1172 Rejeição: Grupo de Estorno de Crédito informado
-               estorno de crédito (ind_gEstornoCred = 0):                                                          indevidamente [nItem: 999]
-                 - Grupo “gEstornoCred” (id: UB116) informado indevidamente
-               Exceção: Esta RV não se aplica no caso de tpNFDebito=07-Perda em estoque.
+ Campo Modelo                                      Regra de Validação                                 Aplic.   Msg                     Descrição Erro
+UB112-20  55   Se CST possui indicador que obriga o preenchimento do grupo de ajuste de competência: Obrig.    1170 Rejeição: Grupo de Ajuste de Competência não
+               (ind_gAjusteCompet = 1):                                                                             informado [nItem: 999]
+                  - Não informado grupo “gAjusteCompet” (id: UB112)
+               Observação: Consultar tabela de CST.
+UB112-30  55   Se informado grupo “gAjusteCompet” (id: UB112):                                        Obrig.   1171 Rejeição: Valor do IBS ou da CBS deve ser maior que
+                  - Valor do IBS (gAjusteCompet/vIBS, id: UB114) ou Valor da CBS (gAjusteCompet/vCBS,               zero no ajuste de competência [nItem: 999]
+                    id: UB115) deve ser maior que zero.
+UB116-10 55/65 Se cClassTrib possui indicador que veda o preenchimento do grupo de informações do Obrig.       1172 Rejeição: Grupo de Estorno de Crédito informado
+               estorno de crédito (ind_gEstornoCred = 0):                                                           indevidamente [nItem: 999]
+                  - Grupo “gEstornoCred” (id: UB116) informado indevidamente
                Observação: Consultar tabela de cClassTrib.
-UB116-20  55   Se cClassTrib possui indicador que obriga o preenchimento do grupo de informações do Obrig.    1173 Rejeição: Grupo de Estorno de Crédito não informado
-               estorno de crédito (ind_gEstornoCred = 1), ou tpNFDebito=07-Perda em estoque:                       [nItem: 999]
-                 - Não informado grupo “gEstornoCred” (id: UB116)
+UB116-20  55   Se cClassTrib possui indicador que obriga o preenchimento do grupo de informações do Obrig.     1173 Rejeição: Grupo de Estorno de Crédito não informado
+               estorno de crédito (ind_gEstornoCred = 1):                                                           [nItem: 999]
+                  - Não informado grupo “gEstornoCred” (id: UB116)
                Observação: Consultar tabela de cClassTrib.
-UB116-30  55   Se informado grupo “gEstornoCred” (id: UB116):                                        Obrig.   1174 Rejeição: Valor do IBS ou da CBS deve ser maior que
-                 - Valor do IBS (gEstornoCred /vIBS, id: UB117) ou Valor da CBS (gEstornoCred/vCBS,                zero no estorno de crédito [nItem: 999]
-                   id: UB118) deve ser maior que zero.
+UB116-30  55   Se informado grupo “gEstornoCred” (id: UB116):                                         Obrig.   1174 Rejeição: Valor do IBS ou da CBS deve ser maior que
+                  - Valor do IBS (gEstornoCred /vIBS, id: UB117) ou Valor da CBS (gEstornoCred/vCBS,                zero no estorno de crédito [nItem: 999]
+                    id: UB118) deve ser maior que zero.
                Exceção: Esta RV não se aplica no caso de tpNFDebito=07-Perda em estoque.
-UB116-40  55   Se não informado grupo “gEstornoCred” (id: UB116):                                    Obrig.   1317 Rejeição: Nota de Perda em Estoque sem informação
-                 - Se tpNFDebito=”07-Perda em estoque”:                                                            de estorno de crédito e sem informação de ICMS
-                   - Grupo ICMS não informado (tag: ICMS)                                                          [nItem: 999]
-UB118a-10 55   Se informado grupo “gEstornoCred” (id: UB116):                                        Obrig.   1318 Rejeição: Data da perda não informada [nItem: 999]
-                 - Se tpNFDebito = 07-Perda em estoque (Perecimento, Perda, Furto, Roubo):
-                   - Não informado a data de perda (id: UB118a, tag: dPerda)
-UB118a-20 55   Se informado grupo “gEstornoCred” (id: UB116):                                        Obrig.   1319 Rejeição: Data da perda informada indevidamente
-                 - Se tpNFDebito <> 07-Perda em estoque (Perecimento, Perda, Furto, Roubo):                        [nItem: 999]
-                   - Data da perda (id: UB118a, tag: dPerda) informada indevidamente
-UB118a-30 55   Se informado grupo “gEstornoCred” (id: UB116):                                        Obrig.   1320 Rejeição: Data da perda menor que a data permitida
-                 - Se informada a data da perda (id: UB118a, tag: dPerda):                                         [nItem: 999]
-                   - Data da perda (id: UB118a, tag: dPerda) menor que 2027-01-01
-UB118a-40 55   Se informado grupo “gEstornoCred” (id: UB116):                                        Obrig.   1321 Rejeição: Data da perda maior que a data atual [nItem:
-                 - Se informada a data da perda (id: UB118a, tag: dPerda):                                         999]
-                   - Data da perda (id: UB118a, tag: dPerda) maior que a data atual
-UB120-10  65   Se informado grupo de Crédito Presumido da Operação (tag: IBSCBS/gCredPresOper):      Obrig.   1049 Rejeição: Não é permitido o uso de Crédito Presumido
-                 - Modelo DFe = 65-NFCe                                                                            na NFC-e modelo 65 [nItem: 999]
+UB116-40  55   Se não informado grupo “gEstornoCred” (id: UB116):                                     Obrig.   1317 Rejeição: Nota de Perda em Estoque sem informação
+                  - Se tpNFDebito=”07-Perda em estoque”:                                                            de estorno de crédito e sem informação de ICMS
+                    - Grupo ICMS não informado (tag: ICMS)                                                          [nItem: 999]
+UB118a-10 55   Se informado grupo “gEstornoCred” (id: UB116):                                         Obrig.   1318 Rejeição: Data da perda não informada [nItem: 999]
+                  - Se tpNFDebito = 07-Perda em estoque (Perecimento, Perda, Furto, Roubo):
+                    - Não informado a data de perda (id: UB118a, tag: dPerda)
+UB118a-20 55   Se informado grupo “gEstornoCred” (id: UB116):                                         Obrig.   1319 Rejeição: Data da perda informada indevidamente
+                  - Se tpNFDebito <> 07-Perda em estoque (Perecimento, Perda, Furto, Roubo):                        [nItem: 999]
+                    - Data da perda (id: UB118a, tag: dPerda) informada indevidamente
+UB118a-30 55   Se informado grupo “gEstornoCred” (id: UB116):                                         Obrig.   1320 Rejeição: Data da perda menor que a data permitida
+                  - Se informada a data da perda (id: UB118a, tag: dPerda):                                         [nItem: 999]
+                    - Data da perda (id: UB118a, tag: dPerda) menor que 2027-01-01
+UB118a-40 55   Se informado grupo “gEstornoCred” (id: UB116):                                         Obrig.   1321 Rejeição: Data da perda maior que a data atual [nItem:
+                  - Se informada a data da perda (id: UB118a, tag: dPerda):                                         999]
+                    - Data da perda (id: UB118a, tag: dPerda) maior que a data atual
+UB120-10  65   Se informado grupo de Crédito Presumido da Operação (tag: IBSCBS/gCredPresOper):       Obrig.   1049 Rejeição: Não é permitido o uso de Crédito Presumido
+                  - Modelo DFe = 65-NFCe                                                                            na NFC-e modelo 65 [nItem: 999]
 
  Campo Modelo                                      Regra de Validação                                Aplic.   Msg                    Descrição Erro
 UB120-20  55  Se cClassTrib possui indicador que não permite o uso de crédito presumido na operação Obrig.    1175 Rejeição: Grupo de Crédito Presumido na Operação
@@ -3470,117 +3435,126 @@ UB127-20  55  Se cCredPres (id: UB122) possui indicador que exige o uso de créd
                        presumido na ZFM (mesmo valor na tag tpCredPresIBSZFM, id: UB133)                                    ZFM neste DFe [nItem: 999]
 
 Grupo VB. Total do item da NF-e
-Campo Modelo                                 Regra de Validação                                       Aplic. Msg                      Descrição Erro
+Campo Modelo                                      Regra de Validação                                  Aplic. Msg                      Descrição Erro
 VB01-05 55/65 Se informado grupo gIBSCBS:                                                             Obrig. 1137 Rejeição: Valor total do Item (vItem) não informado
                - vItem não informado.                                                                             [nItem: 999]
-              Observação 1: Implementação Futura.
               Observação 1: Implementação em Homologação em 29/03/2027.
               Observação 2: Implementação em Produção em 26/04/2027.
 VB01-10 55/65 Se vItem informado:                                                                     Obrig. 1105 Rejeição: Valor total do Item (vItem) difere do
                Se não é operação de Faturamento Direto para veículos novos (tpOp = nulo ou tpOp <> 2,             somatório dos valores que o compõem [nItem: 999]
                  id:J02):
+               - Valor total do Item (vItem) deve ser igual ao somatório:
 
- Campo    Modelo                                       Regra de Validação                                  Aplic. Msg                    Descrição Erro
-                    - Valor total do Item (vItem) deve ser igual ao somatório:
-                      (+) vProd (contém vIBS, vCBS e vIS)
-                      (-) vDesc
-                      (-) vICMSDeson, se indDeduzDeson=1
-                      (+) vICMSST
-                      (+) vICMSMonoReten
-                      (+) vFCPST
-                      (+) vFrete
-                      (+) vSeg
-                      (+) vOutro
-                      (+) vII
-                      (+) vIPI
-                      (+) vIPIDevol
-                      (+) vServ
-                      (+) vPIS (id: R06, campo: PISST/vPIS), se indSomaPISST=1
-                      (+) vCofins (id: T06, campo: COFINSST/vCOFINS), se indSomaCOFINSST =1 (NT
-                           2020.005)
-                     [Regra alterada na NT 2026.008]
+ Campo    Modelo                                        Regra de Validação                                  Aplic. Msg                    Descrição Erro
+                       (+) vProd (contém vIBS, vCBS e vIS)
+                       (-) vDesc
+                       (-) vICMSDeson, se indDeduzDeson=1
+                       (+) vICMSST
+                       (+) vICMSMonoReten
+                       (+) vFCPST
+                       (+) vFrete
+                       (+) vSeg
+                       (+) vOutro
+                       (+) vII
+                       (+) vIPI
+                       (+) vIPIDevol
+                       (+) vServ
+                       (+) vPIS (id: R06, campo: PISST/vPIS), se indSomaPISST=1
+                       (+) vCofins (id: T06, campo: COFINSST/vCOFINS), se indSomaCOFINSST =1 (NT
+                            2020.005)
+                       (+) vIBS
+                       (+) vCBS
+                       (+) vIS
+                       (+) vTotIBSMonoItem
+                       (+) vTotCBSMonoItem
+                   Exceção 1: Em 2025 e 2026 não somar vIBS, vCBS, vIS, vTotIBSMonoItem,
+                       vTotCBSMonoItem.
+                   Exceção 2: Esta regra não se aplica nas operações de importação (CFOP inicia com “3").
                    Observação 1: Implementação Futura.
-VB01-20      55    Se vItem informado:                                                                     Obrig. 1105 Rejeição: Valor total do Item (vItem) difere do
-                    Se informada operação de Faturamento Direto para veículos novos (tpOp = 2, id:J02):                somatório dos valores que o compõem [nItem: 999]
-                    - Valor total do Item (vItem) deve ser igual ao somatório:
-                      (+) vProd (contém vIBS, vCBS e vIS)
-                      (-) vDesc
-                      (-) vICMSDeson, se indDeduzDeson=1
-                      (+) vFrete
-                      (+) vSeg
-                      (+) vOutro
-                      (+) vII
-                      (+) vIPI
-                      (+) vServ
-                      (+) vPIS (id: R06, campo: PISST/vPIS), se indSomaPISST=1
-                      (+) vCofins (id: T06, campo: COFINSST/vCOFINS), se indSomaCOFINSST =1 (NT
-                           2020.005)
-                     [Regra alterada na NT 2026.008]
+                   [Regra alterada na NT 2026.008]
+VB01-20      55    Se vItem informado:                                                                      Obrig. 1105 Rejeição: Valor total do Item (vItem) difere do
+                     Se informada operação de Faturamento Direto para veículos novos (tpOp = 2, id:J02):                somatório dos valores que o compõem [nItem: 999]
+                     - Valor total do Item (vItem) deve ser igual ao somatório:
+                       (+) vProd
+                       (-) vDesc
+                       (-) vICMSDeson, se indDeduzDeson=1
+                       (+) vFrete
+                       (+) vSeg
+                       (+) vOutro
+                       (+) vII
+                       (+) vIPI
+                       (+) vServ
+                       (+) vPIS (id: R06, campo: PISST/vPIS), se indSomaPISST=1
+                       (+) vCofins (id: T06, campo: COFINSST/vCOFINS), se indSomaCOFINSST =1 (NT
+                            2020.005)
+                       (+) vIBS
+                       (+) vCBS
+                       (+) vIS
+
+ Campo    Modelo                                     Regra de Validação                                      Aplic. Msg                      Descrição Erro
+                   Exceção 1: Em 2025 e 2026, não somar vIBS, vCBS, vIS.
+                   Exceção 2: Esta regra não se aplica nas operações de importação (CFOP inicia com “3").
                    Observação 1: Implementação Futura.
+                   [Regra alterada na NT 2026.008]
 
 Grupo VC. Referenciamento de item de outro Documento Fiscal Eletrônico - DF-e
-Campo Modelo                                    Regra de Validação                                        Aplic. Msg                    Descrição Erro
-VC02-04 55/65 Se item possui DFe referenciado (grupo: DFeReferenciado):                                   Obrig. 708 Rejeição: NFC-e ou NF-e com DANFE Simplificado Tipo
-VC01-10        - NFC-e ou NF-e com DANFE Simplificado Tipo 2 (tag: tpImp=6) não pode referenciar                     2 não pode referenciar documento fiscal [nItem: 999]
-                 outros documentos (NT 2026.002)
-
-Campo Modelo                                   Regra de Validação                                  Aplic.   Msg                       Descrição Erro
-VC02-05 55   Se item possui DFe referenciado (grupo: DFeReferenciado):                             Obrig.   1010 Rejeição: NF-e com referenciamento de documento a
-VC01-20        - Existe documento referenciado a nível de nota (tag: NFref)                                      nível de nota e a nível de item [nItem: 999]
-VC02-10 55   Se tpNFDebito=”03-Débitos de notas fiscais não processadas na apuração”               Obrig.   1038 Rejeição: DFeReferenciado não informado [nItem: 999]
-VC01-30       ou tpNFDebito=”04-Multa e Juros”
-              ou tpNFDebito=”09-Retorno por recusa parcial na entrega”
-              ou tpNFCredito=”06-Retorno por recusa parcial na entrega
-              ou (informado indBemMovelUsado e tpNF=”1-Saída”)
-              ou informado grupo de Estorno de Crédito (grupo: gEstornoCred):
-               - DF-e Referenciado (grupo: DFeReferenciado) não informado
-VC02-07 55   Se finNFe=5-Nota de crédito:                                                          Obrig.   1042 Rejeição: NF-e com referenciamento a nível de item
-VC01-40        - Informado referenciamento a nível de item (tag: DFeReferenciado)                                informado indevidamente [nItem: 999]
-             Exceção: Essa regra não se aplica para tpNFCredito=”06-Retorno por recusa parcial na
-                 entrega”.
-VC02-14 55   Se NF-e de devolução de mercadoria (tag: finNFe = 4):                                 Obrig.   321 Rejeição: NF-e de devolução de mercadoria não possui
-VC01-50        - Se não informado documento fiscal referenciado no cabeçalho (tag: refNFe):                     documento fiscal referenciado [nItem: 999]
-                  - Não informado documento fiscal referenciado no item (tag:
+Campo Modelo                                    Regra de Validação                                          Aplic. Msg                    Descrição Erro
+VC01-10 55/65 Se item possui DFe referenciado (grupo: DFeReferenciado):                                     Obrig. 708 Rejeição: NFC-e ou NF-e com DANFE Simplificado Tipo
+                - NFC-e ou NF-e com DANFE Simplificado Tipo 2 (tag: tpImp=6) não pode referenciar                      2 não pode referenciar documento fiscal [nItem: 999]
+                  outros documentos (NT 2026.002)
+VC01-20  55   Se item possui DFe referenciado (grupo: DFeReferenciado):                                     Obrig. 1010 Rejeição: NF-e com referenciamento de documento a
+                - Existe documento referenciado a nível de nota (tag: NFref)                                            nível de nota e a nível de item [nItem: 999]
+VC01-30  55   Se tpNFDebito=”03-Débitos de notas fiscais não processadas na apuração”                       Obrig. 1038 Rejeição: DFeReferenciado não informado [nItem: 999]
+               ou tpNFDebito=”04-Multa e Juros”
+               ou tpNFDebito=”09-Retorno por recusa parcial na entrega”
+               ou tpNFCredito=”06-Retorno por recusa parcial na entrega
+               ou (informado indBemMovelUsado e tpNF=”1-Saída”)
+               ou informado grupo de Estorno de Crédito (grupo: gEstornoCred):
+                - DF-e Referenciado (grupo: DFeReferenciado) não informado
+VC01-40  55   Se finNFe=5-Nota de crédito:                                                                  Obrig. 1042 Rejeição: NF-e com referenciamento a nível de item
+                - Informado referenciamento a nível de item (tag: DFeReferenciado)                                      informado indevidamente [nItem: 999]
+              Exceção: Essa regra não se aplica para tpNFCredito=”06-Retorno por recusa parcial na
+                  entrega”.
+VC01-50  55   Se NF-e de devolução de mercadoria (tag: finNFe = 4):                                         Obrig.   321 Rejeição: NF-e de devolução de mercadoria não possui
+                - Se não informado documento fiscal referenciado no cabeçalho (tag: refNFe):                             documento fiscal referenciado [nItem: 999]
+                   - Não informado documento fiscal referenciado no item (tag:
                       DFeReferenciado/chaveAcesso)
-             Exceção: não aplicar esta regra para os CFOP 5.921 e 6.921. (NT 2013/005 v1.20)
-             Observação 1: Na Nota de Devolução é exigido o referenciamento ou no cabeçalho (tag:
-                 refNFe) ou no item (grupo: DFeReferenciado), mas não é permitido informar os dois
-                 simultaneamente.
-VC01-60 55   Se informado mais de uma ocorrência do grupo DFeReferenciado:                         Obrig.   1326 Rejeição: Informado mais de uma ocorrência do grupo
-               - tpNFDebito não informado ou tpNFDebito diferente de “07-Perda em estoque”                       DFeReferenciado [nItem: 999]
-VC01-70 55   Se tpNFDebito=”07-Perda em estoque”:                                                  Obrig.   1327 Rejeição: DFeReferenciado não informado para
-               - Se informado grupo gEstornoCred:                                                                IBS/CBS na Nota de Perda em Estoque [nItem: 999]
-                  - Não informado nenhuma ocorrência do grupo DFeReferenciado com
-                 indRefPerda=”1-IBS/CBS” ou “3=IBS/CBS e ICMS”
-VC02-02 55   Para cada ocorrência do grupo DFeReferenciado:                                        Obrig.   1328 Rejeição: DFe referenciado no item com a mesma
-               - DFe referenciado no item com a mesma Chave de Acesso do DFe atual                               Chave de Acesso do DFe atual [nItem: 999]
-VC02-03 55   Para cada ocorrência do grupo DFeReferenciado:                                        Obrig.   1329 Rejeição: Chave de Acesso do DFe referenciado no
-               - Chave de Acesso do DFe referenciado no item inválida (UF, Ano/Mês, CNPJ/CPF, DV,                item inválida [nItem: 999]
-                 ...)
+              Exceção: não aplicar esta regra para os CFOP 5.921 e 6.921. (NT 2013/005 v1.20)
+              Observação 1: Na Nota de Devolução é exigido o referenciamento ou no cabeçalho (tag:
+                  refNFe) ou no item (grupo: DFeReferenciado), mas não é permitido informar os dois
+                  simultaneamente.
+VC01-60  55   Se informado mais de uma ocorrência do grupo DFeReferenciado:                                 Obrig. 1326 Rejeição: Informado mais de uma ocorrência do grupo
+                - tpNFDebito não informado ou tpNFDebito diferente de “07-Perda em estoque”                             DFeReferenciado [nItem: 999]
+VC01-70  55   Se tpNFDebito=”07-Perda em estoque”:                                                          Obrig. 1327 Rejeição: DFeReferenciado não informado para
+                - Se informado grupo gEstornoCred:                                                                      IBS/CBS na Nota de Perda em Estoque [nItem: 999]
+                   - Não informado nenhuma ocorrência do grupo DFeReferenciado com
+                  indRefPerda=”1-IBS/CBS” ou “3=IBS/CBS e ICMS”
+VC02-02  55   Para cada ocorrência do grupo DFeReferenciado:                                                Obrig. 1328 Rejeição: DFe referenciado no item com a mesma
+                - DFe referenciado no item com a mesma Chave de Acesso do DFe atual                                     Chave de Acesso do DFe atual [nItem: 999]
+
+Campo Modelo                                     Regra de Validação                                    Aplic.   Msg                       Descrição Erro
+VC02-03 55   Para cada ocorrência do grupo DFeReferenciado:                                            Obrig.   1329 Rejeição: Chave de Acesso do DFe referenciado no
+              - Chave de Acesso do DFe referenciado no item inválida (UF, Ano/Mês, CNPJ/CPF, DV,                     item inválida [nItem: 999]
+                ...)
              Observação 1: Permitir todos os modelos válidos de DF-e (não apenas 55 e 65).
              Observação 2: Caso indBemMovelUsado informado, aceitar código numérico da chave
-                 de acesso zerado.
-
-Campo Modelo                                     Regra de Validação                                    Aplic.   Msg                     Descrição Erro
-VC02-20 55   Se item possui DFe referenciado (tag: DFeReferenciado/chaveAcesso):                       Obrig.   1072 Rejeição: DFe/Item referenciado em duplicidade [nItem:
-             Para cada ocorrência do grupo DFeReferenciado:                                                          999]
-              - Informado mais de uma vez uma mesma chave de acesso (tag:
+                de acesso zerado.
+VC02-20 55   Para cada ocorrência do grupo DFeReferenciado:                                            Obrig.   1072 Rejeição: DFe/Item referenciado em duplicidade [nItem:
+              - Informado mais de uma vez uma mesma chave de acesso (tag:                                            999]
                 DFeReferenciado/chaveAcesso) e nItem (tag: DFeReferenciado/nItem) no mesmo
                 item ou em itens distintos.
              Exceção: Não se aplica caso tpNFDebito=”07-Perda em estoque”.
              Observação 1: Caso nItem não informado, considerar somente a chaveAcesso.
              Observação 2: Implementação futura.
-VC02-30 55   Se item possui DFe referenciado (tag: DFeReferenciado/chaveAcesso):                       Obrig.   1130 Rejeição: Mais de um documento fiscal referenciado
-             Para cada ocorrência do grupo DFeReferenciado:                                                          [nItem: 999]
-              - Informadas chaves de acesso diferentes em documento referenciado (tag:
+VC02-30 55   Para cada ocorrência do grupo DFeReferenciado:                                            Obrig.   1130 Rejeição: Mais de um documento fiscal referenciado
+              - Informadas chaves de acesso diferentes em documento referenciado (tag:                               [nItem: 999]
                 DFeReferenciado/chaveAcesso).
              Exceção 1: RV não se aplica caso:
               - tpNFDebito=”03-Débitos de notas fiscais não processadas na apuração”;
               - tpNFDebito=”07-Perda em estoque (Perecimento, Perda, Furto, Roubo)”;
               - finNFe=”4-Devolução”.
-VC02-40 55   Se item possui DFe referenciado (tag: DFeReferenciado/chaveAcesso):                       Obrig.   679 Rejeição: Chave de Acesso referenciada com Modelo
-             Para cada ocorrência do grupo DFeReferenciado:                                                         inválido [nItem:nnn]
-              - Se NF-e de Saída (tpNF=1):
+VC02-40 55   Para cada ocorrência do grupo DFeReferenciado:                                            Obrig.   679 Rejeição: Chave de Acesso referenciada com Modelo
+              - Se NF-e de Saída (tpNF=1):                                                                          inválido [nItem:nnn]
                  - Se Finalidade diferente de “2-NFe Complementar” (tag: finNFe<>2) e diferente de “4-
                 NFe de Devolução” (tag: finNFe<>4):
                    - Modelo do DFe referenciado não pode ser:
@@ -3592,9 +3566,6 @@ VC02-40 55   Se item possui DFe referenciado (tag: DFeReferenciado/chaveAcesso):
                 (tpNFDebito=03);
               - Nota de Débito do tipo “04=Multa e juros” (tpNFDebito=04).
              Observação: Implantação em Produção em 14/12/2026.
-VC02-50 55   Se NF-e com DANFE Simplificado Tipo 2 (tag: tpImp=6)                                      Obrig.   708 Rejeição: NFC-e ou NF-e com DANFE Simplificado
-              - DFe Referenciado informado indevidamente                                                            Tipo 2 não pode referenciar documento fiscal
-             Observação: Essa validação passou a ser realizada pela RV VC01-10. (NT 2026.002)
 VC02-60 55   Para cada ocorrência do grupo DFeReferenciado:                                            Obrig.   1193 Rejeição: Emitente das NFe Referenciadas deve ser o
               - Se NF-e de devolução de mercadoria (tag: finNFe = 4):                                                mesmo em todos os itens [nItem: 999]
                  - CNPJ Base ou CPF do Emitente do DFeReferenciado deve ser igual em todos os
@@ -3602,48 +3573,47 @@ VC02-60 55   Para cada ocorrência do grupo DFeReferenciado:                    
              Observação: No caso de Nota Fiscal Avulsa (NFA) com CNPJ da SEFAZ na Chave de
                 Acesso, considerar o CNPJ Base ou CPF do Emitente.
 
-Campo Modelo                                    Regra de Validação                             Aplic. Msg                      Descrição Erro
-VC02-70 55   Para cada ocorrência do grupo DFeReferenciado:                                    Obrig. 1194 Rejeição: Destinatário da NF-e deve ser igual ao
-              - Se NF-e de devolução de mercadoria (tag: finNFe = 4) e tpNF=1-Saída:                       Emitente da NF referenciada [nItem: 999]
-                 - Se o DFeReferenciado for de saída (tpNF=1-Saída):
-                    - CNPJ Base ou CPF do Emitente do DFeReferenciado deve ser igual ao CNPJ
-                         Base ou CPF do Destinatário da NF-e atual
+Campo Modelo                                   Regra de Validação                             Aplic. Msg                      Descrição Erro
+VC02-70 55   Para cada ocorrência do grupo DFeReferenciado:                                   Obrig. 1194 Rejeição: Destinatário da NF-e deve ser igual ao
+              - Se NF-e de devolução de mercadoria (tag: finNFe = 4) e tpNF=1-Saída:                      Emitente da NF referenciada [nItem: 999]
+                - Se o DFeReferenciado for de saída (tpNF=1-Saída):
+                   - CNPJ Base ou CPF do Emitente do DFeReferenciado deve ser igual ao CNPJ
+                        Base ou CPF do Destinatário da NF-e atual
              Observação: No caso de Nota Fiscal Avulsa (NFA) com CNPJ da SEFAZ na Chave de
                 Acesso, considerar o CNPJ Base ou CPF do Emitente.
-VC02-72 55   Para cada ocorrência do grupo DFeReferenciado:                                    Obrig. 1330 Rejeição: Emitente da NF-e deve ser igual ao Emitente
-              - Se NF-e de devolução de mercadoria (tag: finNFe = 4) e tpNF=1-Saída:                       da NF referenciada [nItem: 999]
-                 - Se o DFeReferenciado for de entrada (tpNF=0-Entrada):
-                    - CNPJ Base ou CPF do Emitente do DFeReferenciado deve ser igual ao CNPJ
-                      Base ou CPF do Emitente da NF-e atual
+VC02-72 55   Para cada ocorrência do grupo DFeReferenciado:                                   Obrig. 1330 Rejeição: Emitente da NF-e deve ser igual ao Emitente
+              - Se NF-e de devolução de mercadoria (tag: finNFe = 4) e tpNF=1-Saída:                      da NF referenciada [nItem: 999]
+                - Se o DFeReferenciado for de entrada (tpNF=0-Entrada):
+                   - CNPJ Base ou CPF do Emitente do DFeReferenciado deve ser igual ao CNPJ
+                     Base ou CPF do Emitente da NF-e atual
              Observação: No caso de Nota Fiscal Avulsa (NFA) com CNPJ da SEFAZ na Chave de
                 Acesso, considerar o CNPJ Base ou CPF do Emitente.
-VC03-10 55   Para cada ocorrência do grupo DFeReferenciado:                                    Obrig. 1039 Rejeição: nItem do DFeReferenciado informado
-              - Se tpNFDebito=”03-Débitos de notas fiscais não processadas na apuração”:                   indevidamente [nItem: 999]
-                 - nItem (tag: DFeReferenciado/nItem) informado indevidamente
-VC03-20 55   Se item possui DFe referenciado (tag: DFeReferenciado/chaveAcesso):               Obrig. 1048 Rejeição: nItem do DFeReferenciado não informado
-             Para cada ocorrência do grupo DFeReferenciado:                                                [nItem: 999]
-              - Se tpNFDebito<>”03-Débitos de notas fiscais não processadas na apuração”:
-                 - nItem (tag: DFeReferenciado/nItem) não informado
+VC03-10 55   Para cada ocorrência do grupo DFeReferenciado:                                   Obrig. 1039 Rejeição: nItem do DFeReferenciado informado
+              - Se tpNFDebito=”03-Débitos de notas fiscais não processadas na apuração”:                  indevidamente [nItem: 999]
+                - nItem (tag: DFeReferenciado/nItem) informado indevidamente
+VC03-20 55   Para cada ocorrência do grupo DFeReferenciado:                                   Obrig. 1048 Rejeição: nItem do DFeReferenciado não informado
+              - Se tpNFDebito<>”03-Débitos de notas fiscais não processadas na apuração”:                 [nItem: 999]
+                - nItem (tag: DFeReferenciado/nItem) não informado
              Observação: Implementação futura.
-VC04-10 55   Para cada ocorrência do grupo DFeReferenciado:                                    Obrig. 1331 Rejeição: Indicador do tributo a ser estornado do DF-e
-              - Se tpNFDebito diferente de ”07-Perda em estoque”:                                          referenciado informado indevidamente [nItem: 999]
-                 - indRefPerda informado indevidamente
-VC04-20 55   Para cada ocorrência do grupo DFeReferenciado:                                    Obrig. 1332 Rejeição: Indicador do tributo a ser estornado do DF-e
-              - Se tpNFDebito=”07-Perda em estoque”:                                                       referenciado não informado [nItem: 999]
-                 - indRefPerda não informado
-VC04-30 55   Para cada ocorrência do grupo DFeReferenciado:                                    Obrig. 1333 Rejeição: Indicador do tributo a ser estornado do DF-e
-              - Se tpNFDebito=”07-Perda em estoque”:                                                       referenciado exige grupo IBSCBS [nItem: 999]
-                 - Se indRefPerda=”1-IBS/CBS” ou “3=IBS/CBS e ICMS”:
-                    - Grupo IBSCBS não informado
-VC04-32 55   Para cada ocorrência do grupo DFeReferenciado:                                    Obrig. 1334 Rejeição: Indicador do tributo a ser estornado do DF-e
-              - Se tpNFDebito=”07-Perda em estoque”:                                                       referenciado incompatível com o cClassTrib [nItem: 999]
-                 - Se indRefPerda=”1-IBS/CBS” ou “3=IBS/CBS e ICMS”:
-                    - Se informado grupo IBSCBS:
-                      - cClassTrib=“410029-Operações acobertadas somente pelo ICMS“
-VC04-40 55   Para cada ocorrência do grupo DFeReferenciado:                                    Obrig. 1335 Rejeição: Indicador do tributo a ser estornado do DF-e
-              - Se tpNFDebito=”07-Perda em estoque”:                                                       referenciado exige grupo ICMS [nItem: 999]
-                 - Se indRefPerda=”2-ICMS” ou “3=IBS/CBS e ICMS”:
-                    - Grupo ICMS não informado
+VC04-10 55   Para cada ocorrência do grupo DFeReferenciado:                                   Obrig. 1331 Rejeição: Indicador do tributo a ser estornado do DF-e
+              - Se tpNFDebito diferente de ”07-Perda em estoque”:                                         referenciado informado indevidamente [nItem: 999]
+                - indRefPerda informado indevidamente
+VC04-20 55   Para cada ocorrência do grupo DFeReferenciado:                                   Obrig. 1332 Rejeição: Indicador do tributo a ser estornado do DF-e
+              - Se tpNFDebito=”07-Perda em estoque”:                                                      referenciado não informado [nItem: 999]
+                - indRefPerda não informado
+VC04-30 55   Para cada ocorrência do grupo DFeReferenciado:                                   Obrig. 1333 Rejeição: Indicador do tributo a ser estornado do DF-e
+              - Se tpNFDebito=”07-Perda em estoque”:                                                      referenciado exige grupo IBSCBS [nItem: 999]
+                - Se indRefPerda=”1-IBS/CBS” ou “3=IBS/CBS e ICMS”:
+                   - Grupo IBSCBS não informado
+VC04-32 55   Para cada ocorrência do grupo DFeReferenciado:                                   Obrig. 1334 Rejeição: Indicador do tributo a ser estornado do DF-e
+              - Se tpNFDebito=”07-Perda em estoque”:                                                      referenciado incompatível com o cClassTrib [nItem: 999]
+                - Se indRefPerda=”1-IBS/CBS” ou “3=IBS/CBS e ICMS”:
+                   - Se informado grupo IBSCBS:
+                     - cClassTrib=“410029-Operações acobertadas somente pelo ICMS“
+VC04-40 55   Para cada ocorrência do grupo DFeReferenciado:                                   Obrig. 1335 Rejeição: Indicador do tributo a ser estornado do DF-e
+              - Se tpNFDebito=”07-Perda em estoque”:                                                      referenciado exige grupo ICMS [nItem: 999]
+                - Se indRefPerda=”2-ICMS” ou “3=IBS/CBS e ICMS”:
+                   - Grupo ICMS não informado
 
 Campo Modelo                                    Regra de Validação                              Aplic. Msg                      Descrição Erro
 VC04-50 55   Se tpNFDebito=”07-Perda em estoque”:                                               Obrig. 1336 Rejeição: Indicador do tributo a ser estornado do DF-e
@@ -3738,8 +3708,6 @@ Grupo W03. Total da NF-e - IBS / CBS / IS
                      - Nenhum item possui IBS / CBS informado (id: UB12, tag: IBSCBS)
  W34-20     55/65 Se grupo de totais do IBS e da CBS (tag: total/IBSCBSTot) não informado:              Obrig.   1119 Rejeição: Total de IBS e CBS não informado
                     - Pelo menos um item possui IBS / CBS informado (id: UB12, tag: IBSCBS)
- W35-10     55/65 O total da BC do IBS e da CBS de deverá ser a soma dos campos vBC (tag:               Obrig.  1076 Rejeição: Total da BC do IBS e da CBS difere da soma
-                  gIBSCBS/vBC) informados nos itens                                                                  dos itens
  W38-10     55/65 O total do diferimento do IBS UF deverá ser a soma do campo vDif do IBS UF informados Obrig.  1077 Rejeição: Total de Diferimento do IBS UF difere da
                   nos itens                                                                                          soma dos itens
  W39-10     55/65 O total devolvido do IBS UF deverá ser a soma do campo vDevTrib do IBS UF informados Obrig.   1078 Rejeição: Total Devolvido do IBS UF difere da soma
@@ -3776,42 +3744,38 @@ W59d-10     55/65 O total da CBS monofásica retida anteriormente deverá ser a 
                   vCBSMonoRet informados nos itens                                                                   anteriormente difere da soma dos itens
  W59f-10    55/65 O total do IBS estornado deverá ser a soma dos campos “gEstornoCred/vIBS” informados   Obrig. 1176 Rejeição: Total do IBS estornado difere da soma dos
                   nos itens                                                                                          itens
+W59g-10     55/65 O total da CBS estornada deverá ser a soma dos campos “gEstornoCred/vCBS”              Obrig. 1177 Rejeição: Total da CBS estornada difere da soma dos
+                  informados nos itens                                                                               itens
 
-Campo Modelo                                     Regra de Validação                                       Aplic. Msg                       Descrição Erro
-W59g-10 55/65 O total da CBS estornada deverá ser a soma dos campos “gEstornoCred/vCBS”                   Obrig. 1177 Rejeição: Total da CBS estornada difere da soma dos
-              informados nos itens                                                                                    itens
-W60-05  55/65 Se informado grupo IBSCBSTot:                                                               Obrig. 1004 Rejeição: Valor total da NF-e com IBS / CBS / IS
-                - vNFTot não informado.                                                                               (vNFTot) não informado
-              Observação: Implementação futura.
-              Observação 1: Implementação em Homologação em 29/03/2027.
-              Observação 2: Implementação em Produção em 26/04/2027.
-W60-10  55/65 Se vNFTot informado:                                                                        Obrig. 1094 Rejeição: Total da NFe difere da soma do total dos
-                - O total geral do DFe (tag: vNFTot) deverá ser a soma do total dos itens (vItem, tag                 itens da Nota
-                  VB01).
-              Observação: Implementação futura.
-              Observação 1: Implementação em Homologação em 29/03/2027.
-              Observação 2: Implementação em Produção em 26/04/2027.
+ Campo     Modelo                                   Regra de Validação                                     Aplic. Msg                       Descrição Erro
+ W60-05     55/65 Se informado grupo IBSCBSTot:                                                            Obrig. 1004 Rejeição: Valor total da NF-e com IBS / CBS / IS
+                   - vNFTot não informado.                                                                             (vNFTot) não informado
+                  Observação 1: Implementação em Homologação em 29/03/2027.
+                  Observação 2: Implementação em Produção em 26/04/2027.
+ W60-10     55/65 Se vNFTot informado:                                                                     Obrig. 1094 Rejeição: Total da NFe difere da soma do total dos
+                   - O total geral do DFe (tag: vNFTot) deverá ser a soma do total dos itens (vItem, tag               itens da Nota
+                     VB01).
+                  Observação 1: Implementação em Homologação em 29/03/2027.
+                  Observação 2: Implementação em Produção em 26/04/2027.
 
 Grupo YA. Formas de Pagamento
- Campo     Modelo                                    Regra de Validação                                       Aplic. Msg                    Descrição Erro
- YA03-10    55/65 Se informado vNFTot (id: W60):                                                              Obrig. 865 Rejeição: Total dos pagamentos menor que o total da
-                   - Somatório do valor dos pagamentos (id:YA03, tag: vPag) menor que o total da nota                    nota
-                     (id:W16, tag: vNF) com IBS/CBS/IS (id:W60, tag: vNFTot)
-                  Exceção 1: Esta regra não se aplica para nota fiscal de Ajuste, campo finNFe=3 (id:B25) e
-                     para nota fiscal de Devolução finNFe=4 (id:B25)
-                  Exceção 2: Esta regra não se aplica quando o campo Meio de Pagamento (id:YA02, tag:
-                     tPag) for igual a 90 (sem pagamento) ou igual a 91 (pagamento posterior). (NT
-                     2017.002)
-                  Observação: Implementação futura para modelo 55.
- YA03-20    55/65 Se informado vNFTot (id:W60):                                                               Obrig.   866 Rejeição: Ausência de troco quando o valor dos
-                   - Somatório do valor dos pagamentos (id:YA03, tag: vPag) maior que o total da nota                      pagamentos informados for maior que o total da nota
-                     (id:W16, tag: vNF) com IBS/CBS/IS (id:W60, tag: vNFTot) e sem informação no campo
-                     vTroco (id: YA09) (NT 2017.002)
- YA09-10    55/65 Se informado vNFTot (id:W60) e informado campo Valor do troco (id:YA09, tag: vTroco):       Obrig.   869 Rejeição: Valor do troco incorreto
-                   - vTroco difere de:
-                      (+) vPag (id: YA03)
-                      (-) vNFTot (id: W60)
-                      (-) vNF (id:W16) (NT 2017.002)
+ Campo      Modelo                                    Regra de Validação                                     Aplic. Msg                    Descrição Erro
+ YA03-10     55/65 Se informado vNFTot (id: W60):                                                            Obrig. 865 Rejeição: Total dos pagamentos menor que o total da
+                    - Somatório do valor dos pagamentos (id:YA03, tag: vPag) menor que o total da nota com              nota
+                      IBS/CBS/IS (id:W60, tag: vNFTot)
+                   Exceção 1: Esta regra não se aplica para nota fiscal de Ajuste, campo finNFe=3 (id:B25) e
+                      para nota fiscal de Devolução finNFe=4 (id:B25)
+                   Exceção 2: Esta regra não se aplica quando o campo Meio de Pagamento (id:YA02, tag:
+                      tPag) for igual a 90 (sem pagamento) ou igual a 91 (pagamento posterior). (NT
+                      2017.002)
+                   Observação: Implementação futura para modelo 55.
+ YA03-20     55/65 Se informado vNFTot (id:W60):                                                             Obrig. 866 Rejeição: Ausência de troco quando o valor dos
+                    - Somatório do valor dos pagamentos (id:YA03, tag: vPag) maior que o total da nota com              pagamentos informados for maior que o total da nota
+                      IBS/CBS/IS (id:W60, tag: vNFTot) e sem informação no campo vTroco (id: YA09)
+ YA09-10     55/65 Se informado vNFTot (id:W60) e informado campo Valor do troco (id:YA09, tag: vTroco):     Obrig. 869 Rejeição: Valor do troco incorreto
+                    - vTroco difere de:
+                       (+) vPag (id: YA03)
+                       (-) vNFTot (id: W60)
 
 Grupo 3A. Banco de Dados: NF-e Referenciada
  Campo Modelo                                      Regra de Validação                                   Aplic. Msg                   Descrição Erro
@@ -3966,14 +3930,9 @@ Grupo 3B. Banco de Dados: DF-e Referenciado
                  SEFAZ.
 
 Grupo 11. Banco de Dados: Notas de antecipação de pagamento
-  Campo   Modelo                                  Regra de Validação                                  Aplic. Msg                     Descrição Erro
-11BC01-10   65   Se modelo = 65 (NFC-e):                                                              Obrig. 1146 Rejeição: NF-e referenciada de pagamento
-                   - Informado NF-e referenciada de pagamento antecipado (tag: gPagAntecipado\refNFe)             antecipado informada indevidamente
-                 Observação: Regra substituída pela RV VD01-10.
-
-  Campo   Modelo                                    Regra de Validação                                Aplic. Msg                    Descrição Erro
-11BC01-20   55   Se informado o grupo de NF-e de Antecipação de Pagamento (tag: det/gPagAntecipado): Obrig. 1147 Rejeição: NF-e referenciada de pagamento
-11VD03-10         - Para cada ocorrência do grupo gRefNFe:                                                       antecipado inexistente ou cancelada [nOcor:nnn]
+ Campo    Modelo                                  Regra de Validação                                  Aplic. Msg                    Descrição Erro
+11VD03-10   55   Se informado o grupo de NF-e de Antecipação de Pagamento (tag: det/gPagAntecipado): Obrig. 1147 Rejeição: NF-e referenciada de pagamento
+                  - Para cada ocorrência do grupo gRefNFe:                                                       antecipado inexistente ou cancelada [nOcor:nnn]
                      - NF-e referenciada de pagamento antecipado inexistente ou cancelada
                  Exceção 1: NF-e referenciada de pagamento antecipado pode não existir se UF da
                     Chave Acesso diverge da Sefaz Autorizadora.
@@ -3981,8 +3940,10 @@ Grupo 11. Banco de Dados: Notas de antecipação de pagamento
                     Emissão em Contingência (tpEmis = 2, 4 ou 5), desde que a Chave de Acesso da NF-
                     e referenciada tenha o Ano-Mês de Emissão inferior a 1 mês da data atual ou desde
                     que exista o EPEC.
-11BC01-30   55   Se informado o grupo de NF-e de Antecipação de Pagamento (tag: det/gPagAntecipado): Obrig. 1143 Rejeição: NF-e referenciada de pagamento
-11VD03-20         - Para cada ocorrência do grupo gRefNFe:                                                       antecipado deve ser do tipo débito, pagamento
+
+ Campo    Modelo                                    Regra de Validação                               Aplic. Msg                     Descrição Erro
+11VD03-20   55   Se informado o grupo de NF-e de Antecipação de Pagamento (tag: det/gPagAntecipado): Obrig. 1143 Rejeição: NF-e referenciada de pagamento
+                  - Para cada ocorrência do grupo gRefNFe:                                                       antecipado deve ser do tipo débito, pagamento
                      - Se NF-e referenciada existe:                                                              antecipado [nOcor:nnn]
                        - NF-e referenciada não é de Antecipação de Pagamento (tpNFDebito <> 06-
                          Pagamento antecipado)
