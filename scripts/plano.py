@@ -53,7 +53,7 @@ PLANO = [
               "federal/regulamentos/paf_consulta_cide", 3, 1, "normas.leg.br"),
     ItemPlano("1. Legislação Estruturante & Códigos", "Processo Tributário Estadual (PAT/PAF)",
               "Tribunais Administrativos de Fazenda Estadual e Leis do Processo Administrativo Tributário das 27 UFs (TIT/SP, CCRJ, CCMG, CCRF/PR, TAT/SC, TARF/RS, CAT/GO, CONSEF/BA, TARF/DF, CONAT/CE, TATE/PE, TATE/MA, TATE/PA, CRF/AC, etc.)",
-              "estaduais/*/leis/pat", 31, 3, "Secretarias de Fazenda Estaduais"),
+              "estaduais/*/leis/pat", 30, 3, "Secretarias de Fazenda Estaduais"),
 
     # =========================================================================
     # PILAR 2: DIVIDENDOS, RENDA DO CAPITAL & IRPJ/CSLL
@@ -125,10 +125,10 @@ PLANO = [
               "federal/regulamentos/aduana", 4, 1, "normas.leg.br"),
     ItemPlano("4. Produtos & Mercadorias", "RICMS Estaduais",
               "Regulamentos do ICMS das 27 Unidades Federativas (Todas as 27 UFs e decretos regulamentares)",
-              "estaduais/*/ricms", 37, 3, "Secretarias de Fazenda Estaduais"),
+              "estaduais/*/ricms", 36, 3, "Secretarias de Fazenda Estaduais"),
     ItemPlano("4. Produtos & Mercadorias", "Leis Orgânicas do ICMS das 27 UFs",
               "Leis Matrizes do ICMS e Leis de Alíquota Modal de todas as 27 Unidades Federativas (26 Estados, DF e leis modificadoras/complementares pós-LC 194/2022 e 192/2022)",
-              "estaduais/*/leis/icms", 60, 3, "Assembleias Legislativas Estaduais"),
+              "estaduais/*/leis/icms", 57, 3, "Assembleias Legislativas Estaduais"),
     ItemPlano("4. Produtos & Mercadorias", "Fundos Agropecuários e de Infraestrutura Estaduais",
               "Fundos Estaduais de Infraestrutura, Agropecuários e de Combate à Pobreza das 27 UFs (FETHAB/MT, FUNDEINFRA/GO, FUNDERSUL/MS, FECOP/MA, FAIN/FUNCEP/BA, FECOEP/SP, FEM/MG, FEEF/FOT/FECP/RJ, FUNDOSOCIAL/SC, AMPARA/RS, FCP/RN, etc.)",
               "estaduais/*/leis/fundos", 17, 3, "Secretarias de Fazenda Estaduais"),
