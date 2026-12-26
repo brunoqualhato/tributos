@@ -1,10 +1,10 @@
 ---
-titulo: "Nota Técnica CT-e nº 2026.005, versão 1.01, de 3 de dezembro de 2026 (Simples Nacional na Reforma Tributária do Consumo)"
+titulo: "Nota Técnica CT-e nº 2026.005, versão 1.02, de 24 de dezembro de 2026 (Simples Nacional na Reforma Tributária do Consumo)"
 esfera: "Federal"
 orgao: "Secretaria Especial da Receita Federal do Brasil / ENCAT - CONFAZ"
 tipo: "Nota Técnica"
 numero: "2026.005"
-data: "2026-12-03"
+data: "2026-12-24"
 ano: "2026"
 tema_tributario: "Reforma Tributária e Transição"
 tributos_afetados: ["IBS", "CBS", "Simples Nacional"]
@@ -12,17 +12,17 @@ situacao: "Em vigor"
 revogada: false
 fonte: "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=Y0nErnoZpsg="
 ementa: "Atualizações para o Simples Nacional no CT-e: tipo de regime de apuração do IBS e da CBS, grupos de valores dos optantes, regras de validação e eventos de tributação do Simples Nacional."
-data_consulta: "2026-12-10"
-versao_texto: "Versão 1.01 (PDF oficial, 03/12/2026)"
+data_consulta: "2026-12-26"
+versao_texto: "Versão 1.02 (PDF oficial, 24/12/2026)"
 ---
 
-# Nota Técnica CT-e nº 2026.005, versão 1.01, de 3 de dezembro de 2026 (Simples Nacional na Reforma Tributária do Consumo)
+# Nota Técnica CT-e nº 2026.005, versão 1.02, de 24 de dezembro de 2026 (Simples Nacional na Reforma Tributária do Consumo)
 
-> **Nota editorial.** Texto extraído da camada de texto do PDF oficial da Nota Técnica 2026.005, versão 1.01, divulgado no Portal Nacional do CT-e (12 páginas), consultado em 10/12/2026. A data do documento (03/12/2026) é a de publicação da versão, lida na lista de Notas Técnicas do portal. Versão aprovada ou ratificada pelo Ato Técnico Conjunto Sufis/CGIBS nº 13/2026 (`reguladores/rfb/outros-atos/2026/ato-154819-13-2026.md`). Foram removidos a capa, o sumário, os cabeçalhos e rodapés repetidos e a numeração de página. Os 11 títulos de primeiro nível do sumário viraram seções e o texto de cada uma, com os quadros e os leiautes, ficou em bloco de texto que mantém as colunas do PDF. O texto que antecede esses títulos e não consta do sumário ficou em seção própria (NT 2026.005 v1.01; NT 2026.005 v1.01). Figuras e imagens do PDF não foram convertidas. Em caso de dúvida, prevalece o PDF. O portal só entrega o PDF com cookie de sessão; o link da fonte é a página de lista de Notas Técnicas, onde a versão consta como "Publicada em 03/12/2026". Na lista do portal existe uma NT 2026.005 com o mesmo título para o BP-e; este documento é a do CT-e.
+> **Nota editorial.** Texto extraído da camada de texto do PDF oficial da Nota Técnica 2026.005, versão 1.02, divulgado no Portal Nacional do CT-e (12 páginas), consultado em 26/12/2026. A data do documento (24/12/2026) é a de publicação da versão, lida na lista de Notas Técnicas do portal. Nenhum Ato Técnico Conjunto do acervo fixa esta versão. Foram removidos a capa, o sumário, os cabeçalhos e rodapés repetidos e a numeração de página. Os 11 títulos de primeiro nível do sumário viraram seções e o texto de cada uma, com os quadros e os leiautes, ficou em bloco de texto que mantém as colunas do PDF. O texto que antecede esses títulos e não consta do sumário ficou em seção própria (NT 2026.005 v1.02; NT 2026.005 v1.02). Figuras e imagens do PDF não foram convertidas. Em caso de dúvida, prevalece o PDF. O portal só entrega o PDF com cookie de sessão; o link da fonte é a página de lista de Notas Técnicas, onde a versão consta como "Publicada em 24/12/2026". Sucede a versão 1.01, aprovada pelo Ato Técnico Conjunto Sufis/CGIBS nº 13/2026 (`reguladores/rfb/outros-atos/2026/ato-154819-13-2026.md`). Na lista do portal existe uma NT 2026.005 com o mesmo título para o BP-e; este documento é a do CT-e.
 
-## NT 2026.005 v1.01
+## NT 2026.005 v1.02
 
-## NT 2026.005 v1.01
+## NT 2026.005 v1.02
 
 ## Histórico de Alterações / Cronograma
 
@@ -36,7 +36,8 @@ Versão                                     Histórico de atualizações        
    1.00                                                                              Implementação   Implementação
            Evento de Tributação do SN
                                                                                          Futura          Futura
-   1.01    Ajusta datas de produção da criação dos campos e Regras de validação        Implantada      14/12/2026
+   1.01    Ajusta datas de produção da criação dos campos e Regras de validação        Implantada      Implantada
+   1.02    Ajusta datas de produção das RVs do SN                                      Implantada      01/03/2027
 ```
 
 ## 1 Introdução
@@ -62,7 +63,7 @@ Versão                                     Histórico de atualizações        
  Nacional” (tpEvent = 412140). Este evento será gerado automaticamente pela Administração Tributária, com a finalidade
  de apoiar ações de conformidade das informações fiscais.
 
-NT 2026.005 v1.01
+NT 2026.005 v1.02
 ```
 
 ## 2 Orientações Gerais
@@ -236,6 +237,8 @@ e da CBS
                                                                                          regular
      – O grupo gTribSN DEVE ser informado, contendo
      obrigatoriamente os subgrupos gIBSSN e gCBSSN.
+     [v1.02 – Regra de validação aplicável no ambiente
+     de produção a partir de 01/03/2027]
 
 04   Se CRT = 1 ou 2 com tpRegimeIBSCBS = 1 (Optante          Obrig.   1102    Rej.      Rejeição: Grupo de tributação do Simples Nacional
      Regime Regular) OU CRT = 3 com tpRegimeIBSCBS =                                     (gTribSN) não deve ser informado para contribuinte
@@ -257,10 +260,11 @@ e da CBS
      alíquota zero para CBS em zona incentivada.
      - Município do Fato Gerador (cMunFG) e emitente
      devem pertencer a um município da ZFM
-     Cod. IBGE   Nome Município
-     1302603     Manaus
-     1303569     Rio Preto da Eva
-     1301902     Itacoatiara
+
+     Cod. IBGE      Nome Município
+     1302603        Manaus
+     1303569        Rio Preto da Eva
+     1301902        Itacoatiara
 
      OU
      - Município do Fato Gerador (cMunFG) e Município
@@ -316,7 +320,7 @@ e da CBS
      quando a alíquota de 2027 estiver publicada, ela
      também será aceita para testes ainda em 2026
 
-06   VÁLIDA A PARTIR de 2027:                                            Obrig.   326    Rej.   Rejeição: Alíquota da CBS inválida
+06   VÁLIDA A PARTIR de 2027:                                            Obrig.   326   Rej.   Rejeição: Alíquota da CBS inválida
      A alíquota da CBS (tag: pCBS) deve ser igual a
      alíquota vigente para o período conforme legislação.
      Exceção: Se o cClassTrib possuir indicador de
@@ -331,15 +335,19 @@ e da CBS
      podem utilizar o benefício da alíquota zero para Área
      Incentivada.
 
-07   Se CRT = 2 e tpRegimeIBSCBS NÃO estiver informado                   Obrig.   1103   Rej.   Rejeição: Para excesso de sublimite sem regime
-     (Excesso Sublimite sem Regime Regular):                                                    regular o grupo gCBSSN deve ser informado
+07   Se CRT = 2 e tpRegimeIBSCBS NÃO estiver informado     Obrig.   1103   Rej.   Rejeição: Para excesso de sublimite sem regime
+     (Excesso Sublimite sem Regime Regular):                                      regular o grupo gCBSSN deve ser informado
      – O grupo gTribSN DEVE ser informado contendo o
      subgrupo gCBSSN
+     [v1.02 – Regra de validação aplicável no ambiente
+     de produção a partir de 01/03/2027]
 
 08   Se CRT = 2 e tpRegimeIBSCBS NÃO estiver informado     Obrig.   1104   Rej.   Rejeição: Para excesso de sublimite sem regime
      (Excesso Sublimite sem Regime Regular):                                      regular o grupo gIBSSN Não deve ser informado
      – O grupo gTribSN DEVE ser informado SEM
      INFORMAR o grupo gIBSSN
+     [v1.02 – Regra de validação aplicável no ambiente
+     de produção a partir de 01/03/2027]
 
 09   Se CRT = 3 e tpRegimeIBSCBS = 2 (Opção pendente       Obrig,   1105   Rej.   Rejeição: Grupo gTribSN (com gIBSSN e gCBSSN)
      CRT=1 sem regime regular):                                                   e gIBSCBS devem ser informados.
@@ -348,6 +356,8 @@ e da CBS
      CST).
      – O grupo gTribSN DEVE ser informado contendo
      gIBSSN e gCBSSN.
+     [v1.02 – Regra de validação aplicável no ambiente
+     de produção a partir de 01/03/2027]
 
 10   Se CRT = 3 e tpRegimeIBSCBS = 3 (Opção pendente       Obrig.   1106   Rej.   Rejeição: Para opção pendente CRT=2, informar
      CRT=2 sem regime regular):                                                   apenas gCBSSN no grupo gTribSN
@@ -357,6 +367,8 @@ e da CBS
      – O grupo gTribSN DEVE ser informado contendo
      apenas o subgrupo gCBSSN (o subgrupo gIBSSN
      NÃO DEVE ser informado).
+     [v1.02 – Regra de validação aplicável no ambiente
+     de produção a partir de 01/03/2027]
 
 11   Se CRT = 4 (MEI - Microempreendedor Individual):      Obrig.   1107   Rej.   Rejeição: Grupos gIBSCBS e gTribSN não devem
                                                                                   ser preenchidos para MEI
@@ -369,6 +381,8 @@ e da CBS
      2028 e informados gTribSN e gIBSSN:
      – A alíquota do IBS do Simples Nacional
      (gTribSN/gIBSSN/pIBSSN) deve ser igual a zero
+     [v1.02 – Regra de validação aplicável no ambiente
+     de produção a partir de 01/03/2027]
 
 13   Se informado o grupo de Compra Governamental          Obrig    1109   Rej.   Rejeição: Valor do IBS do Simples Nacional deve
      (ide/gCompraGov) com Ente da União (tpEnteGov = 1)                           ser zero para compras governamentais da União
@@ -376,6 +390,8 @@ e da CBS
      2028 e informados gTribSN e gIBSSN:
      – O valor do IBS SN ((gTribSN/gIBSSN/vIBSSN)) deve
      ser igual a 0,00
+     [v1.02 – Regra de validação aplicável no ambiente
+     de produção a partir de 01/03/2027]
 ```
 
 ## 7 Grupo de Totais do DFe (CTe Simplificado)

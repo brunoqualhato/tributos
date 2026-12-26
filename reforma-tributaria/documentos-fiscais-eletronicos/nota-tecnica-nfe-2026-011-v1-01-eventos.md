@@ -1,10 +1,10 @@
 ---
-titulo: "Nota Técnica NF-e/NFC-e nº 2026.011, versão 1.00, de 7 de dezembro de 2026 (Eventos da NF-e e da NFC-e na Reforma Tributária do Consumo)"
+titulo: "Nota Técnica NF-e/NFC-e nº 2026.011, versão 1.01, de 24 de dezembro de 2026 (Eventos da NF-e e da NFC-e na Reforma Tributária do Consumo)"
 esfera: "Federal"
 orgao: "Secretaria Especial da Receita Federal do Brasil / ENCAT - CONFAZ"
 tipo: "Nota Técnica"
 numero: "2026.011"
-data: "2026-12-07"
+data: "2026-12-24"
 ano: "2026"
 tema_tributario: "Reforma Tributária e Transição"
 tributos_afetados: ["IBS", "CBS"]
@@ -12,13 +12,13 @@ situacao: "Em vigor"
 revogada: false
 fonte: "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY="
 ementa: "Divulga os eventos da NF-e e da NFC-e da Reforma Tributária do Consumo, com o leiaute e as regras de validação."
-data_consulta: "2026-12-10"
-versao_texto: "Versão 1.00 (PDF oficial, 07/12/2026)"
+data_consulta: "2026-12-26"
+versao_texto: "Versão 1.01 (PDF oficial, 24/12/2026)"
 ---
 
-# Nota Técnica NF-e/NFC-e nº 2026.011, versão 1.00, de 7 de dezembro de 2026 (Eventos da NF-e e da NFC-e na Reforma Tributária do Consumo)
+# Nota Técnica NF-e/NFC-e nº 2026.011, versão 1.01, de 24 de dezembro de 2026 (Eventos da NF-e e da NFC-e na Reforma Tributária do Consumo)
 
-> **Nota editorial.** Texto extraído da camada de texto do PDF oficial da Nota Técnica 2026.011, versão 1.00, divulgado no Portal Nacional da NF-e (53 páginas), consultado em 10/12/2026. A data do documento (07/12/2026) é a de publicação da versão, lida na lista de Notas Técnicas do portal. Versão aprovada ou ratificada pelo Ato Técnico Conjunto Sufis/CGIBS nº 14/2026 (`reguladores/rfb/outros-atos/2026/ato-154934-14-2026.md`). Foram removidos a capa, o sumário, os cabeçalhos e rodapés repetidos e a numeração de página. Os 2 títulos de primeiro nível do sumário viraram seções e o texto de cada uma, com os quadros e os leiautes, ficou em bloco de texto que mantém as colunas do PDF. O texto que antecede esses títulos e não consta do sumário ficou em seção própria (Histórico de Alterações / Cronograma). Figuras e imagens do PDF não foram convertidas. Em caso de dúvida, prevalece o PDF. O portal só entrega o PDF com cookie de sessão; o link da fonte é a página de lista de Notas Técnicas, onde a versão consta como "Publicada em 07/12/2026". Complementa a NT 2025.002 (`reforma-tributaria/documentos-fiscais-eletronicos/nota-tecnica-nfe-2025-002-v1-61-leiaute-ibs-cbs-is.md`).
+> **Nota editorial.** Texto extraído da camada de texto do PDF oficial da Nota Técnica 2026.011, versão 1.01, divulgado no Portal Nacional da NF-e (53 páginas), consultado em 26/12/2026. A data do documento (24/12/2026) é a de publicação da versão, lida na lista de Notas Técnicas do portal. Nenhum Ato Técnico Conjunto do acervo fixa esta versão. Foram removidos a capa, o sumário, os cabeçalhos e rodapés repetidos e a numeração de página. Os 2 títulos de primeiro nível do sumário viraram seções e o texto de cada uma, com os quadros e os leiautes, ficou em bloco de texto que mantém as colunas do PDF. O texto que antecede esses títulos e não consta do sumário ficou em seção própria (Histórico de Alterações / Cronograma). Figuras e imagens do PDF não foram convertidas. Em caso de dúvida, prevalece o PDF. O portal só entrega o PDF com cookie de sessão; o link da fonte é a página de lista de Notas Técnicas, onde a versão consta como "Publicada em 24/12/2026". Sucede a versão 1.00, aprovada pelo Ato Técnico Conjunto Sufis/CGIBS nº 14/2026 (`reguladores/rfb/outros-atos/2026/ato-154934-14-2026.md`). Complementa a NT 2025.002 (`reforma-tributaria/documentos-fiscais-eletronicos/nota-tecnica-nfe-2025-002-v1-62-leiaute-ibs-cbs-is.md`).
 
 ## Histórico de Alterações / Cronograma
 
@@ -55,6 +55,7 @@ Versão                                Histórico de atualizações             
 
           Atualização na descrição do evento: 112120, 112140, 211140, 211150, 212110,
              412120, 412130.
+ 1.01     Ajustes em regras de validação: 2P21-70, P23-10                                       Imediato        Imediato
 ```
 
 ## 1. Introdução
@@ -847,9 +848,9 @@ Observação 2: A NF-e pode não existir no caso de Emissão em Contingência (t
 
 2.13. Evento: Solicitação de Apropriação de Crédito de CBS relativo a bens recebidos em devolução de
     vendas anteriores a janeiro/2027
-Função: Evento a ser gerado pelo fornecedor para apropriação de crédito de CBS relativo a bens recebidos em devolução a partir de 1º de janeiro de
-  2027, de vendas realizadas anteriormente à referida data, correspondente ao valor das contribuições do PIS e da COFINS que tenham incidido
-  sobre as respectivas operações. Legislação: art. 379 da LCP 214/25.
+Função: Evento a ser gerado pelo fornecedor para apropriação de crédito de CBS relativo a bens recebidos em devolução a partir de 1º de janeiro
+  março de 2027, de vendas realizadas anteriormente à referida data, correspondente ao valor das contribuições do PIS e da COFINS que tenham
+  incidido sobre as respectivas operações. Legislação: art. 379 da LCP 214/25.
 Modelo: NF-e modelo 55
 Autor do Evento: Emitente (se tpNF=”0-Entrada”) ou Destinatário (se tpNF=”1-Saída”) da NF-e
 Código do Tipo de Evento: 211122
@@ -909,8 +910,8 @@ Serão aplicadas as regras de validação gerais apresentadas no item 5.8.4 do M
              * finNFe=”5-Nota de Crédito” do tipo tpNFCredito=”06-Retorno por recusa parcial”
              * finNFe=”6-Nota de Débito” do tipo tpNFDebito=”09-Retorno por recusa parcial”
 2P21-60 Data de emissão da NF-e superior a 5 anos da data atual                                        Obrig. 1360 Rejeição: NF-e emitida há mais de 5 anos
-2P21-70 Ano de emissão da NF-e/NFC-e referenciada na Nota de Devolução/Recusa maior ou igual a         Obrig. 1361 Rejeição: Nota referenciada na nota de devolução/recusa
-         2027                                                                                                      não é anterior a 2027
+2P21-70 Ano-mês de emissão da NF-e/NFC-e referenciada na Nota de Devolução/Recusa maior ou igual       Obrig. 1361 Rejeição: Nota referenciada na nota de devolução/recusa
+         a 2027 03/2027                                                                                            não é anterior a março de 2027
 *** Banco de Dados: Evento
 3P15-10 Acesso BD de Eventos (Chave: Chave de Acesso, tpEvento):                                       Obrig.   825 Rejeição: Não permitido mais de um Evento deste tipo para
            - Existe outro Evento (não cancelado) de “211122-Solicitação de Apropriação de Crédito de                a NF-e
@@ -1517,7 +1518,7 @@ Schema XML - parte específica: e211190_v1.00.xsd
 #     Campo         Ele   Pai Tipo Ocor. Tam. Descrição/Observação
 P17   detEvento      G    P06       1-1       Detalhes do Evento
 P18   versao         A    P17 N     1-1   2v2 Versão do leiaute do evento (P16)
-P19   descEvento     E    P17 C     1-1    44 Descrição do evento: "Solicitação de Estorno de Crédito (Genérico)"
+P19   descEvento     E    P17 C     1-1   44 Descrição do evento: "Solicitação de Estorno de Crédito (Genérico)"
 P20   cOrgaoAutor    E    P17 N     1-1    2 Código da UF do autor do Evento
 P21   tpAutor        E    P17 N     1-1    1 Informar 2=Empresa destinatária.
                                               Valores: 1=Empresa Emitente, 2=Empresa destinatária, 3=Empresa, 5=Fisco, 6=RFB, 8=Empresa sucessora, 9=Outros Órgãos.
@@ -1529,7 +1530,7 @@ P26   vCredCBS       E    P23 N     1-1 13v2 Valor do estorno de crédito de CBS
 P27   cMotivo        E    P23 N     1-1    1 1=NF-e com valor a maior, sem NF-e de Redução emitida pelo Fornecedor;
                                               2=NF-e emitida com Destinatário errado (CNPJ base errado);
                                               9=Outros.
-P28 xMotivo          E    P23 C     1-1   500 Descrição do motivo do estorno de crédito
+P28 xMotivo          E    P23 C     1-1 1-500 Descrição do motivo do estorno de crédito
 
 2.25.2. Leiaute Mensagem de Retorno
 Estrutura XML com a mensagem do resultado da transmissão, conforme retorno do Web Service de Registro de Eventos – Parte Geral, especificado
@@ -1651,7 +1652,7 @@ P23   indDeferimento    E    P17 N     1-1    1 Indicador de deferimento do valo
 P24 cMotivo            E     P17 N     1-1    1 1=Falta de manifestação de todas as sucessoras; 2=Outros.
 
 #   Campo             Ele Pai Tipo Ocor. Tam. Descrição/Observação
-P25 xMotivo            E P17 C      1-1   500
+P25 xMotivo            E P17 C      1-1 1-500
 
 2.28.2. Leiaute Mensagem de Retorno
 Estrutura XML com a mensagem do resultado da transmissão, conforme retorno do Web Service de Registro de Eventos – Parte Geral, especificado
@@ -1686,12 +1687,12 @@ P19   descEvento       E    P17 C     1-1   94 Descrição do evento: "Manifesta
 P20   cOrgaoAutor      E    P17 N     1-1    2 Código da UF do autor do Evento
 
 #     Campo            Ele   Pai Tipo Ocor. Tam. Descrição/Observação
-P21   tpAutor           E    P17 N     1-1    1 Informar 5=Fisco.
+P21   tpAutor           E    P17 N     1-1   1 Informar 5=Fisco.
 P22   verAplic          E    P17 C     1-1 1-20 Versão do aplicativo do autor do evento.
-P23   indDeferimento    E    P17 N     1-1    1 Indicador de deferimento do valor de transferência para a empresa que emitiu a nota referenciada.
+P23   indDeferimento    E    P17 N     1-1   1 Indicador de deferimento do valor de transferência para a empresa que emitiu a nota referenciada.
                                                  Valores: 0=Indeferido; 1=Deferido.
-P24 cMotivo            E     P17 N     1-1    1 1=Falta de manifestação de todas as sucessoras; 2=Outros.
-P25 xMotivo            E     P17 C     1-1   500
+P24 cMotivo            E     P17 N     1-1   1 1=Falta de manifestação de todas as sucessoras; 2=Outros.
+P25 xMotivo            E     P17 C     1-1 1-500
 
 2.29.2. Leiaute Mensagem de Retorno
 Estrutura XML com a mensagem do resultado da transmissão, conforme retorno do Web Service de Registro de Eventos – Parte Geral, especificado
@@ -1833,8 +1834,8 @@ no item 5.8.2 do MOC.
 Serão aplicadas as regras de validação gerais apresentadas no item 5.8.4 do MOC e as regras de negócio específicas listadas a seguir.
 
    #                                            Regra de Validação                                    Aplic. Msg                      Descrição Erro
-P23-10   Tipo do evento a ser cancelado difere de 112120, 112124, 112130, 112140, 112160, 211122,     Obrig. 215 Rejeição: Falha no esquema XML
-             211124, 211130, 211158, 211170, 211190, 412150, 412154                                               Observação: Validação realizada pelo Schema XML
+P23-10   Tipo do evento a ser cancelado difere de 110300, 112120, 112124, 112130, 112140, 112160,     Obrig. 215 Rejeição: Falha no esquema XML
+             211122, 211124, 211130, 211158, 211170, 211190, 412150, 412154                                       Observação: Validação realizada pelo Schema XML
 P23-20 Se tipo do evento a ser cancelado igual a 211122:                                              Obrig. 1355 Rejeição: Ambiente de Autorização difere de Ambiente
            - Ambiente difere de Ambiente Nacional                                                                 Nacional
 P23-30 Se tipo do evento a ser cancelado difere de 211122:                                            Obrig. 1356 Rejeição: Ambiente de Autorização difere de SVRS

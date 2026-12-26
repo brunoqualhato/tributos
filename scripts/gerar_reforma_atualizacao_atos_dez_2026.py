@@ -54,7 +54,7 @@ ATOS = [
     (155223, "Ato Técnico Conjunto Sufis / CGIBS nº 16, de 15 de dezembro de 2026", "Ato Técnico Conjunto", "16", "2026-12-15",
      RFB_CGIBS, ["IBS", "CBS"], "Em vigor",
      ["Aprova a Nota Técnica 2025.002-RTC, versão 1.61 (NF-e e NFC-e). A NT consta do acervo em "
-      "`reforma-tributaria/documentos-fiscais-eletronicos/nota-tecnica-nfe-2025-002-v1-61-leiaute-ibs-cbs-is.md`."]),
+      "`reforma-tributaria/documentos-fiscais-eletronicos/nota-tecnica-nfe-2025-002-v1-62-leiaute-ibs-cbs-is.md`."]),
     (155226, "Portaria Conjunta MF / CGIBS nº 16, de 16 de dezembro de 2026", "Portaria Conjunta", "16", "2026-12-16",
      MF_CGIBS, ["CBS", "IBS"], "Em vigor",
      ["Percentuais de 2027 do crédito presumido nas aquisições de serviço de transporte de carga de transportador autônomo "

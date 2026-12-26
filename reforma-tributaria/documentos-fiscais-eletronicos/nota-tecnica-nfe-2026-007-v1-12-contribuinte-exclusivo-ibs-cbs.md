@@ -1,10 +1,10 @@
 ---
-titulo: "Nota Técnica NF-e/NFC-e nº 2026.007, versão 1.11, de 30 de outubro de 2026 (Emissão por Contribuinte Exclusivo do IBS/CBS)"
+titulo: "Nota Técnica NF-e/NFC-e nº 2026.007, versão 1.12, de 23 de dezembro de 2026 (Emissão por Contribuinte Exclusivo do IBS/CBS)"
 esfera: "Federal"
 orgao: "Secretaria Especial da Receita Federal do Brasil / ENCAT - CONFAZ"
 tipo: "Nota Técnica"
 numero: "2026.007"
-data: "2026-10-30"
+data: "2026-12-23"
 ano: "2026"
 tema_tributario: "Reforma Tributária e Transição"
 tributos_afetados: ["IBS", "CBS"]
@@ -12,13 +12,13 @@ situacao: "Em vigor"
 revogada: false
 fonte: "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY="
 ementa: "Regras de validação e atualização de regras existentes da NF-e e da NFC-e para a verificação dos cadastros na Lista Centralizada de Contribuintes da RFB (LCC-RFB) e no Cadastro Centralizado de Contribuintes (CCC), na emissão por contribuinte exclusivo do IBS/CBS."
-data_consulta: "2026-11-27"
-versao_texto: "Versão 1.11 (PDF oficial, 30/10/2026)"
+data_consulta: "2026-12-26"
+versao_texto: "Versão 1.12 (PDF oficial, 23/12/2026)"
 ---
 
-# Nota Técnica NF-e/NFC-e nº 2026.007, versão 1.11, de 30 de outubro de 2026 (Emissão por Contribuinte Exclusivo do IBS/CBS)
+# Nota Técnica NF-e/NFC-e nº 2026.007, versão 1.12, de 23 de dezembro de 2026 (Emissão por Contribuinte Exclusivo do IBS/CBS)
 
-> **Nota editorial.** Texto extraído da camada de texto do PDF oficial da Nota Técnica 2026.007, versão 1.11, divulgado no Portal Nacional da NF-e (11 páginas), consultado em 27/11/2026. A data do documento (30/10/2026) é a de publicação da versão, lida na lista de Notas Técnicas do portal. Versão aprovada ou ratificada pelo Ato Técnico Conjunto Sufis/CGIBS nº 10/2026 (`reguladores/rfb/outros-atos/2026/ato-154369-10-2026.md`). Foram removidos a capa, o sumário, os cabeçalhos e rodapés repetidos e a numeração de página. Os 8 títulos de primeiro nível do sumário viraram seções e o texto de cada uma, com os quadros e os leiautes, ficou em bloco de texto que mantém as colunas do PDF. Figuras e imagens do PDF não foram convertidas. Em caso de dúvida, prevalece o PDF. O portal só entrega o PDF com cookie de sessão; o link da fonte é a página de lista de Notas Técnicas, onde a versão consta como "Publicada em 30/10/2026".
+> **Nota editorial.** Texto extraído da camada de texto do PDF oficial da Nota Técnica 2026.007, versão 1.12, divulgado no Portal Nacional da NF-e (14 páginas), consultado em 26/12/2026. A data do documento (23/12/2026) é a de publicação da versão, lida na lista de Notas Técnicas do portal. Nenhum Ato Técnico Conjunto do acervo fixa esta versão. Foram removidos a capa, o sumário, os cabeçalhos e rodapés repetidos e a numeração de página. Os 8 títulos de primeiro nível do sumário viraram seções e o texto de cada uma, com os quadros e os leiautes, ficou em bloco de texto que mantém as colunas do PDF. Figuras e imagens do PDF não foram convertidas. Em caso de dúvida, prevalece o PDF. O portal só entrega o PDF com cookie de sessão; o link da fonte é a página de lista de Notas Técnicas, onde a versão consta como "Publicada em 23/12/2026". Sucede a versão 1.11, aprovada ou ratificada pelo Ato Técnico Conjunto Sufis/CGIBS nº 10/2026 (`reguladores/rfb/outros-atos/2026/ato-154369-10-2026.md`).
 
 ## Controle de Versões
 
@@ -30,6 +30,8 @@ Versão          Publicação           Descrição
  1.10          Setembro/2026         Alteração em Regras de Validação.
 
  1.11          Outubro/2026          Alteração das datas de implantação em Homologação e Produção
+
+ 1.12         Dezembro/2026          Alteração em Regras de Validação.
 ```
 
 ## Histórico de Alterações / Cronograma
@@ -39,10 +41,10 @@ Versão                             Histórico de atualizações                
                                                                                          Teste         Produção
  1.00     - Criação e atualização campos e de Regras de Validação desta NT            01/09/2026      03/11/2026
                                                                                                       16/11/2026
- 1.10     - Alteração em Regras de Validação para facilitar testes em Homologação.   Até 05/10/2026   03/11/2026
+ 1.10     - Alteração em Regras de Validação para facilitar testes em Homologação.   Até 26/10/2026   16/11/2026
           - Correção na RV 1C17-04.
-                                                                                     Até 26/10/2026   16/11/2026
  1.11     - Alteração das datas de implantação em Homologação e Produção             Até 26/10/2026   16/11/2026
+ 1.12     Alteração em Regras de Validação                                           Até 11/01/2027   18/01/2027
 ```
 
 ## 1 Resumo
@@ -108,6 +110,10 @@ Federal e Rio Grande do Sul, respectivamente.
             situação cadastral “Nula”, “Suspensa”, “Inapta” ou “Baixada”. Para pesquisar qual a situação
             cadastral da empresa na Receita Federal/LCC, consulte:
             https://solucoes.receita.fazenda.gov.br/Servicos/cnpjreva/
+
+Nota: Contribuintes estabelecidos no Rio Grande do Sul devem utilizar os Web Services da SEFAZ-
+   RS, enquanto Contribuintes estabelecidos nas demais Unidades Federadas (exceto RS) devem
+   utilizar os Web Services da Sefaz Virtual do Rio Grande do Sul (SVRS).
 ```
 
 ## 3 Descrição das alterações
@@ -154,7 +160,17 @@ Federal e Rio Grande do Sul, respectivamente.
         5. 1C17-04: Correção.
 
 3.3 Versão 1.11
-        1. Alteração das datas de implantação em Homologação e Produção.
+        1. Alteração das datas de implantação em Homologação e Produção
+
+3.4 Versão 1.12
+        1. RV 12E02-10, 12F02-10 e 12G02-10: UF removida do filtro no acesso a LCC.
+        2. RV N01-10: Incluídas duas exceções para emitente sem IE: a Exceção 3, permitindo informar
+           ICMS em NF-e de importação, e a Exceção 4, permitindo informar ICMSUFDest em NF-e de
+           devolução.
+        3. RV NA01-20: Incluída a Exceção 13, deixando de exigir ICMSUFDest no caso de emitente sem
+           IE.
+        4. RV NA01-30: Incluída a Exceção 4, permitindo informar ICMSUFDest em NF-e de devolução
+           no caso de emitente sem IE.
 ```
 
 ## 4 Leiaute
@@ -190,19 +206,17 @@ Federal e Rio Grande do Sul, respectivamente.
                       Observação: Regra de validação para todas as SEFAZ Autorizadoras.
 
 5.2 C. Identificação do Emitente
-     #         Modelo                                        Regra de Validação                                           Aplic.   Msg     Efeito                      Descrição Erro
+     #         Modelo                                         Regra de Validação                                          Aplic.   Msg     Efeito                      Descrição Erro
    C12-10      55/65 Sigla da UF do Emitente difere da UF do Web Service                                                  Obrig.   247      Rej.    Rejeição: Sigla da UF do Emitente diverge da UF
                       Exceção: Na SVRS, a regra acima não se aplica para modelo 55, quando não informada a IE do emitente                           autorizadora
-                         (contribuinte exclusivo do IBS/CBS)
+                          (contribuinte exclusivo do IBS/CBS)
                       Observação: Regra de validação para todas as SEFAZ Autorizadoras.
-   C17-10      55/65 IE Emitente com zeros ou nulo                                                                        Obrig.   229      Rej.    Rejeição: IE do emitente não informada
-                      Observação: Regra de validação excluída para todas as SEFAZ Autorizadoras.
+   C17-11       55    Se não informada a IE do emitente (tag: emit/IE):                                                   Obrig.   166      Rej.    Rejeição: UF de autorização não permitida para
+                       - Web Service de autorização deve ser o da SVRS                                                                              contribuinte exclusivo do IBS/CBS
+                      Observação 1: Para contribuintes exclusivos do IBS/CBS (sem a IE do emitente) a autorização será na
+                          SVRS
+                      Observação 2: Regra de validação para todas as SEFAZ Autorizadoras.
 
-   C17-11        55     Se não informada a IE do emitente (tag: emit/IE):                                                        Obrig.   166    Rej.    Rejeição: UF de autorização não permitida para
-                         - Web Service de autorização deve ser o da SVRS                                                                                 contribuinte exclusivo do IBS/CBS
-                        Observação 1: Para contribuintes exclusivos do IBS/CBS (sem a IE do emitente) a autorização será na
-                            SVRS
-                        Observação 2: Regra de validação para todas as SEFAZ Autorizadoras.
    C17-20       55/65   Se informada a IE do Emitente e IE diferente de “ISENTO", validar a Inscrição Estadual:                  Obrig.   209    Rej.    Rejeição: IE do emitente inválida
                          - IE Emitente inválida para a UF: erro no tamanho, na composição da IE, ou no dígito verificador (*2)
                             (NT 2018.001)
@@ -223,7 +237,7 @@ Federal e Rio Grande do Sul, respectivamente.
    I08-191      55    Se não informada a IE do emitente (tag: emit/IE):                                                          Obrig.   159    Rej.    Rejeição: Operação não permitida para
                        - Consultar tabela de CFOP permitidos para emitentes exclusivos do IBS/CBS (coluna: indExcIBSCBS)                                       contribuinte exclusivo do IBS/CBS.
                           publicada no Portal Nacional da NF-e.                                                                                                [nItem:999]
-                      Exceção 1: a regra acima não se aplica no caso de finalidade da NF-e igual a devolução (tag:finNFe=4).
+                      Exceção 1: a regra acima não se aplica no caso de finalidade da NF-e igual a devolução (tag: finNFe=4).
                       Exceção 2: a regra acima não se aplica no caso Tipo de Nota de Crédito igual a “03=Retorno por Recusa
                           Total na Entrega ou Por Não Localização do Destinatário na Tentativa de Entrega” (tag:
                           tpNFCredito=03).
@@ -234,19 +248,83 @@ Federal e Rio Grande do Sul, respectivamente.
    N01-10       55    Se não informada a IE do emitente (tag: emit/IE):                                                       Obrig.      161    Rej.    Rejeição: Proibido informar ICMS para
                        - Proibido informar ICMS (tag: ICMS); e                                                                                              contribuinte exclusivo do IBS/CBS [nItem:999]
                        - Proibido informar o ICMS Interestadual (tag: ICMSUFDest)
-                      Exceção 1: a regra acima não se aplica no caso de finalidade da NF-e igual a devolução (tag: finNFe=4).
+                      Exceção 1: A regra acima não se aplica no caso de finalidade da NF-e igual a devolução (tag: finNFe=4).
                       Exceção 2: A regra acima não se aplica no caso Tipo de Nota de Crédito igual a “03=Retorno por Recusa
                           Total na Entrega ou Por Não Localização do Destinatário na Tentativa de Entrega” (tag:
                           tpNFCredito=03).
+                      Exceção 3: Permite informar a tag ICMS no caso de operação de importação (CFOP inicia com "3").
+                      Exceção 4: Permite informar a tag ICMSUFDest no caso de nota de Devolução (finNFe=4).
                       Observação: Regra de validação exclusiva da SVRS.
 
-5.5 UB. Informações dos tributos IBS / CBS e Imposto Seletivo
+5.5 NA. Item / ICMS para a UF de Destino
+      #        Modelo                                         Regra de Validação                                           Aplic.   Msg   Efeito                     Descrição Erro
+   NA01-20      55    Não informado grupo de ICMS para a UF de Destino (tag: ICMSUFDest):                                  Obrig.   694    Rej.    Rejeição: Não informado o grupo de ICMS para a
+                       - Operação Interestadual (idDest=2) e                                                                                          UF de destino [nItem: 999]
+                       - Operação com Consumidor Final (indFinal=1) e
+                       - Operação com Não Contribuinte (indIEDest=9) e
+                       - Não é operação de prestação de serviços (não existe tag “ISSQN").
+                      Exceção 1: Esse grupo não deve ser exigido se o Grupo de Partilha do ICMS (campo ICMSPart) estiver
+                          preenchido.
+                      Exceção 2: A regra de validação não se aplica, em produção, para Nota Fiscal com data de emissão
+                          anterior a 01/07/2016.
+                      Exceção 3: A regra de validação não se aplica para Devolução de Mercadoria (finNFe=4) que referencie
+                          Nota Fiscal com chave de acesso anterior a 2016.
+                      Exceção 4: A regra de validação acima não se aplica para as operações com CFOP de Retorno de
+                          Mercadorias (Tabela CFOP, indRetor=1).
+                      Exceção 5: A regra de validação acima não se aplica nas NF-e de entrada (tpNF=0).
+                      Exceção 6: A regra de validação acima não se aplica nas operações com combustíveis (tag: comb)
+                          derivados de petróleo: código ANP diferente de: 820101001, 820101010, 810102001, 810102004,
+                          810102002, 810102003, 810101002, 810101001, 810101003, 220101003, 220101004, 220101002,
+                          220101001, 220101005, 220101006, 560101001.
+                      Exceção 7: A regra de validação acima não se aplica se informada UF do local de entrega (tag:
+                          entrega/UF) igual à UF do emitente (tag: emit/enderEmit/UF).
+                      Exceção 8: A regra de validação acima não se aplica para as operações com CFOP de Remessa de
+                          Mercadoria (Tabela CFOP, indRemes=1).
+                      Exceção 9: A regra de validação acima não se aplica para os CFOP:
+                       - 6.552 - Transferência de bem do ativo imobilizado;
+                       - 6.922 - Lançamento efetuado a título de simples faturamento decorrente de venda p/ entrega
+                          futura;
+                       - 6.929 - Lançamento relativo a Cupom Fiscal.
+                      Exceção 10: Esta regra de validação não se aplica nas operações isentas (CST=40-Isenta ou CSOSN=103-
+                          Isento), imunes ou não tributadas (CST=41-Não tributada, ou CSOSN=300-Imune, ou CSOSN=400-
+                          Não tributada pelo Simples Nacional).
+                      Exceção 11: A regra de validação acima não se aplica às seguintes Finalidades de NF-e:
+                       - Complementar (finNFe=2)
+                       - Ajuste (finNFe=3)
+                       - Crédito (finNFe=5)
+                       - Débito (finNFe=6)
+                       - tpOperGov=2-Recebimento do pagamento
+                      Exceção 12: A regra de validação acima não se aplica para emitentes optantes pelo Simples Nacional
+                          (CRT=1 ou 4). (NT 2017.002 / NT 2015.003)
+                      Exceção 13: Na SVRS, a regra não se aplica para contribuintes exclusivos do IBS/CBS (não informada a
+                          tag “emit/IE”).
+
+   NA01-30       55     Informado indevidamente o grupo de ICMS para a UF de Destino (tag: ICMSUFDest):                         Obrig.       695    Rej.    Rejeição: Informado indevidamente o grupo de
+                          - Não é operação Interestadual (idDest<>2) ou                                                                                        ICMS para a UF de destino [nItem:999]
+                          - Não é operação com Consumidor Final (indFinal<>1) ou
+                          - Não é operação com Não Contribuinte (indIEDest<>9) ou
+                          - Operação de prestação de serviços (existe tag “ISSQN") ou
+                          - Operação com combustível (tag: comb) derivado de petróleo: código ANP diferente de: 820101001,
+                               820101010, 810102001, 810102004, 810102002, 810102003, 810101002, 810101001,
+                               810101003, 220101003, 220101004, 220101002, 220101001, 220101005, 220101006,
+                               560101001, ou
+                          - Data de Emissão anterior a 01/01/2016.
+                        Exceção 1: A critério da UF a regra de validação acima não se aplica na devolução (finNFe=4) por NFe
+                             Avulsa com IE do Emitente=ISENTO.
+                        Exceção 2: A regra de validação acima não se aplica se informada UF do local de entrega (tag:
+                             entrega/UF) diferente da UF do emitente (tag: emit/enderEmit/UF).
+                        Exceção 3: A regra de validação não se aplica, em produção, para Nota Fiscal com data de emissão
+                             anterior a 01/07/2016. (NT 2015.003)
+                        Exceção 4: Na SVRS, a regra não se aplica para contribuintes exclusivos do IBS/CBS (não informada a tag
+                             “emit/IE”) em notas de Devolução (finNFe=4).
+
+5.6 UB. Informações dos tributos IBS / CBS e Imposto Seletivo
       #        Modelo                                         Regra de Validação                                                    Aplic.   Msg   Efeito                     Descrição Erro
    UB12-11      55    Se não informada a IE do emitente (tag: emit/IE):                                                             Obrig.   162    Rej.    Rejeição: Grupo IBS/CBS obrigatório para
                        - Não informado grupo de imposto IBS e CBS (tag: det/imposto/IBSCBS).                                                                   contribuinte exclusivo do IBS/CBS [nItem:999]
                       Observação: Regra de validação exclusiva da SVRS.
 
-5.6 Banco de Dados: Emitente
+5.7 Banco de Dados: Emitente
       #        Modelo                                        Regra de Validação                                             Aplic.           Msg   Efeito                    Descrição Erro
    1C17-02      55    Se não informada a IE do emitente (tag: emit/IE) OU informada a IE do emitente igual a “ISENTO” (tag: Obrig.           163    Rej.    Rejeição: Emitente possui inscrição estadual ativa
                       emit/IE=ISENTO):                                                                                                                         no cadastro da UF
@@ -255,7 +333,8 @@ Federal e Rio Grande do Sul, respectivamente.
                            - Situação do Contribuinte habilitado na UF (cSitIE=1) e Tipo de IE de contribuinte do ICMS (tpIE=1-IE
                                 normal ou tpIE=5-Produtor Rural).
                         Observação: Regra de validação exclusiva da SVRS.
-   1C17-04       55     Se não informada a IE do emitente (tag: emit/IE) OU informada a IE do emitente igual a “ISENTO” (tag: Obrig.         164    Rej.    Rejeição: Emitente com situação irregular na UF
+
+   1C17-04       55     Se não informada a IE do emitente (tag: emit/IE) OU informada a IE do emitente igual a “ISENTO” (tag: Obrig.         164         Rej.      Rejeição: Emitente com situação irregular na UF
                         emit/IE=ISENTO):
                          - Acessar o CCC (chave: CNPJ/CPF do emitente + UF do emitente. Desconsiderar CCC.cSitIE=9-Exclusão
                             lógica)
@@ -263,74 +342,65 @@ Federal e Rio Grande do Sul, respectivamente.
                                 “2-Bloqueado como Destinatário na UF” ou “3-Vedado como Destinatário na UF”
                         Observação: Regra de validação exclusiva da SVRS.
 
-5.7 Banco de Dados: Destinatário
-      #        Modelo                                         Regra de Validação                                           Aplic.            Msg   Efeito                    Descrição Erro
-   5E17-70      55    Mensagens opcionais se informada IE do destinatário e IE não vinculada ao CNPJ/CPF e tpEmis <> 3-NFF Obrig.            246    Rej.    Rejeição: CNPJ Destinatário não cadastrado
-                            (NT 2021.002):
-                      - Acessar Cadastro de Pessoa Jurídica ou Pessoa Física:
-                      - CNPJ destinatário não cadastrado (NT 2019.001)
-                      Observação: Regra de validação excluída para todas as SEFAZ Autorizadoras.
-
 5.8 Banco de Dados: Local de Retirada
-     #         Modelo                                           Regra de Validação                                                  Aplic.   Msg   Efeito                   Descrição Erro
-  5AF15-10      55    Se informada IE do Local de Retirada e tpEmis <> 3-NFF:                                                       Obrig.   942    Rej. Rejeição: IE do local de retirada não cadastrada
+     #         Modelo                                            Regra de Validação                                                 Aplic.   Msg     Efeito                   Descrição Erro
+  5AF15-10      55    Se informada IE do Local de Retirada e tpEmis <> 3-NFF:                                                       Obrig.   942      Rej. Rejeição: IE do local de retirada não cadastrada
                        - Acessar CCC (Chave: UF Retirada, IE Retirada. (Desconsiderar CCC.cSitIE=9-Exclusão lógica)
                          - IE do local de retirada não cadastrada
                       Observação: Regra de validação para todas as SEFAZ Autorizadoras.
-
-  5AF15-11        55        - IE do Local de Retirada com situação irregular na UF (CCC.cSitCNPJ = “2-Bloqueado” ou “3-Vedado”)   Obrig.   165         Rej.      Rejeição: IE do Local de Retirada com situação
-                         Observação: Regra de validação para todas as SEFAZ Autorizadoras.                                                                          irregular na UF
-  5AF15-12        55         - IE do local de retirada não está ativa na UF (CCC.cSitIE=0-Não habilitado)                         Obrig.   167         Rej.      Rejeição: IE do local de retirada não está ativa na
-                         Observação: Regra de validação para todas as SEFAZ Autorizadoras.                                                                           UF
-  5AF17-10        55     Se IE do Local de Retirada não informada e informado CNPJ do local de retirada e tpEmis <> 3-NFF:        Obrig.   168         Rej.      Rejeição: IE do local de retirada não informada
-                          - Acessar CCC (Chave: UF Retirada, CNPJ Retirada. (Desconsiderar CCC.cSitIE=9-Exclusão lógica)
-                             - Local de retirada possui IE ativa na UF (CCC.cSitIE=”1-Habilitado”) e CCC.IndIEDestOpc = “0-
-                                 Obrigatório”.
-                         Observação: Regra de validação para todas as autorizadoras.
-  5AF17-20        55         - CNPJ do Local de Retirada com situação irregular na UF (CCC.cSitCNPJ = “2-Bloqueado” ou “3-        Obrig.   169         Rej.      Rejeição: CNPJ do Local de Retirada com situação
-                                 Vedado”)                                                                                                                            irregular na UF
-                         Observação: Regra de validação para todas as autorizadoras.
+  5AF15-11      55       - IE do Local de Retirada com situação irregular na UF (CCC.cSitCNPJ = “2-Bloqueado” ou “3-Vedado”)        Obrig.   165         Rej.      Rejeição: IE do Local de Retirada com situação
+                      Observação: Regra de validação para todas as SEFAZ Autorizadoras.                                                                               irregular na UF
+  5AF15-12      55        - IE do local de retirada não está ativa na UF (CCC.cSitIE=0-Não habilitado)                              Obrig.   167         Rej.      Rejeição: IE do local de retirada não está ativa na
+                      Observação: Regra de validação para todas as SEFAZ Autorizadoras.                                                                                UF
+  5AF17-10      55    Se IE do Local de Retirada não informada e informado CNPJ do local de retirada e tpEmis <> 3-NFF:             Obrig.   168         Rej.      Rejeição: IE do local de retirada não informada
+                       - Acessar CCC (Chave: UF Retirada, CNPJ Retirada. (Desconsiderar CCC.cSitIE=9-Exclusão lógica)
+                          - Local de retirada possui IE ativa na UF (CCC.cSitIE=”1-Habilitado”) e CCC.IndIEDestOpc = “0-
+                              Obrigatório”.
+                      Observação: Regra de validação para todas as autorizadoras.
+  5AF17-20      55        - CNPJ do Local de Retirada com situação irregular na UF (CCC.cSitCNPJ = “2-Bloqueado” ou “3-             Obrig.   169         Rej.      Rejeição: CNPJ do Local de Retirada com situação
+                              Vedado”)                                                                                                                                 irregular na UF
+                      Observação: Regra de validação para todas as autorizadoras.
 
 5.9 Banco de Dados: Local de Entrega
-     #         Modelo                                              Regra de Validação                                                Aplic.   Msg        Efeito                 Descrição Erro
-  5BG15-10      55    Se informada IE do Local de Entrega e tpEmis <> 3-NFF:                                                         Obrig.   171         Rej. Rejeição: IE do local de entrega não cadastrada
+     #         Modelo                                              Regra de Validação                                                  Aplic.      Msg      Efeito                 Descrição Erro
+  5BG15-10      55    Se informada IE do Local de Entrega e tpEmis <> 3-NFF:                                                           Obrig.      171       Rej. Rejeição: IE do local de entrega não cadastrada
                         - Acessar CCC (Chave: UF Entrega , IE Entrega. Desconsiderar CCC.cSitIE=9-Exclusão lógica)
                           - IE do local de Entrega não cadastrada
                       Observação: Regra de validação para todas as SEFAZ Autorizadoras.
-  5BG15-11      55     - IE do Local de Entrega com situação irregular na UF (CCC.cSitCNPJ = “2-Bloqueado” ou “3-Vedado”)            Obrig.      173          Rej.   Rejeição: IE do Local de Entrega com situação
-                      Observação: Regra de validação para todas as SEFAZ Autorizadoras.                                                                                 irregular na UF
-  5BG15-12      55        - IE do local de Entrega não está ativa na UF (CCC.cSitIE=0-Não habilitado)                                Obrig.      175          Rej.   Rejeição: IE do local de Entrega não está ativa
-                      Observação: Regra de validação para todas as SEFAZ Autorizadoras.                                                                                 na UF
-  5BG17-10      55    Se IE do Local de Entrega não informada e informado CNPJ do local de Entrega e tpEmis <> 3-NFF:                Obrig.      176          Rej.   Rejeição: IE do local de Entrega não informada
-                        - Acessar CCC (Chave: UF Entrega, CNPJ Entrega. (Desconsiderar CCC.cSitIE=9-Exclusão lógica)
-                          - CNPJ do Local de Entrega possui IE ativa na UF (CCC.cSitIE=1-Habilitado) e CCC.IndIEDestOpc=”0-
-                              Obrigatório”
-                      Observação: Regra de validação para todas as SEFAZ Autorizadoras.
-  5BG17-20      55      - CNPJ do Local de Entrega com situação irregular na UF (CCC.cSitCNPJ = “2-Bloqueado” ou “3-Vedado”)         Obrig.      177          Rej.   Rejeição: CNPJ do Local de Entrega com
-                      Observação: Regra de validação para todas as SEFAZ Autorizadoras.                                                                                 situação irregular na UF
+  5BG15-11      55     - IE do Local de Entrega com situação irregular na UF (CCC.cSitCNPJ = “2-Bloqueado” ou “3-Vedado”)              Obrig.      173          Rej.   Rejeição: IE do Local de Entrega com situação
+                      Observação: Regra de validação para todas as SEFAZ Autorizadoras.                                                                                   irregular na UF
+  5BG15-12      55        - IE do local de Entrega não está ativa na UF (CCC.cSitIE=0-Não habilitado)                                  Obrig.      175          Rej.   Rejeição: IE do local de Entrega não está ativa
+                      Observação: Regra de validação para todas as SEFAZ Autorizadoras.                                                                                   na UF
+
+  5BG17-10        55      Se IE do Local de Entrega não informada e informado CNPJ do local de Entrega e tpEmis <> 3-NFF:          Obrig.   176   Rej.   Rejeição: IE do local de Entrega não informada
+                           - Acessar CCC (Chave: UF Entrega, CNPJ Entrega. (Desconsiderar CCC.cSitIE=9-Exclusão lógica)
+                              - CNPJ do Local de Entrega possui IE ativa na UF (CCC.cSitIE=1-Habilitado) e CCC.IndIEDestOpc=”0-
+                                 Obrigatório”
+                          Observação: Regra de validação para todas as SEFAZ Autorizadoras.
+  5BG17-20        55       - CNPJ do Local de Entrega com situação irregular na UF (CCC.cSitCNPJ = “2-Bloqueado” ou “3-Vedado”)    Obrig.   177   Rej.   Rejeição: CNPJ do Local de Entrega com
+                          Observação: Regra de validação para todas as SEFAZ Autorizadoras.                                                                 situação irregular na UF
 
 5.10 Banco de Dados: Validação Cadastro LCC-RFB
 5.10.1 Grupo C. Identificação do Emitente
-    #        Modelo                                             Regra de Validação                                                     Aplic. Msg Efeito                Descrição Erro
- 12C02-10    55/65 Se informado CNPJ do Emitente (tag: C02):                                                                           Obrig. 178  Rej. Rejeição: CNPJ [XX.XXX.XXX/XXXX-DV] do
-                     - Acessar LCC-RFB (*1) (Chave: UF Emitente, CNPJ Emitente. Desconsiderar LCC.cSitCNPJ=99-Exclusão Lógica):                            emitente não cadastrado na Receita Federal
-                       - CNPJ Emitente não cadastrado.
+    #        Modelo                                              Regra de Validação                                                 Aplic. Msg Efeito                Descrição Erro
+ 12C02-10    55/65 Se informado CNPJ do Emitente (tag: C02):                                                                        Obrig. 178  Rej. Rejeição: CNPJ [XX.XXX.XXX/XXXX-DV] do
+                      - Acessar LCC-RFB (*1) (Chave: UF Emitente, CNPJ Emitente. Desconsiderar LCC.cSitCNPJ=99-Exclusão Lógica):                        emitente não cadastrado na Receita Federal
+                        - CNPJ Emitente não cadastrado.
                     Exceção: Em Homologação, não rejeitar se CCC.indContribTeste=1.
                     Observação: Regra de validação para todas as SEFAZ Autorizadoras.
-
- 12C02-20     55/65       - Situação do CNPJ do Emitente (cSitCNPJ) diferente de 02-Ativa                                           Obrig. 179    Rej.    Rejeição: CNPJ [XX.XXX.XXX/XXXX-DV] do
-                      Exceção: Em Homologação, não rejeitar se CCC.indContribTeste=1.                                                                        emitente com situação irregular na Receita
-                      Observação: Regra de validação para todas as SEFAZ Autorizadoras.                                                                      Federal
- 12C21-20     55/65    - Verificar a compatibilidade entre o Código de Regime Tributário informado na NF-e (tag: emit/CRT) e o      Obrig. 180    Rej.    Rejeição: Código Regime Tributário do
-                           Regime de Tributação do CNPJ do Emitente cadastrado na LCC-RFB (campo regTrib), conforme a tabela                                 emitente diverge do cadastro na Receita
-                           abaixo:                                                                                                                           Federal
-                      CRT na NF-e                                               regTrib na LCC-RFB
-                      1=Simples Nacional                                        1=Empresa optante pelo Simples Nacional;
-                      2=Simples Nacional, excesso sublimite de receita bruta    1=Empresa optante pelo Simples Nacional;
-                      3=Regime Normal                                           9=Outros Regime de Tributação
-                      4=Simples Nacional - Microempreendedor Individual - MEI 2=Empresa optante pelo MEI
-                      Exceção: Em Homologação, não rejeitar se CCC.indContribTeste=1.
-                      Observação: Regra de validação para todas as SEFAZ Autorizadoras.
+ 12C02-20    55/65      - Situação do CNPJ do Emitente (cSitCNPJ) diferente de 02-Ativa                                             Obrig. 179    Rej.   Rejeição: CNPJ [XX.XXX.XXX/XXXX-DV] do
+                    Exceção: Em Homologação, não rejeitar se CCC.indContribTeste=1.                                                                         emitente com situação irregular na Receita
+                    Observação: Regra de validação para todas as SEFAZ Autorizadoras.                                                                       Federal
+ 12C21-20    55/65   - Verificar a compatibilidade entre o Código de Regime Tributário informado na NF-e (tag: emit/CRT) e o        Obrig. 180    Rej.   Rejeição: Código Regime Tributário do
+                         Regime de Tributação do CNPJ do Emitente cadastrado na LCC-RFB (campo regTrib), conforme a tabela                                  emitente diverge do cadastro na Receita
+                         abaixo:                                                                                                                            Federal
+                       CRT na NF-e                                               regTrib na LCC-RFB
+                       1=Simples Nacional                                        1=Empresa optante pelo Simples Nacional;
+                       2=Simples Nacional, excesso sublimite de receita bruta    1=Empresa optante pelo Simples Nacional;
+                       3=Regime Normal                                           9=Outros Regime de Tributação
+                       4=Simples Nacional - Microempreendedor Individual - MEI 2=Empresa optante pelo MEI
+                       Exceção: Em Homologação, não rejeitar se CCC.indContribTeste=1.
+                       Observação: Regra de validação para todas as SEFAZ Autorizadoras.
    (*1) Utilizar a LCC-RFB do ambiente de Produção, mesmo no Web Service de Homologação.
 
 5.10.2 Grupo E. Identificação do Destinatário
@@ -341,35 +411,36 @@ Federal e Rio Grande do Sul, respectivamente.
                        - CNPJ Destinatário não cadastrado
                     Exceção: Em Homologação, não rejeitar se for informado um CNPJ alfanumérico.
                     Observação: Regra de validação para todas as SEFAZ Autorizadoras.
- 12E02-20    55/65 Situação do CNPJ do Destinatário (cSitCNPJ) diferente de 02-Ativa                                                Obrig. 182    Rej.    Rejeição: CNPJ [XX.XXX.XXX/XXXX-DV] do
-                    Exceção: Em Homologação, não rejeitar se for informado um CNPJ alfanumérico.                                                             Destinatário com situação irregular na
-                    Observação: Regra de validação para todas as SEFAZ Autorizadoras.                                                                        Receita Federal
+
+ 12E02-20     55/65      - Situação do CNPJ do Destinatário (cSitCNPJ) diferente de 02-Ativa                                       Obrig. 182     Rej.    Rejeição: CNPJ [XX.XXX.XXX/XXXX-DV] do
+                      Exceção: Em Homologação, não rejeitar se for informado um CNPJ alfanumérico.                                                           Destinatário com situação irregular na
+                      Observação: Regra de validação para todas as SEFAZ Autorizadoras.                                                                      Receita Federal
    (*1) Utilizar a LCC-RFB do ambiente de Produção, mesmo no Web Service de Homologação.
 
 5.10.3 Grupo F. Identificação do Local de Retirada
-    #        Modelo                                             Regra de Validação                                                Aplic.   Msg   Efeito                   Descrição Erro
- 12F02-10     55    Se informado CNPJ do Local de Retirada (tag: F02):                                                            Obrig.   183    Rej.    Rejeição: CNPJ [XX.XXX.XXX/XXXX-DV] do
-                      - Acessar LCC-RFB (*1) (Chave: UF Local de Retirada, CNPJ Local de Retirada. Desconsiderar LCC.cSitCNPJ=99-                            Local de Retirada não cadastrado na
+    #        Modelo                                              Regra de Validação                                              Aplic.    Msg   Efeito                   Descrição Erro
+ 12F02-10     55    Se informado CNPJ do Local de Retirada (tag: F02):                                                           Obrig.    183    Rej.    Rejeição: CNPJ [XX.XXX.XXX/XXXX-DV] do
+                     - Acessar LCC-RFB (*1) (Chave: UF Local de Retirada, CNPJ Local de Retirada. Desconsiderar LCC.cSitCNPJ=99-                             Local de Retirada não cadastrado na
                          Exclusão Lógica):                                                                                                                   Receita Federal
                         - CNPJ do Local de Retirada não cadastrado
                     Exceção: Em Homologação, não rejeitar se for informado um CNPJ alfanumérico.
                     Observação: Regra de validação para todas as SEFAZ Autorizadoras.
- 12F02-20     55     - Situação do CNPJ do Local de Retirada (cSitCNPJ) diferente de 02-Ativa                                     Obrig.   184    Rej.    Rejeição: CNPJ [XX.XXX.XXX/XXXX-DV] do Local
+ 12F02-20     55        - Situação do CNPJ do Local de Retirada (cSitCNPJ) diferente de 02-Ativa                                 Obrig.    184    Rej.    Rejeição: CNPJ [XX.XXX.XXX/XXXX-DV] do Local
                     Exceção: Em Homologação, não rejeitar se for informado um CNPJ alfanumérico.                                                             de Retirada com situação irregular na
                     Observação: Regra de validação para todas as SEFAZ Autorizadoras.                                                                        Receita Federal
    (*1) Utilizar a LCC-RFB do ambiente de Produção, mesmo no Web Service de Homologação.
 
 5.10.4 Grupo G. Identificação do Local de Entrega
-    #        Modelo                                              Regra de Validação                                              Aplic.     Msg   Efeito                   Descrição Erro
- 12G02-10     55    Se informado CNPJ do Local de Entrega (tag: G02):                                                            Obrig.     185    Rej.    Rejeição: CNPJ [XX.XXX.XXX/XXXX-DV] do
-                       - Acessar LCC-RFB (*1) (Chave: UF Local de Entrega, CNPJ Local de Entrega. Desconsiderar LCC.cSitCNPJ=99-                              Local de Entrega não cadastrado na Receita
-                          Exclusão Lógica):                                                                                                                   Federal
-                         - CNPJ do Local de Entrega não cadastrado
+    #        Modelo                                              Regra de Validação                                            Aplic.      Msg   Efeito                   Descrição Erro
+ 12G02-10     55    Se informado CNPJ do Local de Entrega (tag: G02):                                                          Obrig.      185    Rej.    Rejeição: CNPJ [XX.XXX.XXX/XXXX-DV] do
+                     - Acessar LCC-RFB (*1) (Chave: UF Local de Entrega, CNPJ Local de Entrega. Desconsiderar LCC.cSitCNPJ=99-                               Local de Entrega não cadastrado na Receita
+                         Exclusão Lógica):                                                                                                                   Federal
+                        - CNPJ do Local de Entrega não cadastrado
                     Exceção: Em Homologação, não rejeitar se for informado um CNPJ alfanumérico.
                     Observação: Regra de validação para todas as SEFAZ Autorizadoras.
- 12G02-20     55     - Situação do CNPJ do Local de Entrega (cSitCNPJ) diferente de 02-Ativa                                     Obrig.     186    Rej.    Rejeição: CNPJ [XX.XXX.XXX/XXXX-DV] do
-                    Exceção: Em Homologação, não rejeitar se for informado um CNPJ alfanumérico.                                                              Local de Entrega com situação irregular na
-                    Observação: Regra de validação para todas as SEFAZ Autorizadoras.                                                                         Receita Federal
+ 12G02-20     55        - Situação do CNPJ do Local de Entrega (cSitCNPJ) diferente de 02-Ativa                                Obrig.      186    Rej.    Rejeição: CNPJ [XX.XXX.XXX/XXXX-DV] do
+                    Exceção: Em Homologação, não rejeitar se for informado um CNPJ alfanumérico.                                                             Local de Entrega com situação irregular na
+                    Observação: Regra de validação para todas as SEFAZ Autorizadoras.                                                                        Receita Federal
    (*1) Utilizar a LCC-RFB do ambiente de Produção, mesmo no Web Service de Homologação.
 ```
 
@@ -377,9 +448,9 @@ Federal e Rio Grande do Sul, respectivamente.
 
 ```text
 6.1 Regras de Validação Genéricas Para Todos os Eventos
-     #       Modelo                                            Regra de Validação                                                  Aplic.   Msg   Efeito                Descrição Erro
-   P12-40     55    • UF da Chave de Acesso diverge da UF Autorizadora                                                             Obrig.   249    Rej. Rejeição: UF da Chave de Acesso diverge da UF
-                    Exceção: Na SVRS, a regra acima não se aplica para contribuintes exclusivos do IBS/CBS (não informada a tag                            autorizadora
+     #       Modelo                                            Regra de Validação                                                 Aplic.   Msg   Efeito                Descrição Erro
+   P12-40     55    • UF da Chave de Acesso diverge da UF Autorizadora                                                            Obrig.   249    Rej. Rejeição: UF da Chave de Acesso diverge da UF
+                    Exceção: Na SVRS, a regra acima não se aplica para contribuintes exclusivos do IBS/CBS (não informada a tag                           autorizadora
                        “emit/IE” da NF-e da chave de acesso)
                     Observação: Regra de validação para todas as SEFAZ Autorizadoras.
 
@@ -390,12 +461,12 @@ Federal e Rio Grande do Sul, respectivamente.
                           - CNPJ do Autor do Evento não cadastrado.                                                                                        Federal
                       Exceção: Em Homologação, não rejeitar se CCC.indContribTeste=1.
                       Observação: Regra de validação para todas as SEFAZ Autorizadoras.
-  1P10-32     55/65       - Situação do CNPJ do Autor do Evento diferente de 02-Ativa                                              Obrig.   170    Rej.    Rejeição: CNPJ do Autor de Evento com
-                      Exceção: Em Homologação, não rejeitar se CCC.indContribTeste=1.                                                                          situação irregular na Receita Federal
+  1P10-32     55/65       - Situação do CNPJ do Autor do Evento diferente de 02-Ativa                                              Obrig.   170   Rej.   Rejeição: CNPJ do Autor de Evento com
+                      Exceção: Em Homologação, não rejeitar se CCC.indContribTeste=1.                                                                        situação irregular na Receita Federal
                       Observação: Regra de validação para todas as SEFAZ Autorizadoras.
-  1P10-40      55     Se o CNPJ/CPF do autor do evento for igual ao CNPJ/CPF do emitente da NF-e vinculada à chave de acesso e a   Obrig.   188    Rej.    Rejeição: Evento de NF-e de contribuinte
-                      NF-e não possuir a tag emit/IE:                                                                                                         exclusivo do IBS/CBS deve ser autorizado
-                       - O Web Service receptor do evento deve ser o da SVRS.                                                                                 na SVRS
+  1P10-40      55     Se o CNPJ/CPF do autor do evento for igual ao CNPJ/CPF do emitente da NF-e vinculada à chave de acesso e a   Obrig.   188   Rej.   Rejeição: Evento de NF-e de contribuinte
+                      NF-e não possuir a tag emit/IE:                                                                                                       exclusivo do IBS/CBS deve ser autorizado
+                       - O Web Service receptor do evento deve ser o da SVRS.                                                                               na SVRS
                       Exceção 1: regra de validação não se aplica para a chave de acesso com série entre a faixa 890-919.
                       Observação 1: Eventos de autoria de emitente sem IE devem ser registrados na SVRS.
                       Observação 2: Regra de validação para todas as SEFAZ Autorizadoras.

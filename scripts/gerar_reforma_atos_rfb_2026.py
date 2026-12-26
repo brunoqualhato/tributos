@@ -30,10 +30,11 @@ ATOS = [
     (151927, "Ato Conjunto RFB / CGIBS nº 3, de 19 de junho de 2026", "Ato Conjunto", "3", "2026-06-19",
      RFB_CGIBS, ["IBS", "CBS"], "Em vigor", []),
     (152616, "Ato Conjunto RFB / CGIBS nº 4, de 30 de julho de 2026", "Ato Conjunto", "4", "2026-07-30",
-     RFB_CGIBS, ["IBS", "CBS"], "Em vigor (alterado pelo Ato Conjunto RFB/CGIBS nº 7/2026)",
+     RFB_CGIBS, ["IBS", "CBS"], "Em vigor (alterado pelos Atos Conjuntos RFB/CGIBS nº 7/2026 e nº 27/2026)",
      ["Fixa as datas de início da obrigatoriedade de emissão dos documentos fiscais eletrônicos do art. 112 dos "
       "regulamentos. As datas foram alteradas pelo Ato Conjunto RFB/CGIBS nº 7, de 11 de novembro de 2026 "
-      "(`ato-154548-7-2026.md`); o texto abaixo é o compilado vigente. O resumo da Receita está em "
+      "(`ato-154548-7-2026.md`), e pelo Ato Conjunto RFB/CGIBS nº 27, de 22 de dezembro de 2026 "
+      "(`ato-155343-27-2026.md`); o texto abaixo é o compilado vigente. O resumo da Receita está em "
       "`reforma-tributaria/publicacoes/2026/rfb-cronograma-documentos-fiscais.md`."]),
     (152862, "Ato Conjunto RFB / CGIBS nº 5, de 12 de agosto de 2026", "Ato Conjunto", "5", "2026-08-12",
      RFB_CGIBS, ["IBS", "CBS"], "Em vigor", []),
