@@ -5,7 +5,7 @@ Realiza a varredura e inspeção profunda de todos os documentos Markdown do ace
 1. Validade do Schema (cabeçalho frontmatter, campos obrigatórios, tipos e coerência)
 2. Autenticidade da Fonte (domínios oficiais, URLs diretas vs legadas)
 3. Tamanho e Profundidade Textual (micro-resumos, normas vazias, distribuição)
-4. Duplicidade de Conteúdo e Fragmentação Artificial (ex: PLP 68 fatiado em 5 arquivos)
+4. Duplicidade de Conteúdo e Fragmentação Artificial
 5. Situação de Vigência (normas revogadas marcadas como em vigor e vice-versa, ex: CPC 08, 17, 30, 38)
 6. Qualidade Formal do Corpo (HTML residual, caracteres corrompidos, mojibake, scraping junk, tabelas quebradas)
 """
@@ -17,28 +17,17 @@ import urllib.parse
 from collections import defaultdict, Counter
 from pathlib import Path
 
-RAIZ = Path(__file__).resolve().parent.parent
+SCRIPT_DIR = Path(__file__).resolve().parent
+RAIZ = SCRIPT_DIR.parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from comum import (
+    CAMPOS_OBRIGATORIOS,
+    DOMINIOS_OFICIAIS_PERMITIDOS,
+    extrair_frontmatter,
+    listar_documentos_acervo,
+)
 
-DOMINIOS_OFICIAIS_PERMITIDOS = {
-    "gov.br",
-    "leg.br",
-    "jus.br",
-    "cfc.org.br",
-    "cpc.org.br",
-    "leismunicipais.com.br",
-    "atosoficiais.com.br"
-}
-
-IGNORED_NAMES = {
-    "README.md", "PROGRESSO.md", "PLANO.md", "WORKLOG.md",
-    "COBERTURA.md", "AGENT.md", "ACERVO.md"
-}
-IGNORED_DIRS = {"_auditoria", "_fonte", "wiki", ".git", ".gemini", "node_modules"}
-
-REQUIRED_FIELDS = [
-    "titulo", "esfera", "orgao", "tipo", "numero",
-    "ano", "data", "tema_tributario", "situacao", "fonte", "ementa"
-]
+REQUIRED_FIELDS = CAMPOS_OBRIGATORIOS
 
 HTML_TAG_REGEX = re.compile(
     r"</?(?:script|style|div|span|p|br|table|tr|td|th|tbody|thead|a|b|i|font|iframe|strong|em|img|hr)[\s/>]",
@@ -48,48 +37,8 @@ HTML_TAG_REGEX = re.compile(
 MOJIBAKE_REGEX = re.compile(r"(?:Ã§|Ã£|Ã©|Ã¡|Ã³|Ãº|â€|Â§|Âº|Âª|Â\s|Ã‚|Ãµ|Ãª|Ã­)")
 HTML_ENTITY_REGEX = re.compile(r"&(?:nbsp|amp|quot|lt|gt|#\d+|#[xX][0-9a-fA-F]+);")
 
-def extrair_frontmatter_e_corpo(conteudo: str):
-    if not conteudo.startswith("---"):
-        return {}, conteudo, "Frontmatter ausente (arquivo não inicia com ---)"
-    partes = conteudo.split("---", 2)
-    if len(partes) < 3:
-        return {}, conteudo, "Frontmatter malformado (delimitador --- de fechamento não encontrado)"
-    
-    cabecalho = partes[1]
-    corpo = partes[2].strip()
-    
-    meta = {}
-    linhas = cabecalho.strip().splitlines()
-    for l in linhas:
-        m = re.match(r"^([a-zA-Z0-9_]+):\s*(.*)$", l)
-        if m:
-            k = m.group(1).strip()
-            v = m.group(2).strip()
-            if v.startswith('"') and v.endswith('"'):
-                v = v[1:-1].replace('\\"', '"')
-            elif v.startswith("'") and v.endswith("'"):
-                v = v[1:-1].replace("\\'", "'")
-            elif v.startswith("[") and v.endswith("]"):
-                # Simples lista de strings
-                itens = [i.strip(' "\'') for i in v[1:-1].split(",") if i.strip()]
-                v = itens
-            elif v.lower() == "true":
-                v = True
-            elif v.lower() == "false":
-                v = False
-            elif v.lower() == "null" or v == "":
-                v = None
-            meta[k] = v
-            
-    return meta, corpo, None
-
 def auditar_tudo():
-    docs = sorted([
-        p for p in RAIZ.glob("**/*.md")
-        if not any(part.startswith(".") for part in p.parts)
-        and p.name not in IGNORED_NAMES
-        and not any(part in IGNORED_DIRS for part in p.parts)
-    ])
+    docs = listar_documentos_acervo(RAIZ)
     
     total_docs = len(docs)
     print(f"[Auditor] Iniciando auditoria total de {total_docs} documentos...")
@@ -146,7 +95,7 @@ def auditar_tudo():
         n_linhas = len(linhas)
         n_chars = len(conteudo)
         
-        meta, corpo, erro_fm = extrair_frontmatter_e_corpo(conteudo)
+        meta, corpo, erro_fm = extrair_frontmatter(conteudo)
         
         erros_arquivo = []
         avisos_arquivo = []
@@ -243,17 +192,12 @@ def auditar_tudo():
                     avisos_arquivo.append(f"Norma primária de alta complexidade em micro-resumo ({n_linhas} linhas)")
 
         # 5. Duplicidade e Fatiamento de Normas
-        # PLP 68
-        if rel in (
-            "reforma-tributaria/plp-68-2024.md",
-            "reforma-tributaria/split-payment/arquitetura-split-payment-plp68.md",
-            "reforma-tributaria/split-payment/split-payment-modelo-operacional.md",
-            "reforma-tributaria/imposto-seletivo/incidencia-e-aliquotas-plp68.md",
-            "reforma-tributaria/regimes-especificos/regimes-diferenciados-plp68.md"
-        ):
+        if "plp-68" in rel.lower() or "plp68" in rel.lower():
             plp68_files.append(rel)
 
-        chave_norma = f"{tipo_ato} {numero_ato}/{ano_ato}".strip()
+        partes_rel = rel.split("/")
+        jurisdicao = f"{partes_rel[0]}/{partes_rel[1]}" if partes_rel[0] in ("estaduais", "municipais") and len(partes_rel) > 1 else "federal"
+        chave_norma = f"{jurisdicao} | {tipo_ato} {numero_ato}/{ano_ato}".strip()
         if tipo_ato and numero_ato and ano_ato and numero_ato != "0":
             normas_por_chave[chave_norma].append(rel)
         if titulo_ato:
@@ -415,7 +359,7 @@ def auditar_tudo():
 
     # Análise de Duplicidades e Fatiamentos Globais
     diagnostico["duplicidade_e_fragmentacao"]["normas_fatiadas"]["PLP_68_2024"] = {
-        "descricao": "PLP 68/2024 fragmentado artificialmente em 5 arquivos no acervo",
+        "descricao": "Arquivos do PLP 68/2024 presentes no acervo",
         "arquivos": sorted(list(set(plp68_files)))
     }
 
@@ -448,17 +392,12 @@ def auditar_tudo():
     caminho_out.write_text(json.dumps(diagnostico, indent=2, ensure_ascii=False, default=converter_json), encoding="utf-8")
     print(f"[Auditor] Relatório gravado com sucesso em: {caminho_out}")
 
-    # Atualizar falhas_auditoria.jsonl
+    # Atualizar falhas_auditoria.jsonl com o mesmo schema do agente auditor (somente erros)
     caminho_falhas = RAIZ / "_auditoria" / "falhas_auditoria.jsonl"
     with open(caminho_falhas, "w", encoding="utf-8") as f:
         for rel, d in sorted(diagnostico["detalhes_por_arquivo"].items()):
-            if not d["conforme"] or d["avisos"]:
-                reg = {
-                    "arquivo": rel,
-                    "erros": d["erros"],
-                    "avisos": d["avisos"]
-                }
-                f.write(json.dumps(reg, ensure_ascii=False) + "\n")
+            if not d["conforme"]:
+                f.write(json.dumps({"arquivo": rel, "erros": d["erros"]}, ensure_ascii=False) + "\n")
     print(f"[Auditor] Arquivo de falhas gravado em: {caminho_falhas}")
 
     return diagnostico

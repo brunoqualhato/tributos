@@ -193,7 +193,7 @@ class AgenteEstruturador:
             "ano": ano,
             "data": data_pub[:10] if data_pub else f"{ano}-01-01",
             "tema_tributario": tema_tributario,
-            "tributos_afetados": tributos if tributos else None,
+            "tributos_afetados": tributos or [],
             "situacao": "Em vigor" if not dados_ato.get("revogado") else "Revogada",
             "revogada": bool(dados_ato.get("revogado")),
             "fonte": url_visual,

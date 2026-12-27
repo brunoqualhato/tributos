@@ -13,17 +13,13 @@ import urllib.request
 RAIZ = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from comum import Rede
-
-DOMINIOS_OFICIAIS_PERMITIDOS = {
-    "gov.br",
-    "leg.br",
-    "jus.br",
-    "cfc.org.br",
-    "cpc.org.br",
-    "leismunicipais.com.br",
-    "atosoficiais.com.br"
-}
+from comum import (
+    CAMPOS_OBRIGATORIOS,
+    DOMINIOS_OFICIAIS_PERMITIDOS,
+    Rede,
+    extrair_frontmatter,
+    listar_documentos_acervo,
+)
 
 class AgenteAuditor:
     def __init__(self, rps: float = 2.0):
@@ -34,23 +30,7 @@ class AgenteAuditor:
         self.arquivo_relatorio = self.pasta_auditoria / "auditoria_relatorio.json"
 
     def extrair_metadados(self, conteudo: str) -> tuple[dict, str]:
-        if not conteudo.startswith("---"):
-            return {}, ""
-        partes = conteudo.split("---", 2)
-        if len(partes) < 3:
-            return {}, ""
-        
-        cabecalho = partes[1]
-        corpo = partes[2].strip()
-        
-        meta = {}
-        for linha in cabecalho.strip().split("\n"):
-            m = re.match(r"^(\w+):\s*(.*)$", linha)
-            if m:
-                k, v = m.group(1), m.group(2).strip()
-                if v.startswith('"') and v.endswith('"'):
-                    v = v[1:-1].replace('\\"', '"')
-                meta[k] = v
+        meta, corpo, _ = extrair_frontmatter(conteudo)
         return meta, corpo
 
     def checar_link_fonte(self, url: str) -> tuple[bool, str]:
@@ -95,21 +75,20 @@ class AgenteAuditor:
     def auditar_documento(self, caminho_md: Path, checar_rede: bool = True) -> tuple[bool, list[str]]:
         erros = []
         conteudo = caminho_md.read_text(encoding="utf-8")
-        meta, corpo = self.extrair_metadados(conteudo)
+        meta, corpo, erro_fm = extrair_frontmatter(conteudo)
 
-        if not meta:
-            erros.append("Frontmatter YAML ausente ou corrompido")
+        if erro_fm:
+            erros.append(erro_fm)
             return False, erros
 
-        # 1. Campos obrigatórios
-        obrigatorios = ["titulo", "esfera", "orgao", "tipo", "numero", "ano", "situacao", "fonte", "ementa"]
-        for campo in obrigatorios:
-            if campo not in meta or not meta[campo]:
+        # 1. Campos obrigatórios do schema canônico
+        for campo in CAMPOS_OBRIGATORIOS:
+            if campo not in meta or meta[campo] is None or meta[campo] == "":
                 erros.append(f"Campo essencial ausente no cabeçalho: '{campo}'")
-
-        # 2. Verificação de tema tributário
-        if "tema_tributario" not in meta:
-            erros.append("Campo 'tema_tributario' não informado no frontmatter")
+        if "revogada" in meta and not isinstance(meta["revogada"], bool):
+            erros.append("Campo 'revogada' deve ser booleano (true/false)")
+        if "tributos_afetados" in meta and not isinstance(meta["tributos_afetados"], list):
+            erros.append("Campo 'tributos_afetados' deve ser uma lista")
 
         # 3. Verificação do corpo Markdown
         if not corpo:
@@ -138,12 +117,7 @@ class AgenteAuditor:
         falhas_registro = []
 
         print(f"[Agente Auditor] Iniciando auditoria do acervo (checar_rede={checar_rede})...")
-        for md_path in RAIZ.glob("**/*.md"):
-            if md_path.name in ("README.md", "PROGRESSO.md", "PLANO.md", "WORKLOG.md", "COBERTURA.md", "AGENT.md", "ACERVO.md", "Home.md"):
-                continue
-            if any(part.startswith(".") or part.startswith("_") or part in ("wiki", "obsidian") for part in md_path.parts):
-                continue
-
+        for md_path in listar_documentos_acervo(RAIZ):
             total += 1
             sucesso, erros = self.auditar_documento(md_path, checar_rede=checar_rede)
             if sucesso:

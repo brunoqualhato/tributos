@@ -16,7 +16,7 @@ Este pilar estrutura a legislação que incide sobre a folha de salários, remun
 | **PIS Folha de Salários** | **1%** | Art. 13 da [MP nº 2.158-35/2001](../federal/leis-ordinarias/pis-cofins/mp-2158-35-2001-art-13-pis-folha-salarios.md) | PIS incidente sobre a folha de pagamento de entidades sem fins lucrativos, imunes ou isentas. |
 
 ## 3. Desoneração da Folha (CPRB) e Transição Gradual (Lei 14.973/2024)
-A [Lei nº 14.973/2024](../federal/leis-ordinarias/cprb/lei-14973-2024-reoneracao-gradual-folha.md) estabeleceu o cronograma de transição da Contribuição Previdenciária sobre a Receita Bruta (CPRB - Lei 12.546/11) para os 17 setores intensivos em mão de obra e pequenos municípios:
+A [Lei nº 14.973/2024](../federal/leis-ordinarias/cprb/lei-14973-2024.md) estabeleceu o cronograma de transição da Contribuição Previdenciária sobre a Receita Bruta (CPRB - Lei 12.546/11) para os 17 setores intensivos em mão de obra e pequenos municípios:
 - **2024:** Manutenção integral da CPRB (alíquotas de 1% a 4,5% sobre a receita bruta).
 - **2025 a 2027:** Reoneração gradual da contribuição sobre a folha de salários, com redução proporcional das alíquotas da CPRB.
 - **2028:** Retorno integral à contribuição patronal de 20% sobre a folha de pagamentos.

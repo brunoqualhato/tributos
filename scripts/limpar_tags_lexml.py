@@ -1,18 +1,17 @@
 """Remove marcadores brutos de controle LexML (ex: ###LEI-005172-251066@@@) dos arquivos."""
 from pathlib import Path
 import re
+import sys
 
-RAIZ = Path(__file__).resolve().parent.parent
+SCRIPT_DIR = Path(__file__).resolve().parent
+RAIZ = SCRIPT_DIR.parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from comum import listar_documentos_acervo
 
 padrao_tag = re.compile(r'###[A-Z0-9_-]+@@@')
 
 corrigidos = 0
-for p in sorted(RAIZ.glob("**/*.md")):
-    if p.name in ("README.md", "PROGRESSO.md", "PLANO.md", "WORKLOG.md", "COBERTURA.md", "AGENT.md", "ACERVO.md"):
-        continue
-    if any(part.startswith(".") or part.startswith("_") or part == "wiki" for part in p.parts):
-        continue
-    
+for p in listar_documentos_acervo(RAIZ):
     content = p.read_text(encoding="utf-8")
     if padrao_tag.search(content):
         novo_content = padrao_tag.sub("", content)

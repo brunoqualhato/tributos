@@ -8,7 +8,7 @@ Este documento define as regras operacionais, taxonomia, padrões de engenharia 
 
 Construir o acervo definitivo, aberto e de alta fidelidade do **Direito Tributário, Legislação Fiscal e Normas Contábeis Brasileiras** em **Markdown estruturado com metadados YAML canônicos**.
 
-O projeto tem como padrão arquitetural a disciplina do [`ctresb/leis`](https://github.com/ctresb/leis), adaptado com foco cirúrgico nos **10 Pilares do Sistema Tributário e Contábil Nacional (1.241 Normas Catalogadas)**:
+O projeto tem como padrão arquitetural a disciplina do [`ctresb/leis`](https://github.com/ctresb/leis), adaptado com foco cirúrgico nos **10 Pilares do Sistema Tributário e Contábil Nacional (1.479 Normas Catalogadas)**:
 1. 🏛️ **Legislação Estruturante & Códigos**: Código Tributário Nacional (CTN Lei 5.172/66), Simples Nacional (LC 123/06), PAF Federal (Dec. 70.235/72) e Processo Tributário Estadual (PAT/PAF das Fazendas Estaduais).
 2. 💰 **Dividendos & Renda do Capital**: Isenção de dividendos (Lei 9.249/95), JCP (Juros sobre Capital Próprio), IRPJ e CSLL (Lucro Real, Presumido e Arbitrado), RIR/2018 integral, Offshores e Trusts (Lei 14.754/23) e Subvenções (Lei 14.789/23).
 3. 👥 **Folha de Pagamento & Encargos**: Custeio da Previdência Social (Lei 8.212/91), RPS (Dec. 3.048/99), INSS patronal, RAT/FAP, Sistema S, CPRB (Lei 14.973/24), FGTS Digital e Pasep Governamental.
@@ -49,7 +49,7 @@ Texto integral da norma...
 ```
 
 ### Regras de Qualidade Formal:
-- **Zero HTML Residual:** Proibido o uso de `<div>`, `<span>`, `<br>`, `<style>`, `<font>` no corpo do Markdown. O parser [`scripts/html2md.py`](file:///Users/brunoqualhato/Documents/meus/tributos/scripts/html2md.py) deve converter tabelas para Markdown (`|---|`) e manter tachados (`~~`).
+- **Zero HTML Residual:** Proibido o uso de `<div>`, `<span>`, `<br>`, `<style>`, `<font>` no corpo do Markdown. O parser [`scripts/html2md.py`](scripts/html2md.py) deve converter tabelas para Markdown (`|---|`) e manter tachados (`~~`).
 - **Limpeza de Ementa:** Tags HTML residuais em ementas devem ser completamente suprimidas.
 - **Hierarquia:** Preservar a estrutura jurídica (Livros, Títulos, Capítulos, Seções, Artigos, Parágrafos, Incisos e Alíneas).
 
@@ -73,7 +73,7 @@ Texto integral da norma...
 
 ## 4. O Sistema de Agentes Especialistas
 
-O projeto conta com agentes autônomos documentados em [`.agents/agents/`](file:///Users/brunoqualhato/Documents/meus/tributos/.agents/agents):
+O projeto conta com agentes autônomos documentados em [`.agents/agents/`](.agents/agents):
 
 ### Especialistas de Domínio:
 * `tributos_dividendos`: Gestor e auditor das normas de IRPJ/CSLL, JCP e distribuição de lucros.
@@ -106,7 +106,7 @@ O projeto conta com agentes autônomos documentados em [`.agents/agents/`](file:
    3. Executar o auditor de integridade: `python3 scripts/auditar.py --rede`. (Apenas lotes com 100% de aprovação podem avançar).
    4. Atualizar o catálogo de documentos: `python3 scripts/catalogo.py`.
    5. Recalcular o progresso: `python3 scripts/progresso.py`.
-   6. Registrar marco no [`WORKLOG.md`](file:///Users/brunoqualhato/Documents/meus/tributos/WORKLOG.md).
+   6. Registrar marco no [`WORKLOG.md`](WORKLOG.md).
    7. Realizar commits atômicos por documento.
    8. Enviar o branch ao GitHub: `git push -u origin <branch>`
    9. Abrir o Pull Request temático: `gh pr create --base main --title "feat(<tema>): ..." --body "..."`
